@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>BOSS 弹窗样式预览</title>
+<link rel="stylesheet" href="file:///C:/Users/admin/Desktop/tkF/tarkov-map-app/Project/static/style.css">
+<style>
+  body { background: #0b0d10; padding: 24px; overflow: auto; height: auto; }
+  .popup-boss { background: #11151a; border: 1px solid #262c35; border-radius: 10px; width: 460px; padding: 12px 16px; margin-bottom: 18px; }
+  h4 { color: #8b949e; font-size: 12px; margin-bottom: 8px; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="popup-boss">
+  <h4>已刷新</h4>
+  <div class="boss-live s-spawned">
+    <span class="dot" style="background:#ef4444"></span>
+    <b>本局状态：已刷新</b>
+    <span class="sub">存活 1 · 已击杀 0 · 刷新率 30% · 区域 BotZoneDorm</span>
+  </div>
+  <div class="boss-rate">刷新率：<b>30%</b></div>
+  <div class="boss-areas">宿舍楼、新加油站</div>
+</div>
+
+<div class="popup-boss">
+  <h4>已刷新但被打掉</h4>
+  <div class="boss-live s-cleared">
+    <span class="dot" style="background:#22c55e"></span>
+    <b>本局状态：已刷新，已全部击杀</b>
+    <span class="sub">存活 0 · 已击杀 1 · 刷新率 50%</span>
+  </div>
+</div>
+
+<div class="popup-boss">
+  <h4>未刷新</h4>
+  <div class="boss-live s-not-planned">
+    <span class="dot" style="background:#788494"></span>
+    <b>本局状态：本局未刷新</b>
+    <span class="sub">刷新率 15%</span>
+  </div>
+</div>
+
+<div class="popup-boss">
+  <h4>计划刷新（还没激活）</h4>
+  <div class="boss-live s-planned">
+    <span class="dot" style="background:#f59e0b"></span>
+    <b>本局状态：计划刷新，尚未检测到激活</b>
+    <span class="sub">刷新率 20%</span>
+  </div>
+</div>
+
+<div class="popup-boss">
+  <h4>无数据（未开 AI 详细日志 / 不在战局）</h4>
+  <div class="boss-live s-unknown">
+    <span class="dot" style="background:#525e6e"></span>
+    <b>本局状态：未检测到 AI 详细日志</b>
+    <span class="sub">当前不在战局</span>
+  </div>
+</div>
+</body>
+</html>

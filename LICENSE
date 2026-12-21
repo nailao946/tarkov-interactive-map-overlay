@@ -1,0 +1,82 @@
+# Attribution-NonCommercial License 1.0 (ANCL-1.0)
+
+Copyright (c) 2026 nailao946
+
+- Original project: **Tarkov Interactive Map & Overlay**
+- Original repository: https://github.com/nailao946/tarkov-interactive-map-overlay
+
+This license applies to all source code, data files, images, map assets, documentation and
+other materials in this repository (the "Work"), unless a specific file states otherwise.
+A Chinese translation is provided in [LICENSE.zh-CN.md](LICENSE.zh-CN.md); if the two
+versions differ, the English version prevails.
+
+## 1. Grant
+
+Subject to the conditions below, you are free to:
+
+- use the Work for any **non-commercial** purpose;
+- copy, modify and create derivative works based on the Work;
+- redistribute the Work and derivative works, in source or built form.
+
+## 2. Conditions
+
+### 2.1 Attribution — credit the original source
+
+Any copy, redistribution, publication (including reposting to other websites, video
+platforms, forums, or package registries) and any derivative work must:
+
+- keep this license file and the copyright notice above intact;
+- clearly credit the original author **nailao946** and link to the original repository
+  (https://github.com/nailao946/tarkov-interactive-map-overlay) in a visible place such as
+  the README, project description, "About" page, or a "Credits" section;
+- for derivative works, state clearly that the work is **based on Tarkov Interactive Map
+  & Overlay by nailao946**, and that changes were made;
+- not remove or hide the original author's copyright or attribution notices.
+
+### 2.2 Non-Commercial use only
+
+You may **NOT** use the Work or any derivative work for commercial purposes. This
+includes, without limitation:
+
+- selling, reselling, or renting the Work or derivative works, or charging a fee for
+  access, download, installation, activation, or support;
+- bundling the Work into a paid product, subscription service, paid course, or a client
+  project;
+- distributing the Work or derivative works through an app store, paid membership group,
+  or with advertising / sponsorship revenue;
+- using the Work to provide a paid or ad-supported online service.
+
+Any commercial use requires the prior **written permission** of the original author.
+
+### 2.3 Share-Alike
+
+Derivative works that you distribute must be licensed under this same license
+(ANCL-1.0), and their complete corresponding source code must be made publicly available.
+
+### 2.4 No endorsement
+
+You may not claim or imply that the original author endorses you or your derivative work.
+
+## 3. Third-party content
+
+Data, map images, boss images, icons, quest data and similar content that originates from
+third-party websites or projects (see "Credits" in the README) remain subject to their own
+terms. This license does not grant you any rights to third-party content.
+
+## 4. Termination
+
+Your rights under this license terminate automatically if you breach any of its terms.
+If your rights terminate, you must stop using and distributing the Work and destroy all
+copies in your possession.
+
+## 5. No warranty
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE USE OF THE WORK.
+
+## 6. Acceptance
+
+By using, copying, modifying or distributing the Work, you accept the terms of this
+license.

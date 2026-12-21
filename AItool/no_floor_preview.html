@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="file:///C:/Users/admin/Desktop/tkF/tarkov-map-app/Project/static/style.css">
+<style>
+  body { background: #22262e; margin: 0; padding: 40px; display: flex; gap: 60px; }
+  .stage { position: relative; width: 200px; height: 160px; background: #3a4150; }
+  .marker { position: absolute; }
+  .cap { color: #ccd; font: 12px "Microsoft YaHei"; position: absolute; top: 170px; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <button class="marker is-no-floor" style="left:90px;top:70px;color:#f59e0b">
+      <img src="file:///C:/Users/admin/Desktop/tkF/tarkov-map-app/Project/assets/icons/spawn_sniper_scav.webp" alt="">
+      <span class="marker-name">狙击手Scav</span>
+    </button>
+    <span class="cap">狙击手（不分楼层）</span>
+  </div>
+  <div class="stage">
+    <button class="marker" style="left:90px;top:70px;color:#f59e0b">
+      <img src="file:///C:/Users/admin/Desktop/tkF/tarkov-map-app/Project/assets/icons/spawn_sniper_scav.webp" alt="">
+    </button>
+    <span class="cap">普通标记（本层）</span>
+  </div>
+  <div class="stage">
+    <button class="marker is-other-floor" style="left:90px;top:70px;color:#f59e0b">
+      <img src="file:///C:/Users/admin/Desktop/tkF/tarkov-map-app/Project/assets/icons/spawn_sniper_scav.webp" alt="">
+    </button>
+    <span class="cap">其它楼层（淡化）</span>
+  </div>
+</body>
+</html>

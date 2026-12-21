@@ -1,0 +1,5391 @@
+{
+  "657f8b05f4c82973640b2348": {
+    "id": "657f8b05f4c82973640b2348",
+    "name": "Tagilla",
+    "avatar": "/uploads/boss/657f8b05f4c82973640b2348-4.webp",
+    "spawns": [],
+    "equipment": [
+      {
+        "id": "63495c500c297e20065a08b1",
+        "name": "老式手持镰刀",
+        "image": "/uploads/base/63495c500c297e20065a08b1-base-image.webp"
+      },
+      {
+        "id": "6087e570b998180e9f76dc24",
+        "name": "Superfors DB 2020 Dead Blow锤",
+        "image": "/uploads/base/6087e570b998180e9f76dc24-base-image.webp"
+      },
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "5a0c27731526d80618476ac4",
+        "name": "Zarya震撼手榴弹",
+        "image": "/uploads/base/5a0c27731526d80618476ac4-base-image.webp"
+      },
+      {
+        "id": "68bf405779c8186398099017",
+        "name": "Peltor TEP-300 战术耳塞（狼棕色）",
+        "image": "/uploads/base/68bf405779c8186398099017-base-image.webp"
+      },
+      {
+        "id": "60a7acf20c5cb24b01346648",
+        "name": "BOSS鸭舌帽",
+        "image": "/uploads/base/60a7acf20c5cb24b01346648-base-image.webp"
+      },
+      {
+        "id": "675aae1c26dc64e17800fee6",
+        "name": "鹿角帽",
+        "image": "/uploads/base/675aae1c26dc64e17800fee6-base-image.webp"
+      },
+      {
+        "id": "60a7ad3a0c5cb24b0134664a",
+        "name": "Tagilla的&quot;Gorilla&quot;电焊面罩",
+        "image": "/uploads/base/60a7ad3a0c5cb24b0134664a-base-image.webp"
+      },
+      {
+        "id": "60a7ad2a2198820d95707a2e",
+        "name": "Tagilla的&quot;UBEY&quot;电焊面罩",
+        "image": "/uploads/base/60a7ad2a2198820d95707a2e-base-image.webp"
+      },
+      {
+        "id": "657089638db3adca1009f4ca",
+        "name": "Atomic Defense CQCM 防弹面具（黑色）",
+        "image": "/uploads/base/657089638db3adca1009f4ca-base-image.webp"
+      },
+      {
+        "id": "61bcc89aef0f505f0c6cd0fc",
+        "name": "FirstSpear Strandhogg 插板胸挂（丛林绿）",
+        "image": "/uploads/base/61bcc89aef0f505f0c6cd0fc-base-image.webp"
+      },
+      {
+        "id": "609e860ebd219504d8507525",
+        "name": "Crye Precision AVS 插板胸挂（Tagilla 版）",
+        "image": "/uploads/base/609e860ebd219504d8507525-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "671a3d97939f4b37710e00f7",
+        "name": "MPS Auto Assault-12 Gen 1 12铅径自动霰弹枪",
+        "image": "/uploads/base/671a3d97939f4b37710e00f7-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68b3a4b9361bca7e50b5",
+            "name": "12/70 Copper Sabot Premier 空尖独头弹",
+            "image": "/uploads/base/5d6e68b3a4b9361bca7e50b5-base-image.webp"
+          },
+          {
+            "id": "5d6e68d1a4b93622fe60e845",
+            "name": "12/70 SuperFormance 空尖独头弹",
+            "image": "/uploads/base/5d6e68d1a4b93622fe60e845-base-image.webp"
+          },
+          {
+            "id": "5d6e6806a4b936088465b17e",
+            "name": "12/70 Magnum 8.5 毫米鹿弹",
+            "image": "/uploads/base/5d6e6806a4b936088465b17e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "671a3daf0d3ec0f0fe04fad5",
+        "name": "MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪",
+        "image": "/uploads/base/671a3daf0d3ec0f0fe04fad5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68b3a4b9361bca7e50b5",
+            "name": "12/70 Copper Sabot Premier 空尖独头弹",
+            "image": "/uploads/base/5d6e68b3a4b9361bca7e50b5-base-image.webp"
+          },
+          {
+            "id": "5d6e68d1a4b93622fe60e845",
+            "name": "12/70 SuperFormance 空尖独头弹",
+            "image": "/uploads/base/5d6e68d1a4b93622fe60e845-base-image.webp"
+          },
+          {
+            "id": "5d6e6806a4b936088465b17e",
+            "name": "12/70 Magnum 8.5 毫米鹿弹",
+            "image": "/uploads/base/5d6e6806a4b936088465b17e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6764089eba9ecbb20a0052f4",
+        "name": "Saiga-12K 12 铅径自动霰弹枪",
+        "image": "/uploads/base/6764089eba9ecbb20a0052f4-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68b3a4b9361bca7e50b5",
+            "name": "12/70 Copper Sabot Premier 空尖独头弹",
+            "image": "/uploads/base/5d6e68b3a4b9361bca7e50b5-base-image.webp"
+          },
+          {
+            "id": "5d6e68d1a4b93622fe60e845",
+            "name": "12/70 SuperFormance 空尖独头弹",
+            "image": "/uploads/base/5d6e68d1a4b93622fe60e845-base-image.webp"
+          },
+          {
+            "id": "5d6e6806a4b936088465b17e",
+            "name": "12/70 Magnum 8.5 毫米鹿弹",
+            "image": "/uploads/base/5d6e6806a4b936088465b17e-base-image.webp"
+          },
+          {
+            "id": "5d6e68a8a4b9360b6c0d54e2",
+            "name": "12/70 AP-20 穿甲独头弹",
+            "image": "/uploads/base/5d6e68a8a4b9360b6c0d54e2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414a052459775a2b6d9f1e",
+        "name": "Saiga-12K ver.10 12铅径半自动霰弹枪",
+        "image": "/uploads/base/58414a052459775a2b6d9f1e-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68b3a4b9361bca7e50b5",
+            "name": "12/70 Copper Sabot Premier 空尖独头弹",
+            "image": "/uploads/base/5d6e68b3a4b9361bca7e50b5-base-image.webp"
+          },
+          {
+            "id": "5d6e68d1a4b93622fe60e845",
+            "name": "12/70 SuperFormance 空尖独头弹",
+            "image": "/uploads/base/5d6e68d1a4b93622fe60e845-base-image.webp"
+          },
+          {
+            "id": "5d6e6806a4b936088465b17e",
+            "name": "12/70 Magnum 8.5 毫米鹿弹",
+            "image": "/uploads/base/5d6e6806a4b936088465b17e-base-image.webp"
+          },
+          {
+            "id": "5d6e68a8a4b9360b6c0d54e2",
+            "name": "12/70 AP-20 穿甲独头弹",
+            "image": "/uploads/base/5d6e68a8a4b9360b6c0d54e2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60b7c28ee53e4c5c8945dd73",
+        "name": "MP-155 12铅径半自动霰弹枪",
+        "image": "/uploads/base/60b7c28ee53e4c5c8945dd73-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68dea4b9361bcc29e659",
+            "name": "12/70 Dual Sabot 独头弹",
+            "image": "/uploads/base/5d6e68dea4b9361bcc29e659-base-image.webp"
+          },
+          {
+            "id": "5c0d591486f7744c505b416f",
+            "name": "12/70 RIP",
+            "image": "/uploads/base/5c0d591486f7744c505b416f-base-image.webp"
+          },
+          {
+            "id": "5d6e6911a4b9361bd5780d52",
+            "name": "12/70 箭形弹",
+            "image": "/uploads/base/5d6e6911a4b9361bd5780d52-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584147ed2459775a77263501",
+        "name": "AKS-74UN 5.45x39 短突击步枪",
+        "image": "/uploads/base/584147ed2459775a77263501-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff2ced2720bb4668b4567",
+            "name": "5.45x39毫米 PP",
+            "image": "/uploads/base/56dff2ced2720bb4668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c0d1ec986f77439512a1a72",
+        "name": "RPK-16 5.45x39 轻机枪",
+        "image": "/uploads/base/5c0d1ec986f77439512a1a72-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff2ced2720bb4668b4567",
+            "name": "5.45x39毫米 PP",
+            "image": "/uploads/base/56dff2ced2720bb4668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "65764fae2bc38ef78e07648d": {
+    "id": "65764fae2bc38ef78e07648d",
+    "name": "邪教徒祭司",
+    "avatar": "/uploads/boss/65764fae2bc38ef78e07648d-5.webp",
+    "spawns": [
+      {
+        "map": "工厂",
+        "map_id": "55f2d3fd4bdc2d5f408b4567",
+        "rate": "15%",
+        "areas": "全图刷新"
+      },
+      {
+        "map": "中心区",
+        "map_id": "653e6760052c01c1c805532f",
+        "rate": "15%",
+        "areas": "全图刷新"
+      },
+      {
+        "map": "海关",
+        "map_id": "56f40101d2720b2a4d8b45d6",
+        "rate": "30%",
+        "areas": "新烂尾楼附近"
+      },
+      {
+        "map": "森林",
+        "map_id": "5704e3c2d2720bac5b8b4567",
+        "rate": "30%",
+        "areas": "USEC检查站附近、废弃村庄附近"
+      },
+      {
+        "map": "海岸线",
+        "map_id": "5704e554d2720bac5b8b456e",
+        "rate": "25%",
+        "areas": "疗养院附近、沼泽村庄附近"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "5fc64ea372b0dd78d51159dc",
+        "name": "邪教徒之刃",
+        "image": "/uploads/base/5fc64ea372b0dd78d51159dc-base-image.webp"
+      },
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "657089638db3adca1009f4ca",
+        "name": "Atomic Defense CQCM 防弹面具（黑色）",
+        "image": "/uploads/base/657089638db3adca1009f4ca-base-image.webp"
+      },
+      {
+        "id": "6176a48d732a664031271438",
+        "name": "无头鬼面具",
+        "image": "/uploads/base/6176a48d732a664031271438-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "675ff11da6335de2280d492a",
+        "name": "Aklys Defense 迅猛龙 .300 Blackout 突击步枪",
+        "image": "/uploads/base/675ff11da6335de2280d492a-base-image.webp",
+        "ammo": [
+          {
+            "id": "5fd20ff893a8961fc660a954",
+            "name": ".300 Blackout AP",
+            "image": "/uploads/base/5fd20ff893a8961fc660a954-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d502e016a16a91e200bbbc",
+        "name": "AS“巨浪”MOD.4 9x39 特种突击步枪",
+        "image": "/uploads/base/68d502e016a16a91e200bbbc-base-image.webp",
+        "ammo": [
+          {
+            "id": "61962d879bb3d20b0946d385",
+            "name": "9x39毫米 PAB-9",
+            "image": "/uploads/base/61962d879bb3d20b0946d385-base-image.webp"
+          },
+          {
+            "id": "57a0e5022459774d1673f889",
+            "name": "9x39毫米 SP-6",
+            "image": "/uploads/base/57a0e5022459774d1673f889-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584147982459775a6c55e931",
+        "name": "AKS-74UB 5.45x39 短突击步枪",
+        "image": "/uploads/base/584147982459775a6c55e931-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60b7d76e2a3c79100f1979de",
+        "name": "CMMG Mk47 Mutant 7.62x39 突击步枪",
+        "image": "/uploads/base/60b7d76e2a3c79100f1979de-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584149ea2459775a6c55e940",
+        "name": "PP-91-01 雪松-B 9x18PM 冲锋枪",
+        "image": "/uploads/base/584149ea2459775a6c55e940-base-image.webp",
+        "ammo": [
+          {
+            "id": "5737218f245977612125ba51",
+            "name": "9x18毫米 PM SP8",
+            "image": "/uploads/base/5737218f245977612125ba51-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59411aa786f7747aeb37f9a5",
+        "name": "HK MP5 9x19 冲锋枪（海军三发点射）",
+        "image": "/uploads/base/59411aa786f7747aeb37f9a5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          },
+          {
+            "id": "5efb0da7a29a85116f6ea05f",
+            "name": "9x19毫米 7N31",
+            "image": "/uploads/base/5efb0da7a29a85116f6ea05f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251ee16cac650092f5d02",
+        "name": "TDI KRISS Vector Gen.2 .45 ACP 冲锋枪",
+        "image": "/uploads/base/5fd251ee16cac650092f5d02-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0d4f4bc50b58e81710f3",
+            "name": ".45 ACP Lasermatch FMJ",
+            "image": "/uploads/base/5efb0d4f4bc50b58e81710f3-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58dffca786f774083a256ab1",
+        "name": "SIG MPX 9x19 冲锋枪",
+        "image": "/uploads/base/58dffca786f774083a256ab1-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0e16aeb21837e749c7ff",
+            "name": "9x19毫米 QuakeMaker",
+            "image": "/uploads/base/5efb0e16aeb21837e749c7ff-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a327f6386f77479010da870",
+        "name": "谢尔久科夫 SR1MP 9x21 “斑蝰蛇” 半自动手枪",
+        "image": "/uploads/base/5a327f6386f77479010da870-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a26ac0ec4a28200741e1e18",
+            "name": "9x21毫米 SP13",
+            "image": "/uploads/base/5a26ac0ec4a28200741e1e18-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09315c5987b623d6e0ea1",
+        "name": "Magnum Research “沙漠之鹰”L5 .50 AE手枪",
+        "image": "/uploads/base/66b09315c5987b623d6e0ea1-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479fb29c15b12b9a480fb0",
+        "name": "列别杰夫 PL-15 9x19 手枪",
+        "image": "/uploads/base/60479fb29c15b12b9a480fb0-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "65764e1e2bc38ef78e076489": {
+    "id": "65764e1e2bc38ef78e076489",
+    "name": "Knight",
+    "avatar": "/uploads/boss/65764e1e2bc38ef78e076489-8.webp",
+    "spawns": [
+      {
+        "map": "海关",
+        "map_id": "56f40101d2720b2a4d8b45d6",
+        "rate": "20%",
+        "areas": "新烂尾楼"
+      },
+      {
+        "map": "森林",
+        "map_id": "5704e3c2d2720bac5b8b4567",
+        "rate": "20%",
+        "areas": "Scav营地"
+      },
+      {
+        "map": "灯塔",
+        "map_id": "5704e4dad2720bb55b8b4567",
+        "rate": "20%",
+        "areas": "蓝顶豪宅"
+      },
+      {
+        "map": "海岸线",
+        "map_id": "5704e554d2720bac5b8b456e",
+        "rate": "20%",
+        "areas": "气象站"
+      },
+      {
+        "map": "破冰船",
+        "map_id": "69af492a4819ea4ba10a69c5",
+        "rate": "100%",
+        "areas": "一层医疗区"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "58d3db5386f77426186285a0",
+        "name": "M67手榴弹",
+        "image": "/uploads/base/58d3db5386f77426186285a0-base-image.webp"
+      },
+      {
+        "id": "5448be9a4bdc2dfd2f8b456a",
+        "name": "RGD-5手榴弹",
+        "image": "/uploads/base/5448be9a4bdc2dfd2f8b456a-base-image.webp"
+      },
+      {
+        "id": "617aa4dd8166f034d57de9c5",
+        "name": "M18烟雾弹 （绿色）",
+        "image": "/uploads/base/617aa4dd8166f034d57de9c5-base-image.webp"
+      },
+      {
+        "id": "62963c18dbc8ab5f0d382d0b",
+        "name": "Death Knight面具",
+        "image": "/uploads/base/62963c18dbc8ab5f0d382d0b-base-image.webp"
+      },
+      {
+        "id": "628b9c7d45122232a872358f",
+        "name": "Crye Precision CPC 插板胸挂（Goons 特别版）",
+        "image": "/uploads/base/628b9c7d45122232a872358f-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "707265736574000000000002",
+        "name": "FN SCAR-H X-17 7.62x51突击步枪",
+        "image": "/uploads/base/707265736574000000000002-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "6768c25aa7b238f14a08d3f6",
+            "name": "7.62x51毫米 M80A1",
+            "image": "/uploads/base/6768c25aa7b238f14a08d3f6-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6193e4fae693542ea37d11c6",
+        "name": "FN SCAR-H 7.62x51 突击步枪 (FDE)",
+        "image": "/uploads/base/6193e4fae693542ea37d11c6-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "6768c25aa7b238f14a08d3f6",
+            "name": "7.62x51毫米 M80A1",
+            "image": "/uploads/base/6768c25aa7b238f14a08d3f6-base-image.webp"
+          },
+          {
+            "id": "5a6086ea4f39f99cd479502f",
+            "name": "7.62x51毫米 M61",
+            "image": "/uploads/base/5a6086ea4f39f99cd479502f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e035eb586f774756048ec12",
+        "name": "沙漠科技 MDR 7.62x51 突击步枪",
+        "image": "/uploads/base/5e035eb586f774756048ec12-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          },
+          {
+            "id": "5a6086ea4f39f99cd479502f",
+            "name": "7.62x51毫米 M61",
+            "image": "/uploads/base/5a6086ea4f39f99cd479502f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60b7d76e2a3c79100f1979de",
+        "name": "CMMG Mk47 Mutant 7.62x39 突击步枪",
+        "image": "/uploads/base/60b7d76e2a3c79100f1979de-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7af5a8532cf95ee0a0dbd",
+            "name": "7.62x39毫米 FMJ",
+            "image": "/uploads/base/64b7af5a8532cf95ee0a0dbd-base-image.webp"
+          },
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "657eb3773271d8578610fe28",
+        "name": "SIG MCX SPEAR 6.8x51突击步枪",
+        "image": "/uploads/base/657eb3773271d8578610fe28-base-image.webp",
+        "ammo": [
+          {
+            "id": "6529302b8c26af6326029fb7",
+            "name": "6.8x51毫米 SIG FMJ",
+            "image": "/uploads/base/6529302b8c26af6326029fb7-base-image.webp"
+          },
+          {
+            "id": "6529243824cbe3c74a05e5c1",
+            "name": "6.8x51毫米 SIG Hybrid",
+            "image": "/uploads/base/6529243824cbe3c74a05e5c1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a88acfb86f77457fd2c0d8f",
+        "name": "Glock 17 9x19 手枪",
+        "image": "/uploads/base/5a88acfb86f77457fd2c0d8f-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7bbb74b75259c590fa897",
+            "name": "9x19毫米 FMJ M882",
+            "image": "/uploads/base/64b7bbb74b75259c590fa897-base-image.webp"
+          },
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5b439b1f86f7744fd8059cbe",
+        "name": "GLOCK 18C 9x19 冲锋手枪",
+        "image": "/uploads/base/5b439b1f86f7744fd8059cbe-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09380ed57696ce626c08b",
+        "name": "Magnum Research “沙漠之鹰”L6 .50 AE手枪（白色虎纹）",
+        "image": "/uploads/base/66b09380ed57696ce626c08b-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575d9d8945bf78edd04c42b": {
+    "id": "6575d9d8945bf78edd04c42b",
+    "name": "Partisan",
+    "avatar": "/uploads/boss/6575d9d8945bf78edd04c42b-1.webp",
+    "spawns": [
+      {
+        "map": "海关",
+        "map_id": "56f40101d2720b2a4d8b45d6",
+        "rate": "25%",
+        "areas": "全图刷新"
+      },
+      {
+        "map": "森林",
+        "map_id": "5704e3c2d2720bac5b8b4567",
+        "rate": "25%",
+        "areas": "全图刷新"
+      },
+      {
+        "map": "灯塔",
+        "map_id": "5704e4dad2720bb55b8b4567",
+        "rate": "25%",
+        "areas": "全图刷新"
+      },
+      {
+        "map": "海岸线",
+        "map_id": "5704e554d2720bac5b8b456e",
+        "rate": "25%",
+        "areas": "全图刷新"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "67b49e7335dec48e3e05e057",
+        "name": "F-1手榴弹（短引信）",
+        "image": "/uploads/base/67b49e7335dec48e3e05e057-base-image.webp"
+      },
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "5448be9a4bdc2dfd2f8b456a",
+        "name": "RGD-5手榴弹",
+        "image": "/uploads/base/5448be9a4bdc2dfd2f8b456a-base-image.webp"
+      },
+      {
+        "id": "5e340dcdcb6d5863cc5e5efb",
+        "name": "VOG-25 Khattabka 简易手榴弹",
+        "image": "/uploads/base/5e340dcdcb6d5863cc5e5efb-base-image.webp"
+      },
+      {
+        "id": "617fd91e5539a84ec44ce155",
+        "name": "RGN手榴弹",
+        "image": "/uploads/base/617fd91e5539a84ec44ce155-base-image.webp"
+      },
+      {
+        "id": "54491bb74bdc2d09088b4567",
+        "name": "ER“支点”刺刀",
+        "image": "/uploads/base/54491bb74bdc2d09088b4567-base-image.webp"
+      },
+      {
+        "id": "5c012ffc0db834001d23f03f",
+        "name": "野营斧",
+        "image": "/uploads/base/5c012ffc0db834001d23f03f-base-image.webp"
+      },
+      {
+        "id": "5c0126f40db834002a125382",
+        "name": "Red Rebel冰镐",
+        "image": "/uploads/base/5c0126f40db834002a125382-base-image.webp"
+      },
+      {
+        "id": "66a9f98f3bd5a41b162030f4",
+        "name": "Partizan的包",
+        "image": "/uploads/base/66a9f98f3bd5a41b162030f4-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "67a328326e3613a197068d05",
+        "name": "RShG-2 72.5 毫米火箭发射器",
+        "image": "/uploads/base/67a328326e3613a197068d05-base-image.webp",
+        "ammo": [
+          {
+            "id": "67446fdd752be02c220f27b3",
+            "name": "ShG-2 反人员火箭弹",
+            "image": "/uploads/base/67446fdd752be02c220f27b3-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "64c1525e3319a1cf380c4e09",
+        "name": "托卡列夫 AVT-40 7.62x54R 自动步枪",
+        "image": "/uploads/base/64c1525e3319a1cf380c4e09-base-image.webp",
+        "ammo": [
+          {
+            "id": "560d61e84bdc2da74d8b4571",
+            "name": "7.62x54R SNB",
+            "image": "/uploads/base/560d61e84bdc2da74d8b4571-base-image.webp"
+          },
+          {
+            "id": "5e023d48186a883be655e551",
+            "name": "7.62x54R 7N37",
+            "image": "/uploads/base/5e023d48186a883be655e551-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c0c1d2b86f77401c119d01f",
+        "name": "AKS-74 5.45x39 突击步枪",
+        "image": "/uploads/base/5c0c1d2b86f77401c119d01f-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7e2b86f7740874790e20",
+        "name": "AK-103 7.62x39 突击步枪",
+        "image": "/uploads/base/5acf7e2b86f7740874790e20-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4ab8886f7747d0f66429a",
+        "name": "AKMSN 7.62x39 突击步枪",
+        "image": "/uploads/base/5ac4ab8886f7747d0f66429a-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a327f4a86f774766866140b",
+        "name": "AKMS 7.62x39 突击步枪",
+        "image": "/uploads/base/5a327f4a86f774766866140b-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584148f2245977598f1ad387",
+        "name": "MP-133 12 铅径泵动式霰弹枪",
+        "image": "/uploads/base/584148f2245977598f1ad387-base-image.webp",
+        "ammo": [
+          {
+            "id": "560d5e524bdc2d25448b4571",
+            "name": "12/70 7毫米鹿弹",
+            "image": "/uploads/base/560d5e524bdc2d25448b4571-base-image.webp"
+          },
+          {
+            "id": "5d6e6911a4b9361bd5780d52",
+            "name": "12/70 箭形弹",
+            "image": "/uploads/base/5d6e6911a4b9361bd5780d52-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414907245977598f1ad38d",
+        "name": "MP-153 12铅径半自动霰弹枪",
+        "image": "/uploads/base/58414907245977598f1ad38d-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e6911a4b9361bd5780d52",
+            "name": "12/70 箭形弹",
+            "image": "/uploads/base/5d6e6911a4b9361bd5780d52-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60b7c28ee53e4c5c8945dd73",
+        "name": "MP-155 12铅径半自动霰弹枪",
+        "image": "/uploads/base/60b7c28ee53e4c5c8945dd73-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b8ee384b75259c590fa89b",
+            "name": "12/70 “食人鱼”",
+            "image": "/uploads/base/64b8ee384b75259c590fa89b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6198e2ddef80673cae5d1c87",
+        "name": "MTs-255-12 12铅径转轮霰弹枪",
+        "image": "/uploads/base/6198e2ddef80673cae5d1c87-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b8ee384b75259c590fa89b",
+            "name": "12/70 “食人鱼”",
+            "image": "/uploads/base/64b8ee384b75259c590fa89b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6197d1f3585c515a052ad88f",
+        "name": "MP-43-1C 12 铅径双管霰弹枪",
+        "image": "/uploads/base/6197d1f3585c515a052ad88f-base-image.webp",
+        "ammo": [
+          {
+            "id": "560d5e524bdc2d25448b4571",
+            "name": "12/70 7毫米鹿弹",
+            "image": "/uploads/base/560d5e524bdc2d25448b4571-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4accf86f774181345c3d7",
+        "name": "斯捷奇金 APS 9x18PM 冲锋手枪",
+        "image": "/uploads/base/5ac4accf86f774181345c3d7-base-image.webp",
+        "ammo": [
+          {
+            "id": "5737218f245977612125ba51",
+            "name": "9x18毫米 PM SP8",
+            "image": "/uploads/base/5737218f245977612125ba51-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6570e479a6560e4ee50c2b02": {
+    "id": "6570e479a6560e4ee50c2b02",
+    "name": "Reshala",
+    "avatar": "/uploads/boss/6570e479a6560e4ee50c2b02-2.webp",
+    "spawns": [
+      {
+        "map": "海关",
+        "map_id": "56f40101d2720b2a4d8b45d6",
+        "rate": "60%",
+        "areas": "宿舍楼、新烂尾楼、新加油站"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "5aa2b9ede5b5b000137b758b",
+        "name": "Kinda牛仔帽",
+        "image": "/uploads/base/5aa2b9ede5b5b000137b758b-base-image.webp"
+      },
+      {
+        "id": "60bf74184a63fc79b60c57f6",
+        "name": "Bomber 无檐小便帽",
+        "image": "/uploads/base/60bf74184a63fc79b60c57f6-base-image.webp"
+      },
+      {
+        "id": "61c18db6dfd64163ea78fbb4",
+        "name": "皮帽",
+        "image": "/uploads/base/61c18db6dfd64163ea78fbb4-base-image.webp"
+      },
+      {
+        "id": "61c18d83b00456371a66814b",
+        "name": "气焊护目镜",
+        "image": "/uploads/base/61c18d83b00456371a66814b-base-image.webp"
+      },
+      {
+        "id": "5d6d2ef3a4b93618084f58bd",
+        "name": "雷硼飞行员墨镜",
+        "image": "/uploads/base/5d6d2ef3a4b93618084f58bd-base-image.webp"
+      },
+      {
+        "id": "5aa2b986e5b5b00014028f4c",
+        "name": "Dundukk运动太阳镜",
+        "image": "/uploads/base/5aa2b986e5b5b00014028f4c-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "68d6662644990caf770b8a2e",
+        "name": "NL545 (GP) 5.45x39 突击步枪",
+        "image": "/uploads/base/68d6662644990caf770b8a2e-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7dd986f774486e1281bf",
+        "name": "AK-101 5.56x45 突击步枪",
+        "image": "/uploads/base/5acf7dd986f774486e1281bf-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d5ae286f7741e46554302",
+            "name": "5.56x45毫米 Warmageddon",
+            "image": "/uploads/base/5c0d5ae286f7741e46554302-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7dfc86f774401e19c390",
+        "name": "AK-102 5.56x45 突击步枪",
+        "image": "/uploads/base/5acf7dfc86f774401e19c390-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d5ae286f7741e46554302",
+            "name": "5.56x45毫米 Warmageddon",
+            "image": "/uploads/base/5c0d5ae286f7741e46554302-base-image.webp"
+          },
+          {
+            "id": "59e6920f86f77411d82aa167",
+            "name": "5.56x45毫米 FMJ",
+            "image": "/uploads/base/59e6920f86f77411d82aa167-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d6697620029562570c586c",
+        "name": "柯尔特 M16A1 5.56x45 突击步枪 M16A1E1",
+        "image": "/uploads/base/68d6697620029562570c586c-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e035eb586f774756048ec12",
+        "name": "沙漠科技 MDR 7.62x51 突击步枪",
+        "image": "/uploads/base/5e035eb586f774756048ec12-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e88277cce2b522ff2b1",
+            "name": "7.62x51毫米 Ultra Nosler",
+            "image": "/uploads/base/5e023e88277cce2b522ff2b1-base-image.webp"
+          },
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          },
+          {
+            "id": "6768c25aa7b238f14a08d3f6",
+            "name": "7.62x51毫米 M80A1",
+            "image": "/uploads/base/6768c25aa7b238f14a08d3f6-base-image.webp"
+          },
+          {
+            "id": "5a6086ea4f39f99cd479502f",
+            "name": "7.62x51毫米 M61",
+            "image": "/uploads/base/5a6086ea4f39f99cd479502f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251c90d9c95034825edb5",
+        "name": "TDI KRISS Vector Gen.2 9x19 冲锋枪",
+        "image": "/uploads/base/5fd251c90d9c95034825edb5-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7bbb74b75259c590fa897",
+            "name": "9x19毫米 FMJ M882",
+            "image": "/uploads/base/64b7bbb74b75259c590fa897-base-image.webp"
+          },
+          {
+            "id": "5efb0e16aeb21837e749c7ff",
+            "name": "9x19毫米 QuakeMaker",
+            "image": "/uploads/base/5efb0e16aeb21837e749c7ff-base-image.webp"
+          },
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          },
+          {
+            "id": "5a3c16fe86f77452b62de32a",
+            "name": "9x19毫米 Luger CCI",
+            "image": "/uploads/base/5a3c16fe86f77452b62de32a-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58dffca786f774083a256ab1",
+        "name": "SIG MPX 9x19 冲锋枪",
+        "image": "/uploads/base/58dffca786f774083a256ab1-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c3df7d588a4501f290594e5",
+            "name": "9x19毫米 绿色曳光弹",
+            "image": "/uploads/base/5c3df7d588a4501f290594e5-base-image.webp"
+          },
+          {
+            "id": "5efb0da7a29a85116f6ea05f",
+            "name": "9x19毫米 7N31",
+            "image": "/uploads/base/5efb0da7a29a85116f6ea05f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c98bd7386f7740cfb15654e",
+        "name": "沙漠科技 MDR 5.56x45 突击步枪",
+        "image": "/uploads/base/5c98bd7386f7740cfb15654e-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7e7986f774401e19c3a0",
+        "name": "AK-105 5.45x39 突击步枪",
+        "image": "/uploads/base/5acf7e7986f774401e19c3a0-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6764089eba9ecbb20a0052f4",
+        "name": "Saiga-12K 12 铅径自动霰弹枪",
+        "image": "/uploads/base/6764089eba9ecbb20a0052f4-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e6911a4b9361bd5780d52",
+            "name": "12/70 箭形弹",
+            "image": "/uploads/base/5d6e6911a4b9361bd5780d52-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "629711787af74c3ff577951d",
+        "name": "SAG AK-545 5.45x39截短卡宾枪",
+        "image": "/uploads/base/629711787af74c3ff577951d-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414a052459775a2b6d9f1e",
+        "name": "Saiga-12K ver.10 12铅径半自动霰弹枪",
+        "image": "/uploads/base/58414a052459775a2b6d9f1e-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68c4a4b9361b93413f79",
+            "name": "12/70 .50 BMG 简易独头弹",
+            "image": "/uploads/base/5d6e68c4a4b9361b93413f79-base-image.webp"
+          },
+          {
+            "id": "5d6e68a8a4b9360b6c0d54e2",
+            "name": "12/70 AP-20 穿甲独头弹",
+            "image": "/uploads/base/5d6e68a8a4b9360b6c0d54e2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59411aa786f7747aeb37f9a5",
+        "name": "HK MP5 9x19 冲锋枪（海军三发点射）",
+        "image": "/uploads/base/59411aa786f7747aeb37f9a5-base-image.webp",
+        "ammo": [
+          {
+            "id": "58864a4f2459770fcc257101",
+            "name": "9x19毫米 PSO gzh",
+            "image": "/uploads/base/58864a4f2459770fcc257101-base-image.webp"
+          },
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          },
+          {
+            "id": "5efb0da7a29a85116f6ea05f",
+            "name": "9x19毫米 7N31",
+            "image": "/uploads/base/5efb0da7a29a85116f6ea05f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b0916b1516622c22700a30",
+        "name": "IWI UZI PRO SMG 9x19冲锋枪",
+        "image": "/uploads/base/66b0916b1516622c22700a30-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c3df7d588a4501f290594e5",
+            "name": "9x19毫米 绿色曳光弹",
+            "image": "/uploads/base/5c3df7d588a4501f290594e5-base-image.webp"
+          },
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          },
+          {
+            "id": "5efb0da7a29a85116f6ea05f",
+            "name": "9x19毫米 7N31",
+            "image": "/uploads/base/5efb0da7a29a85116f6ea05f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d23376786f77459bb77d838",
+        "name": "FN P90 5.7x28 冲锋枪",
+        "image": "/uploads/base/5d23376786f77459bb77d838-base-image.webp",
+        "ammo": [
+          {
+            "id": "5cc80f67e4a949035e43bbba",
+            "name": "5.7x28毫米 SB193",
+            "image": "/uploads/base/5cc80f67e4a949035e43bbba-base-image.webp"
+          },
+          {
+            "id": "5cc80f53e4a949000e1ea4f8",
+            "name": "5.7x28毫米 L191",
+            "image": "/uploads/base/5cc80f53e4a949000e1ea4f8-base-image.webp"
+          },
+          {
+            "id": "5cc80f38e4a949001152b560",
+            "name": "5.7x28毫米 SS190",
+            "image": "/uploads/base/5cc80f38e4a949001152b560-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5b44abe986f774283e2e3512",
+        "name": "托卡列夫 TT-33 7.62x25 黄金手枪",
+        "image": "/uploads/base/5b44abe986f774283e2e3512-base-image.webp",
+        "ammo": [
+          {
+            "id": "5736026a245977644601dc61",
+            "name": "7.62x25毫米TT P gl",
+            "image": "/uploads/base/5736026a245977644601dc61-base-image.webp"
+          },
+          {
+            "id": "68c15b4bb30038a118088bd6",
+            "name": "7.62x25毫米 TT M856A1",
+            "image": "/uploads/base/68c15b4bb30038a118088bd6-base-image.webp"
+          },
+          {
+            "id": "68c15a033173b556890b5959",
+            "name": "7.62x25毫米 TT M855A1",
+            "image": "/uploads/base/68c15a033173b556890b5959-base-image.webp"
+          },
+          {
+            "id": "68c15f77ed3d7df9220debd6",
+            "name": "7.62x25毫米 TT M995",
+            "image": "/uploads/base/68c15f77ed3d7df9220debd6-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a88acfb86f77457fd2c0d8f",
+        "name": "Glock 17 9x19 手枪",
+        "image": "/uploads/base/5a88acfb86f77457fd2c0d8f-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479fb29c15b12b9a480fb0",
+        "name": "列别杰夫 PL-15 9x19 手枪",
+        "image": "/uploads/base/60479fb29c15b12b9a480fb0-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "619d267f36b5be1f3236f9ba",
+        "name": "HK USP .45 ACP手枪",
+        "image": "/uploads/base/619d267f36b5be1f3236f9ba-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6570e5100b57c03ec90b970a": {
+    "id": "6570e5100b57c03ec90b970a",
+    "name": "Shturman",
+    "avatar": "/uploads/boss/6570e5100b57c03ec90b970a-1.webp",
+    "spawns": [
+      {
+        "map": "森林",
+        "map_id": "5704e3c2d2720bac5b8b4567",
+        "rate": "60%",
+        "areas": "伐木场"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "54491bb74bdc2d09088b4567",
+        "name": "ER“支点”刺刀",
+        "image": "/uploads/base/54491bb74bdc2d09088b4567-base-image.webp"
+      },
+      {
+        "id": "57e26fc7245977162a14b800",
+        "name": "A-2607 95Kh18 匕首",
+        "image": "/uploads/base/57e26fc7245977162a14b800-base-image.webp"
+      },
+      {
+        "id": "57e26ea924597715ca604a09",
+        "name": "A-2607 大马士革钢匕首",
+        "image": "/uploads/base/57e26ea924597715ca604a09-base-image.webp"
+      },
+      {
+        "id": "5c012ffc0db834001d23f03f",
+        "name": "野营斧",
+        "image": "/uploads/base/5c012ffc0db834001d23f03f-base-image.webp"
+      },
+      {
+        "id": "5c010e350db83400232feec7",
+        "name": "SP-8生存砍刀",
+        "image": "/uploads/base/5c010e350db83400232feec7-base-image.webp"
+      },
+      {
+        "id": "5c0126f40db834002a125382",
+        "name": "Red Rebel冰镐",
+        "image": "/uploads/base/5c0126f40db834002a125382-base-image.webp"
+      },
+      {
+        "id": "601948682627df266209af05",
+        "name": "UVSR“针叶林-1”求生砍刀",
+        "image": "/uploads/base/601948682627df266209af05-base-image.webp"
+      },
+      {
+        "id": "56e335e4d2720b6c058b456d",
+        "name": "Scav背包",
+        "image": "/uploads/base/56e335e4d2720b6c058b456d-base-image.webp"
+      },
+      {
+        "id": "5ca20d5986f774331e7c9602",
+        "name": "WARTECH 金雕 BB-102 背包 (A-TACS FG 迷彩)",
+        "image": "/uploads/base/5ca20d5986f774331e7c9602-base-image.webp"
+      },
+      {
+        "id": "618cfae774bb2d036a049e7c",
+        "name": "LBT-1476A 3 日行军背包（林地迷彩）",
+        "image": "/uploads/base/618cfae774bb2d036a049e7c-base-image.webp"
+      },
+      {
+        "id": "6038d614d10cbf667352dd44",
+        "name": "Hazard 4 Takedown 单肩背包（复合迷彩）",
+        "image": "/uploads/base/6038d614d10cbf667352dd44-base-image.webp"
+      },
+      {
+        "id": "5c0e805e86f774683f3dd637",
+        "name": "3V Gear Paratus 3 日干员战术背包（林地灰）",
+        "image": "/uploads/base/5c0e805e86f774683f3dd637-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "5c98be1e86f7741cc96ffd79",
+        "name": "德拉贡诺夫 SVDS 7.62x54R 半自动狙击步枪",
+        "image": "/uploads/base/5c98be1e86f7741cc96ffd79-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e77a2386f7742ee578960a",
+            "name": "7.62x54R 7N1狙击弹",
+            "image": "/uploads/base/59e77a2386f7742ee578960a-base-image.webp"
+          },
+          {
+            "id": "560d61e84bdc2da74d8b4571",
+            "name": "7.62x54R SNB",
+            "image": "/uploads/base/560d61e84bdc2da74d8b4571-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d6bd436be0692f9d08b6eb",
+        "name": "TKPD 9.3x64 突击卡宾枪",
+        "image": "/uploads/base/68d6bd436be0692f9d08b6eb-base-image.webp",
+        "ammo": [
+          {
+            "id": "68aeed8a8906b00bc800fdd6",
+            "name": "9.3x64毫米 SP",
+            "image": "/uploads/base/68aeed8a8906b00bc800fdd6-base-image.webp"
+          },
+          {
+            "id": "68bac6ca653ee6b1e406d978",
+            "name": "9.3x64毫米 FMJ",
+            "image": "/uploads/base/68bac6ca653ee6b1e406d978-base-image.webp"
+          },
+          {
+            "id": "68bad8376cb22acf1107a586",
+            "name": "9.3x64毫米 7N33",
+            "image": "/uploads/base/68bad8376cb22acf1107a586-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6193e590069d61205d490dd8",
+        "name": "HK G28 7.62x51 精确射手步枪",
+        "image": "/uploads/base/6193e590069d61205d490dd8-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "6768c25aa7b238f14a08d3f6",
+            "name": "7.62x51毫米 M80A1",
+            "image": "/uploads/base/6768c25aa7b238f14a08d3f6-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7e7986f774401e19c3a0",
+        "name": "AK-105 5.45x39 突击步枪",
+        "image": "/uploads/base/5acf7e7986f774401e19c3a0-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "61962b617c6c7b169525f168",
+            "name": "5.45x39毫米 7N40",
+            "image": "/uploads/base/61962b617c6c7b169525f168-base-image.webp"
+          },
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575d9cf0546f8b1de093df2": {
+    "id": "6575d9cf0546f8b1de093df2",
+    "name": "Zryachiy",
+    "avatar": "/uploads/boss/6575d9cf0546f8b1de093df2-3.webp",
+    "spawns": [
+      {
+        "map": "灯塔",
+        "map_id": "5704e4dad2720bb55b8b4567",
+        "rate": "100%",
+        "areas": "岛屿"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "636270263f2495c26f00b007",
+        "name": "Zryachiy巴拉克拉瓦帽子",
+        "image": "/uploads/base/636270263f2495c26f00b007-base-image.webp"
+      },
+      {
+        "id": "63626d904aa74b8fe30ab426",
+        "name": "Zryachiy巴拉克拉瓦",
+        "image": "/uploads/base/63626d904aa74b8fe30ab426-base-image.webp"
+      },
+      {
+        "id": "63611865ba5b90db0c0399d1",
+        "name": "Azimut SS &quot;Khamelion&quot;胸挂（橄榄色）",
+        "image": "/uploads/base/63611865ba5b90db0c0399d1-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "5c98be1e86f7741cc96ffd79",
+        "name": "德拉贡诺夫 SVDS 7.62x54 半自动狙击步枪",
+        "image": "/uploads/base/5c98be1e86f7741cc96ffd79-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023cf8186a883be655e54f",
+            "name": "7.62x54R T-46M",
+            "image": "/uploads/base/5e023cf8186a883be655e54f-base-image.webp"
+          },
+          {
+            "id": "560d61e84bdc2da74d8b4571",
+            "name": "7.62x54R SNB",
+            "image": "/uploads/base/560d61e84bdc2da74d8b4571-base-image.webp"
+          },
+          {
+            "id": "5e023d48186a883be655e551",
+            "name": "7.62x54R 7N37",
+            "image": "/uploads/base/5e023d48186a883be655e551-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "707265736574000000000000",
+        "name": "TheAKGuy AK-50 .50 BMG 反器材步枪",
+        "image": "/uploads/base/707265736574000000000000-base-image.webp",
+        "ammo": [
+          {
+            "id": "67dc255ee3028a8b120efc48",
+            "name": ".50 BMG M33",
+            "image": "/uploads/base/67dc255ee3028a8b120efc48-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d6bd436be0692f9d08b6eb",
+        "name": "TKPD 9.3x64 突击卡宾枪",
+        "image": "/uploads/base/68d6bd436be0692f9d08b6eb-base-image.webp",
+        "ammo": [
+          {
+            "id": "68bac6ca653ee6b1e406d978",
+            "name": "9.3x64毫米 FMJ",
+            "image": "/uploads/base/68bac6ca653ee6b1e406d978-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584147732459775a2b6d9f12",
+        "name": "AKS-74U 5.45x39 短突击步枪",
+        "image": "/uploads/base/584147732459775a2b6d9f12-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff4a2d2720bbd668b456a",
+            "name": "5.45x39毫米 T",
+            "image": "/uploads/base/56dff4a2d2720bbd668b456a-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a327f6386f77479010da870",
+        "name": "谢尔久科夫 SR1MP 9x21 “斑蝰蛇” 半自动手枪",
+        "image": "/uploads/base/5a327f6386f77479010da870-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a269f97c4a282000b151807",
+            "name": "9x21毫米 SP10",
+            "image": "/uploads/base/5a269f97c4a282000b151807-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575d9b8945bf78edd04c427": {
+    "id": "6575d9b8945bf78edd04c427",
+    "name": "游荡者",
+    "avatar": "/uploads/boss/6575d9b8945bf78edd04c427-1.webp",
+    "spawns": [
+      {
+        "map": "灯塔",
+        "map_id": "5704e4dad2720bb55b8b4567",
+        "rate": "100%",
+        "areas": "蓝顶豪宅、红顶豪宅"
+      },
+      {
+        "map": "破冰船",
+        "map_id": "69af492a4819ea4ba10a69c5",
+        "rate": "100%",
+        "areas": "一层医疗区"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "58d3db5386f77426186285a0",
+        "name": "M67手榴弹",
+        "image": "/uploads/base/58d3db5386f77426186285a0-base-image.webp"
+      },
+      {
+        "id": "5448be9a4bdc2dfd2f8b456a",
+        "name": "RGD-5手榴弹",
+        "image": "/uploads/base/5448be9a4bdc2dfd2f8b456a-base-image.webp"
+      },
+      {
+        "id": "619256e5f8af2c1a4e1f5d92",
+        "name": "Model 7290闪光弹",
+        "image": "/uploads/base/619256e5f8af2c1a4e1f5d92-base-image.webp"
+      },
+      {
+        "id": "5a0c27731526d80618476ac4",
+        "name": "Zarya震撼手榴弹",
+        "image": "/uploads/base/5a0c27731526d80618476ac4-base-image.webp"
+      },
+      {
+        "id": "5645bcc04bdc2d363b8b4572",
+        "name": "Peltor ComTac 2 耳机（橄榄绿）",
+        "image": "/uploads/base/5645bcc04bdc2d363b8b4572-base-image.webp"
+      },
+      {
+        "id": "5aa2ba71e5b5b000137b758f",
+        "name": "MSA Sordin Supreme PRO-X/L有源耳机",
+        "image": "/uploads/base/5aa2ba71e5b5b000137b758f-base-image.webp"
+      },
+      {
+        "id": "5f60cd6cf2bcbb675b00dac6",
+        "name": "Walker&#039;s XCEL 500BT 数字耳机",
+        "image": "/uploads/base/5f60cd6cf2bcbb675b00dac6-base-image.webp"
+      },
+      {
+        "id": "66b5f6985891c84aab75ca76",
+        "name": "Peltor ComTac VI 耳机（狼棕色）",
+        "image": "/uploads/base/66b5f6985891c84aab75ca76-base-image.webp"
+      },
+      {
+        "id": "5bd073c986f7747f627e796c",
+        "name": "Kotton无檐小便帽",
+        "image": "/uploads/base/5bd073c986f7747f627e796c-base-image.webp"
+      },
+      {
+        "id": "5aa2b8d7e5b5b00014028f4a",
+        "name": "警帽",
+        "image": "/uploads/base/5aa2b8d7e5b5b00014028f4a-base-image.webp"
+      },
+      {
+        "id": "5aa2ba19e5b5b00014028f4e",
+        "name": "战术羊绒帽（黄褐色）",
+        "image": "/uploads/base/5aa2ba19e5b5b00014028f4e-base-image.webp"
+      },
+      {
+        "id": "5aa2a7e8e5b5b00016327c16",
+        "name": "USEC 棒球帽（灰褐色）",
+        "image": "/uploads/base/5aa2a7e8e5b5b00016327c16-base-image.webp"
+      },
+      {
+        "id": "5b40e61f5acfc4001a599bec",
+        "name": "USEC 棒球帽（黑色）",
+        "image": "/uploads/base/5b40e61f5acfc4001a599bec-base-image.webp"
+      },
+      {
+        "id": "5f60e6403b85f6263c14558c",
+        "name": "黑色贝雷帽",
+        "image": "/uploads/base/5f60e6403b85f6263c14558c-base-image.webp"
+      },
+      {
+        "id": "5aa2b9ede5b5b000137b758b",
+        "name": "Kinda牛仔帽",
+        "image": "/uploads/base/5aa2b9ede5b5b000137b758b-base-image.webp"
+      },
+      {
+        "id": "5c066ef40db834001966a595",
+        "name": "Armasight夜视镜头罩基座",
+        "image": "/uploads/base/5c066ef40db834001966a595-base-image.webp"
+      },
+      {
+        "id": "5fd8d28367cb5e077335170f",
+        "name": "Smoke巴拉克拉瓦头套",
+        "image": "/uploads/base/5fd8d28367cb5e077335170f-base-image.webp"
+      },
+      {
+        "id": "5ab8f85d86f7745cd93a1cf5",
+        "name": "提花头巾（绿色）",
+        "image": "/uploads/base/5ab8f85d86f7745cd93a1cf5-base-image.webp"
+      },
+      {
+        "id": "5b4325355acfc40019478126",
+        "name": "提花头巾（黄褐色）",
+        "image": "/uploads/base/5b4325355acfc40019478126-base-image.webp"
+      },
+      {
+        "id": "5b432f3d5acfc4704b4a1dfb",
+        "name": "Momex巴拉克拉瓦头套",
+        "image": "/uploads/base/5b432f3d5acfc4704b4a1dfb-base-image.webp"
+      },
+      {
+        "id": "5ab8f4ff86f77431c60d91ba",
+        "name": "幽灵头套",
+        "image": "/uploads/base/5ab8f4ff86f77431c60d91ba-base-image.webp"
+      },
+      {
+        "id": "572b7fa524597762b747ce82",
+        "name": "遮脸半面巾",
+        "image": "/uploads/base/572b7fa524597762b747ce82-base-image.webp"
+      },
+      {
+        "id": "5b432be65acfc433000ed01f",
+        "name": "6B34防破片护目镜",
+        "image": "/uploads/base/5b432be65acfc433000ed01f-base-image.webp"
+      },
+      {
+        "id": "59e770b986f7742cbd762754",
+        "name": "防破片护目镜",
+        "image": "/uploads/base/59e770b986f7742cbd762754-base-image.webp"
+      },
+      {
+        "id": "557ff21e4bdc2d89578b4586",
+        "name": "战术目镜",
+        "image": "/uploads/base/557ff21e4bdc2d89578b4586-base-image.webp"
+      },
+      {
+        "id": "61c18d83b00456371a66814b",
+        "name": "气焊护目镜",
+        "image": "/uploads/base/61c18d83b00456371a66814b-base-image.webp"
+      },
+      {
+        "id": "5d6d2ef3a4b93618084f58bd",
+        "name": "雷硼飞行员墨镜",
+        "image": "/uploads/base/5d6d2ef3a4b93618084f58bd-base-image.webp"
+      },
+      {
+        "id": "5c0d32fcd174af02a1659c75",
+        "name": "Pyramex Proximity防护眼镜",
+        "image": "/uploads/base/5c0d32fcd174af02a1659c75-base-image.webp"
+      },
+      {
+        "id": "5f60b34a41e30a4ab12a6947",
+        "name": "Galvion 凯门鳄 复合防弹头盔（灰色）",
+        "image": "/uploads/base/5f60b34a41e30a4ab12a6947-base-image.webp"
+      },
+      {
+        "id": "61bca7cda0eae612383adf57",
+        "name": "NFM &quot;HJELM&quot; 头盔",
+        "image": "/uploads/base/61bca7cda0eae612383adf57-base-image.webp"
+      },
+      {
+        "id": "5d5e7d28a4b936645d161203",
+        "name": "MSA ACH TC-2001 MICH系列头盔",
+        "image": "/uploads/base/5d5e7d28a4b936645d161203-base-image.webp"
+      },
+      {
+        "id": "5b40e4035acfc47a87740943",
+        "name": "HighCom Striker ACHHC IIIA 头盔（橄榄绿）",
+        "image": "/uploads/base/5b40e4035acfc47a87740943-base-image.webp"
+      },
+      {
+        "id": "5b40e3f35acfc40016388218",
+        "name": "HighCom Striker ACHHC IIIA 头盔（黑色）",
+        "image": "/uploads/base/5b40e3f35acfc40016388218-base-image.webp"
+      },
+      {
+        "id": "5e4bfc1586f774264f7582d3",
+        "name": "MSA Gallet TC 800 High Cut 作战头盔",
+        "image": "/uploads/base/5e4bfc1586f774264f7582d3-base-image.webp"
+      },
+      {
+        "id": "5a154d5cfcdbcb001a3b00da",
+        "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
+        "image": "/uploads/base/5a154d5cfcdbcb001a3b00da-base-image.webp"
+      },
+      {
+        "id": "5ac8d6885acfc400180ae7b0",
+        "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
+        "image": "/uploads/base/5ac8d6885acfc400180ae7b0-base-image.webp"
+      },
+      {
+        "id": "5ea17ca01412a1425304d1c0",
+        "name": "Diamond Age Bastion 头盔（黑色）",
+        "image": "/uploads/base/5ea17ca01412a1425304d1c0-base-image.webp"
+      },
+      {
+        "id": "69cbfe34c293038df7002963",
+        "name": "Crye Precision AirFrame 头盔（橄榄绿）",
+        "image": "/uploads/base/69cbfe34c293038df7002963-base-image.webp"
+      },
+      {
+        "id": "66b5f65ca7f72d197e70bcd6",
+        "name": "Ballistic Armor Co. Bastion头盔（黑色）",
+        "image": "/uploads/base/66b5f65ca7f72d197e70bcd6-base-image.webp"
+      },
+      {
+        "id": "66b5f661af44ca0014063c05",
+        "name": "Ballistic Armor Co. Bastion头盔（橄榄绿）",
+        "image": "/uploads/base/66b5f661af44ca0014063c05-base-image.webp"
+      },
+      {
+        "id": "66b5f666cad6f002ab7214c2",
+        "name": "Ballistic Armor Co. Bastion头盔（复合迷彩）",
+        "image": "/uploads/base/66b5f666cad6f002ab7214c2-base-image.webp"
+      },
+      {
+        "id": "5e00c1ad86f774747333222c",
+        "name": "Team Wendy EXFIL 防弹头盔（黑色）",
+        "image": "/uploads/base/5e00c1ad86f774747333222c-base-image.webp"
+      },
+      {
+        "id": "5e01ef6886f77445f643baa4",
+        "name": "Team Wendy EXFIL 防弹头盔（狼棕色）",
+        "image": "/uploads/base/5e01ef6886f77445f643baa4-base-image.webp"
+      },
+      {
+        "id": "5648a7494bdc2d9d488b4583",
+        "name": "PACA 软质防弹背心",
+        "image": "/uploads/base/5648a7494bdc2d9d488b4583-base-image.webp"
+      },
+      {
+        "id": "5ab8e4ed86f7742d8e50c7fa",
+        "name": "MF-UNTAR防弹背心",
+        "image": "/uploads/base/5ab8e4ed86f7742d8e50c7fa-base-image.webp"
+      },
+      {
+        "id": "609e8540d5c319764c2bc2e9",
+        "name": "NFM THOR 隐蔽型强化防弹背心",
+        "image": "/uploads/base/609e8540d5c319764c2bc2e9-base-image.webp"
+      },
+      {
+        "id": "5c0e655586f774045612eeb2",
+        "name": "HighCom Trooper TFO 防弹背心（复合迷彩）",
+        "image": "/uploads/base/5c0e655586f774045612eeb2-base-image.webp"
+      },
+      {
+        "id": "5b44d0de86f774503d30cba8",
+        "name": "IOTV Gen4 防弹衣（高机动型，复合迷彩）",
+        "image": "/uploads/base/5b44d0de86f774503d30cba8-base-image.webp"
+      },
+      {
+        "id": "5b44cf1486f77431723e3d05",
+        "name": "IOTV Gen4 防弹衣（突击型，复合迷彩）",
+        "image": "/uploads/base/5b44cf1486f77431723e3d05-base-image.webp"
+      },
+      {
+        "id": "5fd4c474dd870108a754b241",
+        "name": "5.11 Hexgrid 插板背心",
+        "image": "/uploads/base/5fd4c474dd870108a754b241-base-image.webp"
+      },
+      {
+        "id": "5e4abb5086f77406975c9342",
+        "name": "LBT-6094A Slick 插板背心（黑色）",
+        "image": "/uploads/base/5e4abb5086f77406975c9342-base-image.webp"
+      },
+      {
+        "id": "6038b4b292ec1c3103795a0b",
+        "name": "LBT 6094A Slick 插板背心（黄褐色）",
+        "image": "/uploads/base/6038b4b292ec1c3103795a0b-base-image.webp"
+      },
+      {
+        "id": "6038b4ca92ec1c3103795a0d",
+        "name": "LBT 6094A Slick 插板背心（橄榄绿）",
+        "image": "/uploads/base/6038b4ca92ec1c3103795a0d-base-image.webp"
+      },
+      {
+        "id": "5b44c8ea86f7742d1627baf1",
+        "name": "Blackhawk! Commando胸挂（Desert Tan）",
+        "image": "/uploads/base/5b44c8ea86f7742d1627baf1-base-image.webp"
+      },
+      {
+        "id": "5f5f41f56760b4138443b352",
+        "name": "Direct Action Thunderbolt 紧凑型胸挂",
+        "image": "/uploads/base/5f5f41f56760b4138443b352-base-image.webp"
+      },
+      {
+        "id": "5d5d85c586f774279a21cbdb",
+        "name": "Haley Strategic D3CRX 胸挂（丛林绿）",
+        "image": "/uploads/base/5d5d85c586f774279a21cbdb-base-image.webp"
+      },
+      {
+        "id": "5e9db13186f7742f845ee9d3",
+        "name": "LBT-1961A 承重胸挂（MAS 灰色）",
+        "image": "/uploads/base/5e9db13186f7742f845ee9d3-base-image.webp"
+      },
+      {
+        "id": "5df8a42886f77412640e2e75",
+        "name": "Velocity Systems多用途巡逻背心",
+        "image": "/uploads/base/5df8a42886f77412640e2e75-base-image.webp"
+      },
+      {
+        "id": "61bc85697113f767765c7fe7",
+        "name": "Eagle Industries MMAC 插板胸挂 （丛林绿）",
+        "image": "/uploads/base/61bc85697113f767765c7fe7-base-image.webp"
+      },
+      {
+        "id": "61bcc89aef0f505f0c6cd0fc",
+        "name": "FirstSpear Strandhogg 插板胸挂（丛林绿）",
+        "image": "/uploads/base/61bcc89aef0f505f0c6cd0fc-base-image.webp"
+      },
+      {
+        "id": "544a5caa4bdc2d1a388b4568",
+        "name": "Crye Precision AVS 插板胸挂（丛林绿）",
+        "image": "/uploads/base/544a5caa4bdc2d1a388b4568-base-image.webp"
+      },
+      {
+        "id": "5b44cad286f77402a54ae7e5",
+        "name": "5.11 Tactical TacTec 插板胸挂（丛林绿）",
+        "image": "/uploads/base/5b44cad286f77402a54ae7e5-base-image.webp"
+      },
+      {
+        "id": "60a3c68c37ea821725773ef5",
+        "name": "CQC 鱼鹰 MK4A 防弹胸挂（防护型，多地形迷彩）",
+        "image": "/uploads/base/60a3c68c37ea821725773ef5-base-image.webp"
+      },
+      {
+        "id": "6034d103ca006d2dca39b3f0",
+        "name": "Hazard 4 Takedown 单肩背包（黑色）",
+        "image": "/uploads/base/6034d103ca006d2dca39b3f0-base-image.webp"
+      },
+      {
+        "id": "6038d614d10cbf667352dd44",
+        "name": "Hazard 4 Takedown 单肩背包（复合迷彩）",
+        "image": "/uploads/base/6038d614d10cbf667352dd44-base-image.webp"
+      },
+      {
+        "id": "60a272cc93ef783291411d8e",
+        "name": "Hazard 4 Drawbridge 背包（黄褐色）",
+        "image": "/uploads/base/60a272cc93ef783291411d8e-base-image.webp"
+      },
+      {
+        "id": "618bb76513f5097c8d5aa2d5",
+        "name": "Gruppa 99 T20背包（茶褐色）",
+        "image": "/uploads/base/618bb76513f5097c8d5aa2d5-base-image.webp"
+      },
+      {
+        "id": "619cf0335771dd3c390269ae",
+        "name": "Gruppa 99 T20背包 （复合迷彩）",
+        "image": "/uploads/base/619cf0335771dd3c390269ae-base-image.webp"
+      },
+      {
+        "id": "618cfae774bb2d036a049e7c",
+        "name": "LBT-1476A 3 日行军背包（林地迷彩）",
+        "image": "/uploads/base/618cfae774bb2d036a049e7c-base-image.webp"
+      },
+      {
+        "id": "5f5e467b0bc58666c37e7821",
+        "name": "Eberlestock F5 弹簧刀 背包（干土色）",
+        "image": "/uploads/base/5f5e467b0bc58666c37e7821-base-image.webp"
+      },
+      {
+        "id": "6034d2d697633951dc245ea6",
+        "name": "Eberlestock G2 Gunslinger II 背包（干土色）",
+        "image": "/uploads/base/6034d2d697633951dc245ea6-base-image.webp"
+      },
+      {
+        "id": "5f5e46b96bdad616ad46d613",
+        "name": "Eberlestock F4 终结者 承重背包（虎纹迷彩）",
+        "image": "/uploads/base/5f5e46b96bdad616ad46d613-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "657eb3773271d8578610fe28",
+        "name": "SIG MCX SPEAR 6.8x51突击步枪",
+        "image": "/uploads/base/657eb3773271d8578610fe28-base-image.webp",
+        "ammo": [
+          {
+            "id": "6529302b8c26af6326029fb7",
+            "name": "6.8x51毫米 SIG FMJ",
+            "image": "/uploads/base/6529302b8c26af6326029fb7-base-image.webp"
+          },
+          {
+            "id": "6529243824cbe3c74a05e5c1",
+            "name": "6.8x51毫米 SIG Hybrid",
+            "image": "/uploads/base/6529243824cbe3c74a05e5c1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5af08cf886f774223c269184",
+        "name": "柯尔特 M4A1 5.56x45 卡宾枪 Carbine",
+        "image": "/uploads/base/5af08cf886f774223c269184-base-image.webp",
+        "ammo": [
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          },
+          {
+            "id": "59e68f6f86f7746c9f75e846",
+            "name": "5.56x45毫米 M856",
+            "image": "/uploads/base/59e68f6f86f7746c9f75e846-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c0d1e9386f77440120288b7",
+        "name": "HK 416A5 5.56x45 突击步枪",
+        "image": "/uploads/base/5c0d1e9386f77440120288b7-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e68f6f86f7746c9f75e846",
+            "name": "5.56x45毫米 M856",
+            "image": "/uploads/base/59e68f6f86f7746c9f75e846-base-image.webp"
+          },
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "63986752a28b76105a33c095",
+        "name": "Steyr AUG A3 5.56x45突击步枪",
+        "image": "/uploads/base/63986752a28b76105a33c095-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6297738b9f1b474e440c45b5",
+        "name": "HK G36 5.56x45 突击步枪",
+        "image": "/uploads/base/6297738b9f1b474e440c45b5-base-image.webp",
+        "ammo": [
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6193e18de693542ea37d11b3",
+        "name": "FN SCAR-L 5.56x45突击步枪 LB",
+        "image": "/uploads/base/6193e18de693542ea37d11b3-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e6920f86f77411d82aa167",
+            "name": "5.56x45毫米 FMJ",
+            "image": "/uploads/base/59e6920f86f77411d82aa167-base-image.webp"
+          },
+          {
+            "id": "59e68f6f86f7746c9f75e846",
+            "name": "5.56x45毫米 M856",
+            "image": "/uploads/base/59e68f6f86f7746c9f75e846-base-image.webp"
+          },
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7db286f7743a9c7092e3",
+        "name": "AK-74M 5.45x39 突击步枪",
+        "image": "/uploads/base/5acf7db286f7743a9c7092e3-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7e4c86f774499a3f3bdd",
+        "name": "AK-104 7.62x39 突击步枪",
+        "image": "/uploads/base/5acf7e4c86f774499a3f3bdd-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59e8d2ab86f77407f03fc9c2",
+        "name": "AKM 7.62x39 突击步枪",
+        "image": "/uploads/base/59e8d2ab86f77407f03fc9c2-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60b7d76e2a3c79100f1979de",
+        "name": "CMMG Mk47 Mutant 7.62x39 突击步枪",
+        "image": "/uploads/base/60b7d76e2a3c79100f1979de-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "62972a7d91492d1a34152fbe",
+        "name": "Rifle Dynamics RD-704 7.62x39突击步枪",
+        "image": "/uploads/base/62972a7d91492d1a34152fbe-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251a31189a17bcc172662",
+        "name": "SIG MCX .300 Blackout 突击步枪",
+        "image": "/uploads/base/5fd251a31189a17bcc172662-base-image.webp",
+        "ammo": [
+          {
+            "id": "5fbe3ffdf8b6a877a729ea82",
+            "name": ".300 Blackout BPZ FMJ",
+            "image": "/uploads/base/5fbe3ffdf8b6a877a729ea82-base-image.webp"
+          },
+          {
+            "id": "64b8725c4b75259c590fa899",
+            "name": ".300 Blackout CBJ",
+            "image": "/uploads/base/64b8725c4b75259c590fa899-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5b439b5686f77428bd137424",
+        "name": "DS Arms SA-58 7.62x51 突击步枪",
+        "image": "/uploads/base/5b439b5686f77428bd137424-base-image.webp",
+        "ammo": [
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e03511086f7744ccb1fb6cf",
+        "name": "奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪",
+        "image": "/uploads/base/5e03511086f7744ccb1fb6cf-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e88277cce2b522ff2b1",
+            "name": "7.62x51毫米 Ultra Nosler",
+            "image": "/uploads/base/5e023e88277cce2b522ff2b1-base-image.webp"
+          },
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "5efb0c1bd79ff02a1f5e68d9",
+            "name": "7.62x51毫米 M993",
+            "image": "/uploads/base/5efb0c1bd79ff02a1f5e68d9-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251ee16cac650092f5d02",
+        "name": "TDI KRISS Vector Gen.2 .45 ACP 冲锋枪",
+        "image": "/uploads/base/5fd251ee16cac650092f5d02-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0cabfb3e451d70735af5",
+            "name": ".45 ACP AP",
+            "image": "/uploads/base/5efb0cabfb3e451d70735af5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "671a3daf0d3ec0f0fe04fad5",
+        "name": "MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪",
+        "image": "/uploads/base/671a3daf0d3ec0f0fe04fad5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e6806a4b936088465b17e",
+            "name": "12/70 Magnum 8.5 毫米鹿弹",
+            "image": "/uploads/base/5d6e6806a4b936088465b17e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d67d0affacb2bc8b07e468",
+        "name": "马林 MXLR .308 ME 杠杆步枪",
+        "image": "/uploads/base/68d67d0affacb2bc8b07e468-base-image.webp",
+        "ammo": [
+          {
+            "id": "67c540c3d0538d12ec036c08",
+            "name": ".308 ME",
+            "image": "/uploads/base/67c540c3d0538d12ec036c08-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "619d267f36b5be1f3236f9ba",
+        "name": "HK USP .45 ACP手枪",
+        "image": "/uploads/base/619d267f36b5be1f3236f9ba-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5f6762e964af6a2aa319deeb",
+        "name": "柯尔特 M45A1 .45 ACP 手枪",
+        "image": "/uploads/base/5f6762e964af6a2aa319deeb-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a88acfb86f77457fd2c0d8f",
+        "name": "Glock 17 9x19 手枪",
+        "image": "/uploads/base/5a88acfb86f77457fd2c0d8f-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          },
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d3f0bc986f7743cb332abdc",
+        "name": "伯莱塔 M9A3 9x19 手枪",
+        "image": "/uploads/base/5d3f0bc986f7743cb332abdc-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09315c5987b623d6e0ea1",
+        "name": "Magnum Research “沙漠之鹰”L5 .50 AE手枪",
+        "image": "/uploads/base/66b09315c5987b623d6e0ea1-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b0935ad11b1e4a1e1c9c04",
+        "name": "Magnum Research “沙漠之鹰”L6 .50 AE手枪",
+        "image": "/uploads/base/66b0935ad11b1e4a1e1c9c04-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6570e59b0b57c03ec90b970e": {
+    "id": "6570e59b0b57c03ec90b970e",
+    "name": "Sanitar",
+    "avatar": "/uploads/boss/6570e59b0b57c03ec90b970e-4.webp",
+    "spawns": [
+      {
+        "map": "海岸线",
+        "map_id": "5704e554d2720bac5b8b456e",
+        "rate": "60%",
+        "areas": "豪宅、警察局"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "601948682627df266209af05",
+        "name": "UVSR“针叶林-1”求生砍刀",
+        "image": "/uploads/base/601948682627df266209af05-base-image.webp"
+      },
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "5e4d34ca86f774264f758330",
+        "name": "Walker&#039;s Razor 数字耳机",
+        "image": "/uploads/base/5e4d34ca86f774264f758330-base-image.webp"
+      },
+      {
+        "id": "59e7715586f7742ee5789605",
+        "name": "呼吸面罩",
+        "image": "/uploads/base/59e7715586f7742ee5789605-base-image.webp"
+      },
+      {
+        "id": "676029e22749de558a0b7e69",
+        "name": "Aybolit 医生面具",
+        "image": "/uploads/base/676029e22749de558a0b7e69-base-image.webp"
+      },
+      {
+        "id": "5e997f0b86f7741ac73993e2",
+        "name": "Sanitar 包",
+        "image": "/uploads/base/5e997f0b86f7741ac73993e2-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "58414a3f2459775a77263531",
+        "name": "VSS “绞丝机”9x39 特种狙击步枪",
+        "image": "/uploads/base/58414a3f2459775a77263531-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0dfb82459774d3078b56c",
+            "name": "9x39毫米 SP-5",
+            "image": "/uploads/base/57a0dfb82459774d3078b56c-base-image.webp"
+          },
+          {
+            "id": "5c0d668f86f7747ccb7f13b2",
+            "name": "9x39毫米 SPP",
+            "image": "/uploads/base/5c0d668f86f7747ccb7f13b2-base-image.webp"
+          },
+          {
+            "id": "57a0e5022459774d1673f889",
+            "name": "9x39毫米 SP-6",
+            "image": "/uploads/base/57a0e5022459774d1673f889-base-image.webp"
+          },
+          {
+            "id": "5c0d688c86f77413ae3407b2",
+            "name": "9x39毫米 BP",
+            "image": "/uploads/base/5c0d688c86f77413ae3407b2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09282ae030a24a5663815",
+        "name": "SR-3M 9x39紧凑型突击步枪",
+        "image": "/uploads/base/66b09282ae030a24a5663815-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0e5022459774d1673f889",
+            "name": "9x39毫米 SP-6",
+            "image": "/uploads/base/57a0e5022459774d1673f889-base-image.webp"
+          },
+          {
+            "id": "5c0d688c86f77413ae3407b2",
+            "name": "9x39毫米 BP",
+            "image": "/uploads/base/5c0d688c86f77413ae3407b2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59dcdbb386f77417b03f350d",
+        "name": "西蒙诺夫 OP-SKS 7.62x39 卡宾枪",
+        "image": "/uploads/base/59dcdbb386f77417b03f350d-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4ad7586f7747d14551da3",
+        "name": "雷明顿 Model 870 12铅径泵动式霰弹枪",
+        "image": "/uploads/base/5ac4ad7586f7747d14551da3-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68b3a4b9361bca7e50b5",
+            "name": "12/70 Copper Sabot Premier 空尖独头弹",
+            "image": "/uploads/base/5d6e68b3a4b9361bca7e50b5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584149ea2459775a6c55e940",
+        "name": "PP-91-01 雪松-B 9x18PM 冲锋枪",
+        "image": "/uploads/base/584149ea2459775a6c55e940-base-image.webp",
+        "ammo": [
+          {
+            "id": "57372140245977611f70ee91",
+            "name": "9x18毫米 PM SP7",
+            "image": "/uploads/base/57372140245977611f70ee91-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4accf86f774181345c3d7",
+        "name": "斯捷奇金 APS 9x18PM 冲锋手枪",
+        "image": "/uploads/base/5ac4accf86f774181345c3d7-base-image.webp",
+        "ammo": [
+          {
+            "id": "573719762459775a626ccbc1",
+            "name": "9x18毫米 PM P",
+            "image": "/uploads/base/573719762459775a626ccbc1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b093bfae030a24a566381f",
+        "name": "Magnum Research “沙漠之鹰”Mk XIX .50 AE手枪",
+        "image": "/uploads/base/66b093bfae030a24a566381f-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575dd94945bf78edd04c43c": {
+    "id": "6575dd94945bf78edd04c43c",
+    "name": "俄军",
+    "avatar": "/uploads/boss/6575dd94945bf78edd04c43c-12.webp",
+    "spawns": [
+      {
+        "map": "海岸线",
+        "map_id": "5704e554d2720bac5b8b456e",
+        "rate": "100%",
+        "areas": "港口守卫"
+      },
+      {
+        "map": "码头",
+        "map_id": "65cc8f81a9aac3e77d0cfd3e",
+        "rate": "100%",
+        "areas": "全图刷新"
+      }
+    ],
+    "equipment": [],
+    "firearms": []
+  },
+  "6570e5674cc0d2ab1e05edbb": {
+    "id": "6570e5674cc0d2ab1e05edbb",
+    "name": "Glukhar",
+    "avatar": "/uploads/boss/6570e5674cc0d2ab1e05edbb-8.webp",
+    "spawns": [
+      {
+        "map": "储备站",
+        "map_id": "5704e5fad2720bc05b8b4567",
+        "rate": "60%",
+        "areas": "机头、机侧、飞机、黑白马、火车站、月台、地下仓库、气象站、合作撤离点"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "58d3db5386f77426186285a0",
+        "name": "M67手榴弹",
+        "image": "/uploads/base/58d3db5386f77426186285a0-base-image.webp"
+      },
+      {
+        "id": "5a16bb52fcdbcb001a3b00dc",
+        "name": "Wilcox Skull Lock头罩基座",
+        "image": "/uploads/base/5a16bb52fcdbcb001a3b00dc-base-image.webp"
+      },
+      {
+        "id": "5c066ef40db834001966a595",
+        "name": "Armasight夜视镜头罩基座",
+        "image": "/uploads/base/5c066ef40db834001966a595-base-image.webp"
+      },
+      {
+        "id": "5b432d215acfc4771e1c6624",
+        "name": "LZSh 轻型头盔（橄榄绿）",
+        "image": "/uploads/base/5b432d215acfc4771e1c6624-base-image.webp"
+      },
+      {
+        "id": "5f60b34a41e30a4ab12a6947",
+        "name": "Galvion 凯门鳄 复合防弹头盔（灰色）",
+        "image": "/uploads/base/5f60b34a41e30a4ab12a6947-base-image.webp"
+      },
+      {
+        "id": "5ea17ca01412a1425304d1c0",
+        "name": "Diamond Age Bastion 头盔（黑色）",
+        "image": "/uploads/base/5ea17ca01412a1425304d1c0-base-image.webp"
+      },
+      {
+        "id": "5a154d5cfcdbcb001a3b00da",
+        "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
+        "image": "/uploads/base/5a154d5cfcdbcb001a3b00da-base-image.webp"
+      },
+      {
+        "id": "5ac8d6885acfc400180ae7b0",
+        "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
+        "image": "/uploads/base/5ac8d6885acfc400180ae7b0-base-image.webp"
+      },
+      {
+        "id": "68bf405779c8186398099017",
+        "name": "Peltor TEP-300 战术耳塞（狼棕色）",
+        "image": "/uploads/base/68bf405779c8186398099017-base-image.webp"
+      },
+      {
+        "id": "5648a7494bdc2d9d488b4583",
+        "name": "PACA 软质防弹背心",
+        "image": "/uploads/base/5648a7494bdc2d9d488b4583-base-image.webp"
+      },
+      {
+        "id": "5d5d85c586f774279a21cbdb",
+        "name": "Haley Strategic D3CRX 胸挂（丛林绿）",
+        "image": "/uploads/base/5d5d85c586f774279a21cbdb-base-image.webp"
+      },
+      {
+        "id": "5f5f41f56760b4138443b352",
+        "name": "Direct Action Thunderbolt 紧凑型胸挂",
+        "image": "/uploads/base/5f5f41f56760b4138443b352-base-image.webp"
+      },
+      {
+        "id": "61bc85697113f767765c7fe7",
+        "name": "Eagle Industries MMAC 插板胸挂 （丛林绿）",
+        "image": "/uploads/base/61bc85697113f767765c7fe7-base-image.webp"
+      },
+      {
+        "id": "61bcc89aef0f505f0c6cd0fc",
+        "name": "FirstSpear Strandhogg 插板胸挂（丛林绿）",
+        "image": "/uploads/base/61bcc89aef0f505f0c6cd0fc-base-image.webp"
+      },
+      {
+        "id": "5c0e722886f7740458316a57",
+        "name": "ANA Tactical M1 插板胸挂（橄榄绿）",
+        "image": "/uploads/base/5c0e722886f7740458316a57-base-image.webp"
+      },
+      {
+        "id": "5ab8dced86f774646209ec87",
+        "name": "ANA Tactical M2 插板胸挂（橄榄绿）",
+        "image": "/uploads/base/5ab8dced86f774646209ec87-base-image.webp"
+      },
+      {
+        "id": "5c0e746986f7741453628fe5",
+        "name": "WARTECH TV-110 插板胸挂（灰褐色）",
+        "image": "/uploads/base/5c0e746986f7741453628fe5-base-image.webp"
+      },
+      {
+        "id": "544a5caa4bdc2d1a388b4568",
+        "name": "Crye Precision AVS 插板胸挂（丛林绿）",
+        "image": "/uploads/base/544a5caa4bdc2d1a388b4568-base-image.webp"
+      },
+      {
+        "id": "5d5d87f786f77427997cfaef",
+        "name": "Ars Arma A18 Skanda 插板胸挂（复合迷彩）",
+        "image": "/uploads/base/5d5d87f786f77427997cfaef-base-image.webp"
+      },
+      {
+        "id": "5b44cad286f77402a54ae7e5",
+        "name": "5.11 Tactical TacTec 插板胸挂（丛林绿）",
+        "image": "/uploads/base/5b44cad286f77402a54ae7e5-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "5d23467086f77443f37fc602",
+        "name": "ASh-12 12.7x55 突击步枪",
+        "image": "/uploads/base/5d23467086f77443f37fc602-base-image.webp",
+        "ammo": [
+          {
+            "id": "5cadf6ddae9215051e1c23b2",
+            "name": "12.7x55毫米 PS12",
+            "image": "/uploads/base/5cadf6ddae9215051e1c23b2-base-image.webp"
+          },
+          {
+            "id": "5cadf6eeae921500134b2799",
+            "name": "12.7x55毫米 PS12B",
+            "image": "/uploads/base/5cadf6eeae921500134b2799-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09282ae030a24a5663815",
+        "name": "SR-3M 9x39紧凑型突击步枪",
+        "image": "/uploads/base/66b09282ae030a24a5663815-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0dfb82459774d3078b56c",
+            "name": "9x39毫米 SP-5",
+            "image": "/uploads/base/57a0dfb82459774d3078b56c-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d502e016a16a91e200bbbc",
+        "name": "AS“巨浪”MOD.4 9x39 特种突击步枪",
+        "image": "/uploads/base/68d502e016a16a91e200bbbc-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d668f86f7747ccb7f13b2",
+            "name": "9x39毫米 SPP",
+            "image": "/uploads/base/5c0d668f86f7747ccb7f13b2-base-image.webp"
+          },
+          {
+            "id": "61962d879bb3d20b0946d385",
+            "name": "9x39毫米 PAB-9",
+            "image": "/uploads/base/61962d879bb3d20b0946d385-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4ad3686f774181345c3da",
+        "name": "春田 M1A 7.62x51 步枪",
+        "image": "/uploads/base/5ac4ad3686f774181345c3da-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "6768c25aa7b238f14a08d3f6",
+            "name": "7.62x51毫米 M80A1",
+            "image": "/uploads/base/6768c25aa7b238f14a08d3f6-base-image.webp"
+          },
+          {
+            "id": "5a6086ea4f39f99cd479502f",
+            "name": "7.62x51毫米 M61",
+            "image": "/uploads/base/5a6086ea4f39f99cd479502f-base-image.webp"
+          },
+          {
+            "id": "5efb0c1bd79ff02a1f5e68d9",
+            "name": "7.62x51毫米 M993",
+            "image": "/uploads/base/5efb0c1bd79ff02a1f5e68d9-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59b81f7386f77421ac688a0a",
+        "name": "PP-19-01 勇士 9x19 冲锋枪",
+        "image": "/uploads/base/59b81f7386f77421ac688a0a-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a3c16fe86f77452b62de32a",
+            "name": "9x19毫米 Luger CCI",
+            "image": "/uploads/base/5a3c16fe86f77452b62de32a-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4accf86f774181345c3d7",
+        "name": "斯捷奇金 APS 9x18PM 冲锋手枪",
+        "image": "/uploads/base/5ac4accf86f774181345c3d7-base-image.webp",
+        "ammo": [
+          {
+            "id": "573719762459775a626ccbc1",
+            "name": "9x18毫米 PM P",
+            "image": "/uploads/base/573719762459775a626ccbc1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4ac9486f774181345c3d2",
+        "name": "斯捷奇金 APB 9x18PM 消音型自动手枪",
+        "image": "/uploads/base/5ac4ac9486f774181345c3d2-base-image.webp",
+        "ammo": [
+          {
+            "id": "573719762459775a626ccbc1",
+            "name": "9x18毫米 PM P",
+            "image": "/uploads/base/573719762459775a626ccbc1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "619d267f36b5be1f3236f9ba",
+        "name": "HK USP .45 ACP手枪",
+        "image": "/uploads/base/619d267f36b5be1f3236f9ba-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5eb2968186f7746d1f1a4fd5",
+        "name": "柯尔特 M1911A1 .45 ACP 手枪",
+        "image": "/uploads/base/5eb2968186f7746d1f1a4fd5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5f6762e964af6a2aa319deeb",
+        "name": "柯尔特 M45A1 .45 ACP 手枪",
+        "image": "/uploads/base/5f6762e964af6a2aa319deeb-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479fb29c15b12b9a480fb0",
+        "name": "列别杰夫 PL-15 9x19 手枪",
+        "image": "/uploads/base/60479fb29c15b12b9a480fb0-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b093bfae030a24a566381f",
+        "name": "Magnum Research “沙漠之鹰”Mk XIX .50 AE手枪",
+        "image": "/uploads/base/66b093bfae030a24a566381f-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575d9c40546f8b1de093dee": {
+    "id": "6575d9c40546f8b1de093dee",
+    "name": "掠夺者",
+    "avatar": "/uploads/boss/6575d9c40546f8b1de093dee-1.webp",
+    "spawns": [
+      {
+        "map": "储备站",
+        "map_id": "5704e5fad2720bc05b8b4567",
+        "rate": "40%",
+        "areas": "地堡控制室、火车站"
+      },
+      {
+        "map": "实验室",
+        "map_id": "5b0fc42d86f7744a585f9105",
+        "rate": "60%",
+        "areas": "全图刷新"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "5bc9c1e2d4351e00367fbcf0",
+        "name": "古董斧头",
+        "image": "/uploads/base/5bc9c1e2d4351e00367fbcf0-base-image.webp"
+      },
+      {
+        "id": "5c010e350db83400232feec7",
+        "name": "SP-8生存砍刀",
+        "image": "/uploads/base/5c010e350db83400232feec7-base-image.webp"
+      },
+      {
+        "id": "617fd91e5539a84ec44ce155",
+        "name": "RGN手榴弹",
+        "image": "/uploads/base/617fd91e5539a84ec44ce155-base-image.webp"
+      },
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "66dae7cbeb28f0f96809f325",
+        "name": "V40 微型手榴弹",
+        "image": "/uploads/base/66dae7cbeb28f0f96809f325-base-image.webp"
+      },
+      {
+        "id": "5448be9a4bdc2dfd2f8b456a",
+        "name": "RGD-5手榴弹",
+        "image": "/uploads/base/5448be9a4bdc2dfd2f8b456a-base-image.webp"
+      },
+      {
+        "id": "5e32f56fcb6d5863cc5e5ee4",
+        "name": "VOG-17 Khattabka 简易手榴弹",
+        "image": "/uploads/base/5e32f56fcb6d5863cc5e5ee4-base-image.webp"
+      },
+      {
+        "id": "5a0c27731526d80618476ac4",
+        "name": "Zarya震撼手榴弹",
+        "image": "/uploads/base/5a0c27731526d80618476ac4-base-image.webp"
+      },
+      {
+        "id": "5b432b965acfc47a8774094e",
+        "name": "GSSh-01有源耳机",
+        "image": "/uploads/base/5b432b965acfc47a8774094e-base-image.webp"
+      },
+      {
+        "id": "6033fa48ffd42c541047f728",
+        "name": "Opsmen Earmor M32 耳机",
+        "image": "/uploads/base/6033fa48ffd42c541047f728-base-image.webp"
+      },
+      {
+        "id": "5645bcc04bdc2d363b8b4572",
+        "name": "Peltor ComTac 2 耳机（橄榄绿）",
+        "image": "/uploads/base/5645bcc04bdc2d363b8b4572-base-image.webp"
+      },
+      {
+        "id": "5e4d34ca86f774264f758330",
+        "name": "Walker&#039;s Razor 数字耳机",
+        "image": "/uploads/base/5e4d34ca86f774264f758330-base-image.webp"
+      },
+      {
+        "id": "5aa2ba71e5b5b000137b758f",
+        "name": "MSA Sordin Supreme PRO-X/L有源耳机",
+        "image": "/uploads/base/5aa2ba71e5b5b000137b758f-base-image.webp"
+      },
+      {
+        "id": "5f60cd6cf2bcbb675b00dac6",
+        "name": "Walker&#039;s XCEL 500BT 数字耳机",
+        "image": "/uploads/base/5f60cd6cf2bcbb675b00dac6-base-image.webp"
+      },
+      {
+        "id": "628e4e576d783146b124c64d",
+        "name": "Peltor ComTac IV Hybrid 耳机（狼棕色）",
+        "image": "/uploads/base/628e4e576d783146b124c64d-base-image.webp"
+      },
+      {
+        "id": "66b5f68de98be930d701c00e",
+        "name": "Safariland Liberator HP 2.0听力保护耳机（泥土色）",
+        "image": "/uploads/base/66b5f68de98be930d701c00e-base-image.webp"
+      },
+      {
+        "id": "66b5f693acff495a294927e3",
+        "name": "Peltor ComTac V 耳机（橄榄绿）",
+        "image": "/uploads/base/66b5f693acff495a294927e3-base-image.webp"
+      },
+      {
+        "id": "5bd073c986f7747f627e796c",
+        "name": "Kotton无檐小便帽",
+        "image": "/uploads/base/5bd073c986f7747f627e796c-base-image.webp"
+      },
+      {
+        "id": "5aa2b8d7e5b5b00014028f4a",
+        "name": "警帽",
+        "image": "/uploads/base/5aa2b8d7e5b5b00014028f4a-base-image.webp"
+      },
+      {
+        "id": "5aa2ba19e5b5b00014028f4e",
+        "name": "战术羊绒帽（黄褐色）",
+        "image": "/uploads/base/5aa2ba19e5b5b00014028f4e-base-image.webp"
+      },
+      {
+        "id": "5aa2a7e8e5b5b00016327c16",
+        "name": "USEC 棒球帽（灰褐色）",
+        "image": "/uploads/base/5aa2a7e8e5b5b00016327c16-base-image.webp"
+      },
+      {
+        "id": "5b40e61f5acfc4001a599bec",
+        "name": "USEC 棒球帽（黑色）",
+        "image": "/uploads/base/5b40e61f5acfc4001a599bec-base-image.webp"
+      },
+      {
+        "id": "5b432c305acfc40019478128",
+        "name": "GP-5防毒面具",
+        "image": "/uploads/base/5b432c305acfc40019478128-base-image.webp"
+      },
+      {
+        "id": "59e7715586f7742ee5789605",
+        "name": "呼吸面罩",
+        "image": "/uploads/base/59e7715586f7742ee5789605-base-image.webp"
+      },
+      {
+        "id": "5ab8f85d86f7745cd93a1cf5",
+        "name": "提花头巾（绿色）",
+        "image": "/uploads/base/5ab8f85d86f7745cd93a1cf5-base-image.webp"
+      },
+      {
+        "id": "5b4325355acfc40019478126",
+        "name": "提花头巾（黄褐色）",
+        "image": "/uploads/base/5b4325355acfc40019478126-base-image.webp"
+      },
+      {
+        "id": "5b432f3d5acfc4704b4a1dfb",
+        "name": "Momex巴拉克拉瓦头套",
+        "image": "/uploads/base/5b432f3d5acfc4704b4a1dfb-base-image.webp"
+      },
+      {
+        "id": "5ab8f4ff86f77431c60d91ba",
+        "name": "幽灵头套",
+        "image": "/uploads/base/5ab8f4ff86f77431c60d91ba-base-image.webp"
+      },
+      {
+        "id": "69398e94ca94fd2877039504",
+        "name": "Nut Sack 巴拉克拉瓦头套",
+        "image": "/uploads/base/69398e94ca94fd2877039504-base-image.webp"
+      },
+      {
+        "id": "572b7fa524597762b747ce82",
+        "name": "遮脸半面巾",
+        "image": "/uploads/base/572b7fa524597762b747ce82-base-image.webp"
+      },
+      {
+        "id": "5bd073a586f7747e6f135799",
+        "name": "假胡子",
+        "image": "/uploads/base/5bd073a586f7747e6f135799-base-image.webp"
+      },
+      {
+        "id": "5b432be65acfc433000ed01f",
+        "name": "6B34防破片护目镜",
+        "image": "/uploads/base/5b432be65acfc433000ed01f-base-image.webp"
+      },
+      {
+        "id": "59e770b986f7742cbd762754",
+        "name": "防破片护目镜",
+        "image": "/uploads/base/59e770b986f7742cbd762754-base-image.webp"
+      },
+      {
+        "id": "603409c80ca681766b6a0fb2",
+        "name": "NPP KIASS Condor 护目镜",
+        "image": "/uploads/base/603409c80ca681766b6a0fb2-base-image.webp"
+      },
+      {
+        "id": "62a61c988ec41a51b34758d5",
+        "name": "Oakley SI Batwolf 墨镜",
+        "image": "/uploads/base/62a61c988ec41a51b34758d5-base-image.webp"
+      },
+      {
+        "id": "62a09e410b9d3c46de5b6e78",
+        "name": "JohnB &quot;Liquid DNB&quot;墨镜",
+        "image": "/uploads/base/62a09e410b9d3c46de5b6e78-base-image.webp"
+      },
+      {
+        "id": "5645bc214bdc2d363b8b4571",
+        "name": "FORT Kiver-M 防弹头盔",
+        "image": "/uploads/base/5645bc214bdc2d363b8b4571-base-image.webp"
+      },
+      {
+        "id": "5f60b34a41e30a4ab12a6947",
+        "name": "Galvion 凯门鳄 复合防弹头盔（灰色）",
+        "image": "/uploads/base/5f60b34a41e30a4ab12a6947-base-image.webp"
+      },
+      {
+        "id": "5b432d215acfc4771e1c6624",
+        "name": "LZSh 轻型头盔（橄榄绿）",
+        "image": "/uploads/base/5b432d215acfc4771e1c6624-base-image.webp"
+      },
+      {
+        "id": "61bca7cda0eae612383adf57",
+        "name": "NFM &quot;HJELM&quot; 头盔",
+        "image": "/uploads/base/61bca7cda0eae612383adf57-base-image.webp"
+      },
+      {
+        "id": "5b40e4035acfc47a87740943",
+        "name": "HighCom Striker ACHHC IIIA 头盔（橄榄绿）",
+        "image": "/uploads/base/5b40e4035acfc47a87740943-base-image.webp"
+      },
+      {
+        "id": "5b40e3f35acfc40016388218",
+        "name": "HighCom Striker ACHHC IIIA 头盔（黑色）",
+        "image": "/uploads/base/5b40e3f35acfc40016388218-base-image.webp"
+      },
+      {
+        "id": "5e4bfc1586f774264f7582d3",
+        "name": "MSA Gallet TC 800 High Cut 作战头盔",
+        "image": "/uploads/base/5e4bfc1586f774264f7582d3-base-image.webp"
+      },
+      {
+        "id": "5ea17ca01412a1425304d1c0",
+        "name": "Diamond Age Bastion 头盔（黑色）",
+        "image": "/uploads/base/5ea17ca01412a1425304d1c0-base-image.webp"
+      },
+      {
+        "id": "5b40e1525acfc4771e1c6611",
+        "name": "HighCom Striker ULACH IIIA 头盔（黑色）",
+        "image": "/uploads/base/5b40e1525acfc4771e1c6611-base-image.webp"
+      },
+      {
+        "id": "5b40e2bc5acfc40016388216",
+        "name": "HighCom Striker ULACH IIIA 头盔（沙漠黄）",
+        "image": "/uploads/base/5b40e2bc5acfc40016388216-base-image.webp"
+      },
+      {
+        "id": "65709d2d21b9f815e208ff95",
+        "name": "Diamond Age NeoSteel 高切头盔 (黑色)",
+        "image": "/uploads/base/65709d2d21b9f815e208ff95-base-image.webp"
+      },
+      {
+        "id": "5e01ef6886f77445f643baa4",
+        "name": "Team Wendy EXFIL 防弹头盔（狼棕色）",
+        "image": "/uploads/base/5e01ef6886f77445f643baa4-base-image.webp"
+      },
+      {
+        "id": "5648a7494bdc2d9d488b4583",
+        "name": "PACA 软质防弹背心",
+        "image": "/uploads/base/5648a7494bdc2d9d488b4583-base-image.webp"
+      },
+      {
+        "id": "5b44d22286f774172b0c9de8",
+        "name": "BNTI Kirasa-N（胸甲-N）防弹衣",
+        "image": "/uploads/base/5b44d22286f774172b0c9de8-base-image.webp"
+      },
+      {
+        "id": "609e8540d5c319764c2bc2e9",
+        "name": "NFM THOR 隐蔽型强化防弹背心",
+        "image": "/uploads/base/609e8540d5c319764c2bc2e9-base-image.webp"
+      },
+      {
+        "id": "5c0e655586f774045612eeb2",
+        "name": "HighCom Trooper TFO 防弹背心（复合迷彩）",
+        "image": "/uploads/base/5c0e655586f774045612eeb2-base-image.webp"
+      },
+      {
+        "id": "63737f448b28897f2802b874",
+        "name": "Hexatac HPC 插板背心（黑系复合迷彩）",
+        "image": "/uploads/base/63737f448b28897f2802b874-base-image.webp"
+      },
+      {
+        "id": "5b44d0de86f774503d30cba8",
+        "name": "IOTV Gen4 防弹衣（高机动型，复合迷彩）",
+        "image": "/uploads/base/5b44d0de86f774503d30cba8-base-image.webp"
+      },
+      {
+        "id": "5b44cf1486f77431723e3d05",
+        "name": "IOTV Gen4 防弹衣（突击型，复合迷彩）",
+        "image": "/uploads/base/5b44cf1486f77431723e3d05-base-image.webp"
+      },
+      {
+        "id": "5fd4c474dd870108a754b241",
+        "name": "5.11 Hexgrid 插板背心",
+        "image": "/uploads/base/5fd4c474dd870108a754b241-base-image.webp"
+      },
+      {
+        "id": "5929a2a086f7744f4b234d43",
+        "name": "UMTBS 6Sh112 Scout-Sniper胸挂（数码丛林迷彩）",
+        "image": "/uploads/base/5929a2a086f7744f4b234d43-base-image.webp"
+      },
+      {
+        "id": "5b44c8ea86f7742d1627baf1",
+        "name": "Blackhawk! Commando胸挂（Desert Tan）",
+        "image": "/uploads/base/5b44c8ea86f7742d1627baf1-base-image.webp"
+      },
+      {
+        "id": "5f5f41f56760b4138443b352",
+        "name": "Direct Action Thunderbolt 紧凑型胸挂",
+        "image": "/uploads/base/5f5f41f56760b4138443b352-base-image.webp"
+      },
+      {
+        "id": "5ca20abf86f77418567a43f2",
+        "name": "Triton M43-A胸挂",
+        "image": "/uploads/base/5ca20abf86f77418567a43f2-base-image.webp"
+      },
+      {
+        "id": "5fd4c60f875c30179f5d04c2",
+        "name": "Gear Craft GC-BSS-MK1 胸挂 (A-TACS 橄榄绿迷彩)",
+        "image": "/uploads/base/5fd4c60f875c30179f5d04c2-base-image.webp"
+      },
+      {
+        "id": "5e9db13186f7742f845ee9d3",
+        "name": "LBT-1961A 承重胸挂（MAS 灰色）",
+        "image": "/uploads/base/5e9db13186f7742f845ee9d3-base-image.webp"
+      },
+      {
+        "id": "60a621c49c197e4e8c4455e6",
+        "name": "Stich Profi MK2胸挂（突击型，A-TACS FG迷彩）",
+        "image": "/uploads/base/60a621c49c197e4e8c4455e6-base-image.webp"
+      },
+      {
+        "id": "592c2d1a86f7746dbe2af32a",
+        "name": "ANA Tactical Alpha胸挂",
+        "image": "/uploads/base/592c2d1a86f7746dbe2af32a-base-image.webp"
+      },
+      {
+        "id": "5df8a42886f77412640e2e75",
+        "name": "Velocity Systems多用途巡逻背心",
+        "image": "/uploads/base/5df8a42886f77412640e2e75-base-image.webp"
+      },
+      {
+        "id": "64a5366719bab53bd203bf33",
+        "name": "Eagle Allied Industries MBSS 插板胸挂（狼棕色）",
+        "image": "/uploads/base/64a5366719bab53bd203bf33-base-image.webp"
+      },
+      {
+        "id": "64a536392d2c4e6e970f4121",
+        "name": "WARTECH TV-115 插板胸挂（橄榄绿）",
+        "image": "/uploads/base/64a536392d2c4e6e970f4121-base-image.webp"
+      },
+      {
+        "id": "61bc85697113f767765c7fe7",
+        "name": "Eagle Industries MMAC 插板胸挂 （丛林绿）",
+        "image": "/uploads/base/61bc85697113f767765c7fe7-base-image.webp"
+      },
+      {
+        "id": "639343fce101f4caa40a4ef3",
+        "name": "Shellback Tactical Banshee 插板胸挂（A-TACS AU 迷彩）",
+        "image": "/uploads/base/639343fce101f4caa40a4ef3-base-image.webp"
+      },
+      {
+        "id": "5c0e746986f7741453628fe5",
+        "name": "WARTECH TV-110 插板胸挂（灰褐色）",
+        "image": "/uploads/base/5c0e746986f7741453628fe5-base-image.webp"
+      },
+      {
+        "id": "5ab8dced86f774646209ec87",
+        "name": "ANA Tactical M2 插板胸挂（橄榄绿）",
+        "image": "/uploads/base/5ab8dced86f774646209ec87-base-image.webp"
+      },
+      {
+        "id": "61bcc89aef0f505f0c6cd0fc",
+        "name": "FirstSpear Strandhogg 插板胸挂（丛林绿）",
+        "image": "/uploads/base/61bcc89aef0f505f0c6cd0fc-base-image.webp"
+      },
+      {
+        "id": "66b9c5db19a3ab39b7175e2b",
+        "name": "Crye Precision AVS 插板胸挂（丛林绿）",
+        "image": "/uploads/base/66b9c5db19a3ab39b7175e2b-base-image.webp"
+      },
+      {
+        "id": "66b6295a8ca68c6461709efa",
+        "name": "Tasmanian Tiger MKIII 插板胸挂（狼棕色）",
+        "image": "/uploads/base/66b6295a8ca68c6461709efa-base-image.webp"
+      },
+      {
+        "id": "628d0618d1ba6e4fa07ce5a4",
+        "name": "NPP KlASS Bagariy 防弹胸挂（数码丛林迷彩）",
+        "image": "/uploads/base/628d0618d1ba6e4fa07ce5a4-base-image.webp"
+      },
+      {
+        "id": "5b44cad286f77402a54ae7e5",
+        "name": "5.11 Tactical TacTec 插板胸挂（丛林绿）",
+        "image": "/uploads/base/5b44cad286f77402a54ae7e5-base-image.webp"
+      },
+      {
+        "id": "60a3c68c37ea821725773ef5",
+        "name": "CQC 鱼鹰 MK4A 防弹胸挂（防护型，多地形迷彩）",
+        "image": "/uploads/base/60a3c68c37ea821725773ef5-base-image.webp"
+      },
+      {
+        "id": "66b6295178bbc0200425f995",
+        "name": "Stich Profi Stich Defense mod.2防弹插板胸挂（多用途迷彩）",
+        "image": "/uploads/base/66b6295178bbc0200425f995-base-image.webp"
+      },
+      {
+        "id": "5ab8f04f86f774585f4237d8",
+        "name": "战术挎包",
+        "image": "/uploads/base/5ab8f04f86f774585f4237d8-base-image.webp"
+      },
+      {
+        "id": "544a5cde4bdc2d39388b456b",
+        "name": "Flyye MBSS 背包（通用迷彩）",
+        "image": "/uploads/base/544a5cde4bdc2d39388b456b-base-image.webp"
+      },
+      {
+        "id": "5ca20d5986f774331e7c9602",
+        "name": "WARTECH 金雕 BB-102 背包 (A-TACS FG 迷彩)",
+        "image": "/uploads/base/5ca20d5986f774331e7c9602-base-image.webp"
+      },
+      {
+        "id": "56e335e4d2720b6c058b456d",
+        "name": "Scav背包",
+        "image": "/uploads/base/56e335e4d2720b6c058b456d-base-image.webp"
+      },
+      {
+        "id": "60a2828e8689911a226117f9",
+        "name": "Hazard 4 Pillbox 背包 （黑色）",
+        "image": "/uploads/base/60a2828e8689911a226117f9-base-image.webp"
+      },
+      {
+        "id": "6034d103ca006d2dca39b3f0",
+        "name": "Hazard 4 Takedown 单肩背包（黑色）",
+        "image": "/uploads/base/6034d103ca006d2dca39b3f0-base-image.webp"
+      },
+      {
+        "id": "6038d614d10cbf667352dd44",
+        "name": "Hazard 4 Takedown 单肩背包（复合迷彩）",
+        "image": "/uploads/base/6038d614d10cbf667352dd44-base-image.webp"
+      },
+      {
+        "id": "656f198fb27298d6fd005466",
+        "name": "Direct Action 龙蛋 Mark II 背包（黑色）",
+        "image": "/uploads/base/656f198fb27298d6fd005466-base-image.webp"
+      },
+      {
+        "id": "5f5e467b0bc58666c37e7821",
+        "name": "Eberlestock F5 弹簧刀 背包（干土色）",
+        "image": "/uploads/base/5f5e467b0bc58666c37e7821-base-image.webp"
+      },
+      {
+        "id": "5b44c6ae86f7742d1627baea",
+        "name": "ANA Tactical Beta 2 战斗背包（橄榄绿）",
+        "image": "/uploads/base/5b44c6ae86f7742d1627baea-base-image.webp"
+      },
+      {
+        "id": "5c0e805e86f774683f3dd637",
+        "name": "3V Gear Paratus 3 日干员战术背包（林地灰）",
+        "image": "/uploads/base/5c0e805e86f774683f3dd637-base-image.webp"
+      },
+      {
+        "id": "639346cc1c8f182ad90c8972",
+        "name": "Tasmanian Tiger Trooper 35 背包（卡其色）",
+        "image": "/uploads/base/639346cc1c8f182ad90c8972-base-image.webp"
+      },
+      {
+        "id": "5ab8ebf186f7742d8b372e80",
+        "name": "SSO Attack 2 突击背包（卡其色）",
+        "image": "/uploads/base/5ab8ebf186f7742d8b372e80-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "68d6662644990caf770b8a2e",
+        "name": "NL545 (GP) 5.45x39 突击步枪",
+        "image": "/uploads/base/68d6662644990caf770b8a2e-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff0bed2720bb0668b4567",
+            "name": "5.45x39毫米 FMJ",
+            "image": "/uploads/base/56dff0bed2720bb0668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d66850cc802b243f0627a9",
+        "name": "NL545 (DI) 5.45x39 突击步枪",
+        "image": "/uploads/base/68d66850cc802b243f0627a9-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff0bed2720bb0668b4567",
+            "name": "5.45x39毫米 FMJ",
+            "image": "/uploads/base/56dff0bed2720bb0668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "64c1510bda0f6d156000cc17",
+        "name": "AK-12 5.45x39突击步枪",
+        "image": "/uploads/base/64c1510bda0f6d156000cc17-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7e7986f774401e19c3a0",
+        "name": "AK-105 5.45x39 突击步枪",
+        "image": "/uploads/base/5acf7e7986f774401e19c3a0-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff4a2d2720bbd668b456a",
+            "name": "5.45x39毫米 T",
+            "image": "/uploads/base/56dff4a2d2720bbd668b456a-base-image.webp"
+          },
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7db286f7743a9c7092e3",
+        "name": "AK-74M 5.45x39 突击步枪",
+        "image": "/uploads/base/5acf7db286f7743a9c7092e3-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff4a2d2720bbd668b456a",
+            "name": "5.45x39毫米 T",
+            "image": "/uploads/base/56dff4a2d2720bbd668b456a-base-image.webp"
+          },
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584147732459775a2b6d9f12",
+        "name": "AKS-74U 5.45x39 短突击步枪",
+        "image": "/uploads/base/584147732459775a2b6d9f12-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584147ed2459775a77263501",
+        "name": "AKS-74UN 5.45x39 短突击步枪",
+        "image": "/uploads/base/584147ed2459775a77263501-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "68d6697620029562570c586c",
+        "name": "柯尔特 M16A1 5.56x45 突击步枪",
+        "image": "/uploads/base/68d6697620029562570c586c-base-image.webp",
+        "ammo": [
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          },
+          {
+            "id": "59e68f6f86f7746c9f75e846",
+            "name": "5.56x45毫米 M856",
+            "image": "/uploads/base/59e68f6f86f7746c9f75e846-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5af08cf886f774223c269184",
+        "name": "柯尔特 M4A1 5.56x45 卡宾枪",
+        "image": "/uploads/base/5af08cf886f774223c269184-base-image.webp",
+        "ammo": [
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          },
+          {
+            "id": "59e68f6f86f7746c9f75e846",
+            "name": "5.56x45毫米 M856",
+            "image": "/uploads/base/59e68f6f86f7746c9f75e846-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "63986752a28b76105a33c095",
+        "name": "Steyr AUG A3 5.56x45突击步枪",
+        "image": "/uploads/base/63986752a28b76105a33c095-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d5ae286f7741e46554302",
+            "name": "5.56x45毫米 Warmageddon",
+            "image": "/uploads/base/5c0d5ae286f7741e46554302-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6193e18de693542ea37d11b3",
+        "name": "FN SCAR-L 5.56x45突击步枪",
+        "image": "/uploads/base/6193e18de693542ea37d11b3-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e6920f86f77411d82aa167",
+            "name": "5.56x45毫米 FMJ",
+            "image": "/uploads/base/59e6920f86f77411d82aa167-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6297738b9f1b474e440c45b5",
+        "name": "HK G36 5.56x45 突击步枪",
+        "image": "/uploads/base/6297738b9f1b474e440c45b5-base-image.webp",
+        "ammo": [
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          },
+          {
+            "id": "59e6906286f7746c9f75e847",
+            "name": "5.56x45毫米 M856A1",
+            "image": "/uploads/base/59e6906286f7746c9f75e847-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c0d1e9386f77440120288b7",
+        "name": "HK 416A5 5.56x45 突击步枪",
+        "image": "/uploads/base/5c0d1e9386f77440120288b7-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d5ae286f7741e46554302",
+            "name": "5.56x45毫米 Warmageddon",
+            "image": "/uploads/base/5c0d5ae286f7741e46554302-base-image.webp"
+          },
+          {
+            "id": "59e68f6f86f7746c9f75e846",
+            "name": "5.56x45毫米 M856",
+            "image": "/uploads/base/59e68f6f86f7746c9f75e846-base-image.webp"
+          },
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c98bd7386f7740cfb15654e",
+        "name": "沙漠科技 MDR 5.56x45 突击步枪",
+        "image": "/uploads/base/5c98bd7386f7740cfb15654e-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d5ae286f7741e46554302",
+            "name": "5.56x45毫米 Warmageddon",
+            "image": "/uploads/base/5c0d5ae286f7741e46554302-base-image.webp"
+          },
+          {
+            "id": "59e6920f86f77411d82aa167",
+            "name": "5.56x45毫米 FMJ",
+            "image": "/uploads/base/59e6920f86f77411d82aa167-base-image.webp"
+          },
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d4d617f86f77449c463d107",
+        "name": "Lone Star TX-15 DML 5.56x45 半自动卡宾枪",
+        "image": "/uploads/base/5d4d617f86f77449c463d107-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e6920f86f77411d82aa167",
+            "name": "5.56x45毫米 FMJ",
+            "image": "/uploads/base/59e6920f86f77411d82aa167-base-image.webp"
+          },
+          {
+            "id": "54527a984bdc2d4e668b4567",
+            "name": "5.56x45毫米 M855",
+            "image": "/uploads/base/54527a984bdc2d4e668b4567-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          },
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5acf7e4c86f774499a3f3bdd",
+        "name": "AK-104 7.62x39 突击步枪",
+        "image": "/uploads/base/5acf7e4c86f774499a3f3bdd-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60b7d76e2a3c79100f1979de",
+        "name": "CMMG Mk47 Mutant 7.62x39 突击步枪",
+        "image": "/uploads/base/60b7d76e2a3c79100f1979de-base-image.webp",
+        "ammo": [
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58dffce486f77409f40f8162",
+        "name": "西蒙诺夫 SKS 7.62x39 卡宾枪",
+        "image": "/uploads/base/58dffce486f77409f40f8162-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e4cf5286f7741778269d8a",
+            "name": "7.62x39毫米 T45M1",
+            "image": "/uploads/base/59e4cf5286f7741778269d8a-base-image.webp"
+          },
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "657eb1fa2ce80354b8259889",
+        "name": "KBP VSK-94 9x39步枪",
+        "image": "/uploads/base/657eb1fa2ce80354b8259889-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0dfb82459774d3078b56c",
+            "name": "9x39毫米 SP-5",
+            "image": "/uploads/base/57a0dfb82459774d3078b56c-base-image.webp"
+          },
+          {
+            "id": "61962d879bb3d20b0946d385",
+            "name": "9x39毫米 PAB-9",
+            "image": "/uploads/base/61962d879bb3d20b0946d385-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "657eb19b7ba4217c5e65b689",
+        "name": "KBP 9A-91 9x39紧凑型突击步枪",
+        "image": "/uploads/base/657eb19b7ba4217c5e65b689-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0dfb82459774d3078b56c",
+            "name": "9x39毫米 SP-5",
+            "image": "/uploads/base/57a0dfb82459774d3078b56c-base-image.webp"
+          },
+          {
+            "id": "61962d879bb3d20b0946d385",
+            "name": "9x39毫米 PAB-9",
+            "image": "/uploads/base/61962d879bb3d20b0946d385-base-image.webp"
+          },
+          {
+            "id": "57a0e5022459774d1673f889",
+            "name": "9x39毫米 SP-6",
+            "image": "/uploads/base/57a0e5022459774d1673f889-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09282ae030a24a5663815",
+        "name": "SR-3M 9x39紧凑型突击步枪",
+        "image": "/uploads/base/66b09282ae030a24a5663815-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0dfb82459774d3078b56c",
+            "name": "9x39毫米 SP-5",
+            "image": "/uploads/base/57a0dfb82459774d3078b56c-base-image.webp"
+          },
+          {
+            "id": "5c0d688c86f77413ae3407b2",
+            "name": "9x39毫米 BP",
+            "image": "/uploads/base/5c0d688c86f77413ae3407b2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5841482e2459775a050cdda9",
+        "name": "AS VAL“巨浪” 9x39 特种突击步枪",
+        "image": "/uploads/base/5841482e2459775a050cdda9-base-image.webp",
+        "ammo": [
+          {
+            "id": "57a0dfb82459774d3078b56c",
+            "name": "9x39毫米 SP-5",
+            "image": "/uploads/base/57a0dfb82459774d3078b56c-base-image.webp"
+          },
+          {
+            "id": "5c0d668f86f7747ccb7f13b2",
+            "name": "9x39毫米 SPP",
+            "image": "/uploads/base/5c0d668f86f7747ccb7f13b2-base-image.webp"
+          },
+          {
+            "id": "61962d879bb3d20b0946d385",
+            "name": "9x39毫米 PAB-9",
+            "image": "/uploads/base/61962d879bb3d20b0946d385-base-image.webp"
+          },
+          {
+            "id": "57a0e5022459774d1673f889",
+            "name": "9x39毫米 SP-6",
+            "image": "/uploads/base/57a0e5022459774d1673f889-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5b439b5686f77428bd137424",
+        "name": "DS Arms SA-58 7.62x51 突击步枪",
+        "image": "/uploads/base/5b439b5686f77428bd137424-base-image.webp",
+        "ammo": [
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5f676b779ab5ec19f028eaf3",
+        "name": "Kel-Tec RFB 7.62x51",
+        "image": "/uploads/base/5f676b779ab5ec19f028eaf3-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e03511086f7744ccb1fb6cf",
+        "name": "奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪",
+        "image": "/uploads/base/5e03511086f7744ccb1fb6cf-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e023e88277cce2b522ff2b1",
+            "name": "7.62x51毫米 Ultra Nosler",
+            "image": "/uploads/base/5e023e88277cce2b522ff2b1-base-image.webp"
+          },
+          {
+            "id": "5e023e53d4353e3302577c4c",
+            "name": "7.62x51毫米 BPZ FMJ",
+            "image": "/uploads/base/5e023e53d4353e3302577c4c-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "5efb0c1bd79ff02a1f5e68d9",
+            "name": "7.62x51毫米 M993",
+            "image": "/uploads/base/5efb0c1bd79ff02a1f5e68d9-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251a31189a17bcc172662",
+        "name": "SIG MCX .300 Blackout 突击步枪",
+        "image": "/uploads/base/5fd251a31189a17bcc172662-base-image.webp",
+        "ammo": [
+          {
+            "id": "5fbe3ffdf8b6a877a729ea82",
+            "name": ".300 Blackout BPZ FMJ",
+            "image": "/uploads/base/5fbe3ffdf8b6a877a729ea82-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b091116f11600e4e48badd",
+        "name": "IWI UZI PRO Pistol 9x19冲锋枪",
+        "image": "/uploads/base/66b091116f11600e4e48badd-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b7bbb74b75259c590fa897",
+            "name": "9x19毫米 FMJ M882",
+            "image": "/uploads/base/64b7bbb74b75259c590fa897-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58dffca786f774083a256ab1",
+        "name": "SIG MPX 9x19 冲锋枪",
+        "image": "/uploads/base/58dffca786f774083a256ab1-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          },
+          {
+            "id": "58864a4f2459770fcc257101",
+            "name": "9x19毫米 PSO gzh",
+            "image": "/uploads/base/58864a4f2459770fcc257101-base-image.webp"
+          },
+          {
+            "id": "5a3c16fe86f77452b62de32a",
+            "name": "9x19毫米 Luger CCI",
+            "image": "/uploads/base/5a3c16fe86f77452b62de32a-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59411aa786f7747aeb37f9a5",
+        "name": "HK MP5 9x19 冲锋枪（海军三发点射）",
+        "image": "/uploads/base/59411aa786f7747aeb37f9a5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          },
+          {
+            "id": "5efb0e16aeb21837e749c7ff",
+            "name": "9x19毫米 QuakeMaker",
+            "image": "/uploads/base/5efb0e16aeb21837e749c7ff-base-image.webp"
+          },
+          {
+            "id": "58864a4f2459770fcc257101",
+            "name": "9x19毫米 PSO gzh",
+            "image": "/uploads/base/58864a4f2459770fcc257101-base-image.webp"
+          },
+          {
+            "id": "5a3c16fe86f77452b62de32a",
+            "name": "9x19毫米 Luger CCI",
+            "image": "/uploads/base/5a3c16fe86f77452b62de32a-base-image.webp"
+          },
+          {
+            "id": "5c3df7d588a4501f290594e5",
+            "name": "9x19毫米 绿色曳光弹",
+            "image": "/uploads/base/5c3df7d588a4501f290594e5-base-image.webp"
+          },
+          {
+            "id": "64b7bbb74b75259c590fa897",
+            "name": "9x19毫米 FMJ M882",
+            "image": "/uploads/base/64b7bbb74b75259c590fa897-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e0340ab86f7745bb7339235",
+        "name": "B&amp;T MP9 9x19 冲锋枪",
+        "image": "/uploads/base/5e0340ab86f7745bb7339235-base-image.webp",
+        "ammo": [
+          {
+            "id": "58864a4f2459770fcc257101",
+            "name": "9x19毫米 PSO gzh",
+            "image": "/uploads/base/58864a4f2459770fcc257101-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479c3f420fac5ebc199f86",
+        "name": "联盟-TM STM-9 Gen.2 9x19 卡宾枪",
+        "image": "/uploads/base/60479c3f420fac5ebc199f86-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          },
+          {
+            "id": "5efb0e16aeb21837e749c7ff",
+            "name": "9x19毫米 QuakeMaker",
+            "image": "/uploads/base/5efb0e16aeb21837e749c7ff-base-image.webp"
+          },
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251c90d9c95034825edb5",
+        "name": "TDI KRISS Vector Gen.2 9x19 冲锋枪",
+        "image": "/uploads/base/5fd251c90d9c95034825edb5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0e16aeb21837e749c7ff",
+            "name": "9x19毫米 QuakeMaker",
+            "image": "/uploads/base/5efb0e16aeb21837e749c7ff-base-image.webp"
+          },
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          },
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5bdb3ac186f77405f232ad22",
+        "name": "HK MP7A2 4.6x30 冲锋枪",
+        "image": "/uploads/base/5bdb3ac186f77405f232ad22-base-image.webp",
+        "ammo": [
+          {
+            "id": "5ba2678ad4351e44f824b344",
+            "name": "4.6x30毫米 FMJ SX",
+            "image": "/uploads/base/5ba2678ad4351e44f824b344-base-image.webp"
+          },
+          {
+            "id": "5ba26835d4351e0035628ff5",
+            "name": "4.6x30毫米 AP SX",
+            "image": "/uploads/base/5ba26835d4351e0035628ff5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d23376786f77459bb77d838",
+        "name": "FN P90 5.7x28 冲锋枪",
+        "image": "/uploads/base/5d23376786f77459bb77d838-base-image.webp",
+        "ammo": [
+          {
+            "id": "5cc86840d7f00c002412c56c",
+            "name": "5.7x28毫米 R37.X",
+            "image": "/uploads/base/5cc86840d7f00c002412c56c-base-image.webp"
+          },
+          {
+            "id": "5cc80f8fe4a949033b0224a2",
+            "name": "5.7x28毫米 SS197SR",
+            "image": "/uploads/base/5cc80f8fe4a949033b0224a2-base-image.webp"
+          },
+          {
+            "id": "5cc80f38e4a949001152b560",
+            "name": "5.7x28毫米 SS190",
+            "image": "/uploads/base/5cc80f38e4a949001152b560-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584149c42459775a77263510",
+        "name": "PP-91 雪松 9x18PM冲锋枪",
+        "image": "/uploads/base/584149c42459775a77263510-base-image.webp",
+        "ammo": [
+          {
+            "id": "5737218f245977612125ba51",
+            "name": "9x18毫米 PM SP8",
+            "image": "/uploads/base/5737218f245977612125ba51-base-image.webp"
+          },
+          {
+            "id": "573719df2459775a626ccbc2",
+            "name": "9x18毫米 PM PBM",
+            "image": "/uploads/base/573719df2459775a626ccbc2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "671a3daf0d3ec0f0fe04fad5",
+        "name": "MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪",
+        "image": "/uploads/base/671a3daf0d3ec0f0fe04fad5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d591486f7744c505b416f",
+            "name": "12/70 RIP",
+            "image": "/uploads/base/5c0d591486f7744c505b416f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414a052459775a2b6d9f1e",
+        "name": "Saiga-12K ver.10 12铅径半自动霰弹枪",
+        "image": "/uploads/base/58414a052459775a2b6d9f1e-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d591486f7744c505b416f",
+            "name": "12/70 RIP",
+            "image": "/uploads/base/5c0d591486f7744c505b416f-base-image.webp"
+          },
+          {
+            "id": "5d6e68a8a4b9360b6c0d54e2",
+            "name": "12/70 AP-20 穿甲独头弹",
+            "image": "/uploads/base/5d6e68a8a4b9360b6c0d54e2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4ad7586f7747d14551da3",
+        "name": "雷明顿 Model 870 12铅径泵动式霰弹枪",
+        "image": "/uploads/base/5ac4ad7586f7747d14551da3-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d591486f7744c505b416f",
+            "name": "12/70 RIP",
+            "image": "/uploads/base/5c0d591486f7744c505b416f-base-image.webp"
+          },
+          {
+            "id": "5d6e68c4a4b9361b93413f79",
+            "name": "12/70 .50 BMG 简易独头弹",
+            "image": "/uploads/base/5d6e68c4a4b9361b93413f79-base-image.webp"
+          },
+          {
+            "id": "560d5e524bdc2d25448b4571",
+            "name": "12/70 7毫米鹿弹",
+            "image": "/uploads/base/560d5e524bdc2d25448b4571-base-image.webp"
+          },
+          {
+            "id": "5d6e6911a4b9361bd5780d52",
+            "name": "12/70 箭形弹",
+            "image": "/uploads/base/5d6e6911a4b9361bd5780d52-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584148f2245977598f1ad387",
+        "name": "MP-133 12 铅径泵动式霰弹枪",
+        "image": "/uploads/base/584148f2245977598f1ad387-base-image.webp",
+        "ammo": [
+          {
+            "id": "560d5e524bdc2d25448b4571",
+            "name": "12/70 7毫米鹿弹",
+            "image": "/uploads/base/560d5e524bdc2d25448b4571-base-image.webp"
+          },
+          {
+            "id": "5c0d591486f7744c505b416f",
+            "name": "12/70 RIP",
+            "image": "/uploads/base/5c0d591486f7744c505b416f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414907245977598f1ad38d",
+        "name": "MP-153 12铅径半自动霰弹枪",
+        "image": "/uploads/base/58414907245977598f1ad38d-base-image.webp",
+        "ammo": [
+          {
+            "id": "560d5e524bdc2d25448b4571",
+            "name": "12/70 7毫米鹿弹",
+            "image": "/uploads/base/560d5e524bdc2d25448b4571-base-image.webp"
+          },
+          {
+            "id": "5c0d591486f7744c505b416f",
+            "name": "12/70 RIP",
+            "image": "/uploads/base/5c0d591486f7744c505b416f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4accf86f774181345c3d7",
+        "name": "斯捷奇金 APS 9x18PM 冲锋手枪",
+        "image": "/uploads/base/5ac4accf86f774181345c3d7-base-image.webp",
+        "ammo": [
+          {
+            "id": "573719762459775a626ccbc1",
+            "name": "9x18毫米 PM P",
+            "image": "/uploads/base/573719762459775a626ccbc1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d51290186f77419093e7c24",
+        "name": "FN Five-seveN MK2 5.7x28 手枪",
+        "image": "/uploads/base/5d51290186f77419093e7c24-base-image.webp",
+        "ammo": [
+          {
+            "id": "5cc86840d7f00c002412c56c",
+            "name": "5.7x28毫米 R37.X",
+            "image": "/uploads/base/5cc86840d7f00c002412c56c-base-image.webp"
+          },
+          {
+            "id": "5cc80f8fe4a949033b0224a2",
+            "name": "5.7x28毫米 SS197SR",
+            "image": "/uploads/base/5cc80f8fe4a949033b0224a2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "619d267f36b5be1f3236f9ba",
+        "name": "HK USP .45 ACP手枪",
+        "image": "/uploads/base/619d267f36b5be1f3236f9ba-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5f6762e964af6a2aa319deeb",
+        "name": "柯尔特 M45A1 .45 ACP 手枪",
+        "image": "/uploads/base/5f6762e964af6a2aa319deeb-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e81f423763d9f754677bf2e",
+            "name": ".45 ACP FMJ",
+            "image": "/uploads/base/5e81f423763d9f754677bf2e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a88acfb86f77457fd2c0d8f",
+        "name": "Glock 17 9x19 手枪",
+        "image": "/uploads/base/5a88acfb86f77457fd2c0d8f-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c0d56a986f774449d5de529",
+            "name": "9x19毫米 RIP",
+            "image": "/uploads/base/5c0d56a986f774449d5de529-base-image.webp"
+          },
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6398685ee678457197138035",
+        "name": "Glock 19X 9x19 手枪",
+        "image": "/uploads/base/6398685ee678457197138035-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479fb29c15b12b9a480fb0",
+        "name": "列别杰夫 PL-15 9x19 手枪",
+        "image": "/uploads/base/60479fb29c15b12b9a480fb0-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "657f8a8d7db258e5600fe33d": {
+    "id": "657f8a8d7db258e5600fe33d",
+    "name": "Killa",
+    "avatar": "/uploads/boss/657f8a8d7db258e5600fe33d-12.webp",
+    "spawns": [
+      {
+        "map": "立交桥",
+        "map_id": "5714dbc024597771384a510d",
+        "rate": "60%",
+        "areas": "中间商场一楼和二楼、IDEA、OLI和Goshan商店"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "5710c24ad2720bc3458b45a3",
+        "name": "F-1手榴弹",
+        "image": "/uploads/base/5710c24ad2720bc3458b45a3-base-image.webp"
+      },
+      {
+        "id": "5448be9a4bdc2dfd2f8b456a",
+        "name": "RGD-5手榴弹",
+        "image": "/uploads/base/5448be9a4bdc2dfd2f8b456a-base-image.webp"
+      },
+      {
+        "id": "5a0c27731526d80618476ac4",
+        "name": "Zarya震撼手榴弹",
+        "image": "/uploads/base/5a0c27731526d80618476ac4-base-image.webp"
+      },
+      {
+        "id": "5a2a57cfc4a2826c6e06d44a",
+        "name": "RDG-2B烟雾弹",
+        "image": "/uploads/base/5a2a57cfc4a2826c6e06d44a-base-image.webp"
+      },
+      {
+        "id": "65709d2d21b9f815e208ff95",
+        "name": "Diamond Age NeoSteel 高切头盔 (黑色)",
+        "image": "/uploads/base/65709d2d21b9f815e208ff95-base-image.webp"
+      },
+      {
+        "id": "5c0e874186f7745dc7616606",
+        "name": "Maska-1SCh 防弹头盔（Killa 版）",
+        "image": "/uploads/base/5c0e874186f7745dc7616606-base-image.webp"
+      },
+      {
+        "id": "697c79b1daf4828686033fcb",
+        "name": "Maska-1SCh 防弹头盔（Vida 版）",
+        "image": "/uploads/base/697c79b1daf4828686033fcb-base-image.webp"
+      },
+      {
+        "id": "6759af0f9c8a538dd70bfae6",
+        "name": "Maska-1SCh 防弹头盔（圣诞特装版）",
+        "image": "/uploads/base/6759af0f9c8a538dd70bfae6-base-image.webp"
+      },
+      {
+        "id": "68bf405779c8186398099017",
+        "name": "Peltor TEP-300 战术耳塞（狼棕色）",
+        "image": "/uploads/base/68bf405779c8186398099017-base-image.webp"
+      },
+      {
+        "id": "5c0e541586f7747fa54205c9",
+        "name": "6B13 M 突击甲（Killa 版）",
+        "image": "/uploads/base/5c0e541586f7747fa54205c9-base-image.webp"
+      },
+      {
+        "id": "674d91ce6e862d5a95059ed6",
+        "name": "6B13 M 突击甲（圣诞特装版）",
+        "image": "/uploads/base/674d91ce6e862d5a95059ed6-base-image.webp"
+      },
+      {
+        "id": "5ca20abf86f77418567a43f2",
+        "name": "Triton M43-A胸挂",
+        "image": "/uploads/base/5ca20abf86f77418567a43f2-base-image.webp"
+      },
+      {
+        "id": "5c0e9f2c86f77432297fe0a3",
+        "name": "Blackhawk! Commando胸挂（黑）",
+        "image": "/uploads/base/5c0e9f2c86f77432297fe0a3-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "5c0d1ec986f77439512a1a72",
+        "name": "RPK-16 5.45x39 轻机枪",
+        "image": "/uploads/base/5c0d1ec986f77439512a1a72-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a327f4a86f774766866140b",
+        "name": "AKMS 7.62x39 突击步枪",
+        "image": "/uploads/base/5a327f4a86f774766866140b-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e4cf5286f7741778269d8a",
+            "name": "7.62x39毫米 T45M1",
+            "image": "/uploads/base/59e4cf5286f7741778269d8a-base-image.webp"
+          },
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59b81f7386f77421ac688a0a",
+        "name": "PP-19-01 勇士 9x19 冲锋枪",
+        "image": "/uploads/base/59b81f7386f77421ac688a0a-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a3c16fe86f77452b62de32a",
+            "name": "9x19毫米 Luger CCI",
+            "image": "/uploads/base/5a3c16fe86f77452b62de32a-base-image.webp"
+          },
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414a2724597759b344da4d",
+        "name": "托卡列夫 TT-33 7.62x25 手枪",
+        "image": "/uploads/base/58414a2724597759b344da4d-base-image.webp",
+        "ammo": [
+          {
+            "id": "5736026a245977644601dc61",
+            "name": "7.62x25毫米TT P gl",
+            "image": "/uploads/base/5736026a245977644601dc61-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b093bfae030a24a566381f",
+        "name": "Magnum Research “沙漠之鹰”Mk XIX .50 AE手枪",
+        "image": "/uploads/base/66b093bfae030a24a566381f-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6576500f526e320fbe03577f": {
+    "id": "6576500f526e320fbe03577f",
+    "name": "Kaban",
+    "avatar": "/uploads/boss/6576500f526e320fbe03577f-2.webp",
+    "spawns": [
+      {
+        "map": "塔科夫街区",
+        "map_id": "5714dc692459777137212e12",
+        "rate": "60%",
+        "areas": "汽车销售店"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "57e26fc7245977162a14b800",
+        "name": "A-2607 95Kh18 匕首",
+        "image": "/uploads/base/57e26fc7245977162a14b800-base-image.webp"
+      },
+      {
+        "id": "5bffdc370db834001d23eca8",
+        "name": "6Kh5 刺刀",
+        "image": "/uploads/base/5bffdc370db834001d23eca8-base-image.webp"
+      },
+      {
+        "id": "5c07df7f0db834001b73588a",
+        "name": "Freeman撬棍",
+        "image": "/uploads/base/5c07df7f0db834001b73588a-base-image.webp"
+      },
+      {
+        "id": "601948682627df266209af05",
+        "name": "UVSR“针叶林-1”求生砍刀",
+        "image": "/uploads/base/601948682627df266209af05-base-image.webp"
+      },
+      {
+        "id": "5448be9a4bdc2dfd2f8b456a",
+        "name": "RGD-5手榴弹",
+        "image": "/uploads/base/5448be9a4bdc2dfd2f8b456a-base-image.webp"
+      },
+      {
+        "id": "5d6d2ef3a4b93618084f58bd",
+        "name": "雷硼飞行员墨镜",
+        "image": "/uploads/base/5d6d2ef3a4b93618084f58bd-base-image.webp"
+      },
+      {
+        "id": "657089638db3adca1009f4ca",
+        "name": "Atomic Defense CQCM 防弹面具（黑色）",
+        "image": "/uploads/base/657089638db3adca1009f4ca-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "64cbdff43ccb85468628d5fc",
+        "name": "PKM 7.62x54R 机枪",
+        "image": "/uploads/base/64cbdff43ccb85468628d5fc-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b8f7968532cf95ee0a0dbf",
+            "name": "7.62x54R FMJ",
+            "image": "/uploads/base/64b8f7968532cf95ee0a0dbf-base-image.webp"
+          },
+          {
+            "id": "5e023cf8186a883be655e54f",
+            "name": "7.62x54R T-46M",
+            "image": "/uploads/base/5e023cf8186a883be655e54f-base-image.webp"
+          },
+          {
+            "id": "5887431f2459777e1612938f",
+            "name": "7.62x54R LPS",
+            "image": "/uploads/base/5887431f2459777e1612938f-base-image.webp"
+          },
+          {
+            "id": "5e023d34e8a400319a28ed44",
+            "name": "7.62x54R 7BT1",
+            "image": "/uploads/base/5e023d34e8a400319a28ed44-base-image.webp"
+          },
+          {
+            "id": "560d61e84bdc2da74d8b4571",
+            "name": "7.62x54R SNB",
+            "image": "/uploads/base/560d61e84bdc2da74d8b4571-base-image.webp"
+          },
+          {
+            "id": "5e023d48186a883be655e551",
+            "name": "7.62x54R 7N37",
+            "image": "/uploads/base/5e023d48186a883be655e551-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "64cf7b2d033b747d625b7666",
+        "name": "PKP 7.62x54R 步兵机枪",
+        "image": "/uploads/base/64cf7b2d033b747d625b7666-base-image.webp",
+        "ammo": [
+          {
+            "id": "64b8f7968532cf95ee0a0dbf",
+            "name": "7.62x54R FMJ",
+            "image": "/uploads/base/64b8f7968532cf95ee0a0dbf-base-image.webp"
+          },
+          {
+            "id": "5e023cf8186a883be655e54f",
+            "name": "7.62x54R T-46M",
+            "image": "/uploads/base/5e023cf8186a883be655e54f-base-image.webp"
+          },
+          {
+            "id": "5887431f2459777e1612938f",
+            "name": "7.62x54R LPS",
+            "image": "/uploads/base/5887431f2459777e1612938f-base-image.webp"
+          },
+          {
+            "id": "5e023d34e8a400319a28ed44",
+            "name": "7.62x54R 7BT1",
+            "image": "/uploads/base/5e023d34e8a400319a28ed44-base-image.webp"
+          },
+          {
+            "id": "560d61e84bdc2da74d8b4571",
+            "name": "7.62x54R SNB",
+            "image": "/uploads/base/560d61e84bdc2da74d8b4571-base-image.webp"
+          },
+          {
+            "id": "5e023d48186a883be655e551",
+            "name": "7.62x54R 7N37",
+            "image": "/uploads/base/5e023d48186a883be655e551-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a327f6386f77479010da870",
+        "name": "谢尔久科夫 SR1MP 9x21 “斑蝰蛇” 半自动手枪",
+        "image": "/uploads/base/5a327f6386f77479010da870-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a269f97c4a282000b151807",
+            "name": "9x21毫米 SP10",
+            "image": "/uploads/base/5a269f97c4a282000b151807-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479fb29c15b12b9a480fb0",
+        "name": "列别杰夫 PL-15 9x19 手枪",
+        "image": "/uploads/base/60479fb29c15b12b9a480fb0-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414967245977598f1ad391",
+        "name": "马卡洛夫9x18PM 手枪",
+        "image": "/uploads/base/58414967245977598f1ad391-base-image.webp",
+        "ammo": [
+          {
+            "id": "573719762459775a626ccbc1",
+            "name": "9x18毫米 PM P",
+            "image": "/uploads/base/573719762459775a626ccbc1-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414a2724597759b344da4d",
+        "name": "托卡列夫 TT-33 7.62x25 手枪",
+        "image": "/uploads/base/58414a2724597759b344da4d-base-image.webp",
+        "ammo": [
+          {
+            "id": "5736026a245977644601dc61",
+            "name": "7.62x25毫米TT P gl",
+            "image": "/uploads/base/5736026a245977644601dc61-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09315c5987b623d6e0ea1",
+        "name": "Magnum Research “沙漠之鹰”L5 .50 AE手枪",
+        "image": "/uploads/base/66b09315c5987b623d6e0ea1-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6576504b526e320fbe035783": {
+    "id": "6576504b526e320fbe035783",
+    "name": "Kollontay",
+    "avatar": "/uploads/boss/6576504b526e320fbe035783-2.webp",
+    "spawns": [
+      {
+        "map": "塔科夫街区",
+        "map_id": "5714dc692459777137212e12",
+        "rate": "60%",
+        "areas": "Klimov交易中心二楼、内务部警察局"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "6540d2162ae6d96b540afcaf",
+        "name": "PR-Taran警棍",
+        "image": "/uploads/base/6540d2162ae6d96b540afcaf-base-image.webp"
+      },
+      {
+        "id": "5a0c27731526d80618476ac4",
+        "name": "Zarya震撼手榴弹",
+        "image": "/uploads/base/5a0c27731526d80618476ac4-base-image.webp"
+      },
+      {
+        "id": "5c0d2727d174af02a012cf58",
+        "name": "PSH-97 &quot;Jeta&quot;头盔",
+        "image": "/uploads/base/5c0d2727d174af02a012cf58-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "66b091a1d7a3ce164221e2cf",
+        "name": "U.S Ordnance M60E4 7.62x51 轻机枪",
+        "image": "/uploads/base/66b091a1d7a3ce164221e2cf-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          },
+          {
+            "id": "58dd3ad986f77403051cba8f",
+            "name": "7.62x51毫米 M80",
+            "image": "/uploads/base/58dd3ad986f77403051cba8f-base-image.webp"
+          },
+          {
+            "id": "6768c25aa7b238f14a08d3f6",
+            "name": "7.62x51毫米 M80A1",
+            "image": "/uploads/base/6768c25aa7b238f14a08d3f6-base-image.webp"
+          },
+          {
+            "id": "5a6086ea4f39f99cd479502f",
+            "name": "7.62x51毫米 M61",
+            "image": "/uploads/base/5a6086ea4f39f99cd479502f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b09220ae030a24a5663808",
+        "name": "U.S Ordnance M60E6 7.62x51 轻机枪",
+        "image": "/uploads/base/66b09220ae030a24a5663808-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "657eb281b0bc0f28b178311e",
+        "name": "RPD 7.62x39 轻机枪",
+        "image": "/uploads/base/657eb281b0bc0f28b178311e-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e4cf5286f7741778269d8a",
+            "name": "7.62x39毫米 T45M1",
+            "image": "/uploads/base/59e4cf5286f7741778269d8a-base-image.webp"
+          },
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "657eb30326f0eb0718056204",
+        "name": "RPDN 7.62x39 轻机枪",
+        "image": "/uploads/base/657eb30326f0eb0718056204-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e4cf5286f7741778269d8a",
+            "name": "7.62x39毫米 T45M1",
+            "image": "/uploads/base/59e4cf5286f7741778269d8a-base-image.webp"
+          },
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a325c3686f7744273716c5b",
+        "name": "AKMN 7.62x39 突击步枪",
+        "image": "/uploads/base/5a325c3686f7744273716c5b-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e4cf5286f7741778269d8a",
+            "name": "7.62x39毫米 T45M1",
+            "image": "/uploads/base/59e4cf5286f7741778269d8a-base-image.webp"
+          },
+          {
+            "id": "5656d7c34bdc2d9d198b4587",
+            "name": "7.62x39毫米 PS",
+            "image": "/uploads/base/5656d7c34bdc2d9d198b4587-base-image.webp"
+          },
+          {
+            "id": "64b7af434b75259c590fa893",
+            "name": "7.62x39毫米 PP",
+            "image": "/uploads/base/64b7af434b75259c590fa893-base-image.webp"
+          },
+          {
+            "id": "59e0d99486f7744a32234762",
+            "name": "7.62x39毫米 BP",
+            "image": "/uploads/base/59e0d99486f7744a32234762-base-image.webp"
+          },
+          {
+            "id": "601aa3d2b2bcb34913271e6d",
+            "name": "7.62x39毫米 MAI AP",
+            "image": "/uploads/base/601aa3d2b2bcb34913271e6d-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584147732459775a2b6d9f12",
+        "name": "AKS-74U 5.45x39 短突击步枪",
+        "image": "/uploads/base/584147732459775a2b6d9f12-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff2ced2720bb4668b4567",
+            "name": "5.45x39毫米 PP",
+            "image": "/uploads/base/56dff2ced2720bb4668b4567-base-image.webp"
+          },
+          {
+            "id": "56dff061d2720bb5668b4567",
+            "name": "5.45x39毫米 BT",
+            "image": "/uploads/base/56dff061d2720bb5668b4567-base-image.webp"
+          },
+          {
+            "id": "56dfef82d2720bbd668b4567",
+            "name": "5.45x39毫米 BP",
+            "image": "/uploads/base/56dfef82d2720bbd668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "657eb19b7ba4217c5e65b689",
+        "name": "KBP 9A-91 9x39紧凑型突击步枪",
+        "image": "/uploads/base/657eb19b7ba4217c5e65b689-base-image.webp",
+        "ammo": [
+          {
+            "id": "61962d879bb3d20b0946d385",
+            "name": "9x39毫米 PAB-9",
+            "image": "/uploads/base/61962d879bb3d20b0946d385-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584149c42459775a77263510",
+        "name": "PP-91 雪松 9x18PM冲锋枪",
+        "image": "/uploads/base/584149c42459775a77263510-base-image.webp",
+        "ammo": [
+          {
+            "id": "573719df2459775a626ccbc2",
+            "name": "9x18毫米 PM PBM",
+            "image": "/uploads/base/573719df2459775a626ccbc2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5f6771214ef1ca4f4e1b8a06",
+        "name": "TOZ KS-23M 23x75 毫米泵动式霰弹枪",
+        "image": "/uploads/base/5f6771214ef1ca4f4e1b8a06-base-image.webp",
+        "ammo": [
+          {
+            "id": "5e85a9a6eacf8c039e4e2ac1",
+            "name": "23x75毫米“破片-10”霰弹",
+            "image": "/uploads/base/5e85a9a6eacf8c039e4e2ac1-base-image.webp"
+          },
+          {
+            "id": "5e85aa1a988a8701445df1f5",
+            "name": "23x75毫米破障独头弹",
+            "image": "/uploads/base/5e85aa1a988a8701445df1f5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "60479fb29c15b12b9a480fb0",
+        "name": "列别杰夫 PL-15 9x19 手枪",
+        "image": "/uploads/base/60479fb29c15b12b9a480fb0-base-image.webp",
+        "ammo": [
+          {
+            "id": "56d59d3ad2720bdb418b4577",
+            "name": "9x19毫米 Pst",
+            "image": "/uploads/base/56d59d3ad2720bdb418b4577-base-image.webp"
+          },
+          {
+            "id": "5efb0da7a29a85116f6ea05f",
+            "name": "9x19毫米 7N31",
+            "image": "/uploads/base/5efb0da7a29a85116f6ea05f-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58414967245977598f1ad391",
+        "name": "马卡洛夫9x18PM 手枪",
+        "image": "/uploads/base/58414967245977598f1ad391-base-image.webp",
+        "ammo": [
+          {
+            "id": "573720e02459776143012541",
+            "name": "9x18毫米 PM RG028",
+            "image": "/uploads/base/573720e02459776143012541-base-image.webp"
+          },
+          {
+            "id": "573718ba2459775a75491131",
+            "name": "9x18毫米 PM BZhT",
+            "image": "/uploads/base/573718ba2459775a75491131-base-image.webp"
+          },
+          {
+            "id": "57371aab2459775a77142f22",
+            "name": "9x18毫米 PMM PstM",
+            "image": "/uploads/base/57371aab2459775a77142f22-base-image.webp"
+          },
+          {
+            "id": "573719df2459775a626ccbc2",
+            "name": "9x18毫米 PM PBM",
+            "image": "/uploads/base/573719df2459775a626ccbc2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5ac4ac9486f774181345c3d2",
+        "name": "斯捷奇金 APB 9x18PM 消音型自动手枪",
+        "image": "/uploads/base/5ac4ac9486f774181345c3d2-base-image.webp",
+        "ammo": [
+          {
+            "id": "57371aab2459775a77142f22",
+            "name": "9x18毫米 PMM PstM",
+            "image": "/uploads/base/57371aab2459775a77142f22-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "66b093bfae030a24a566381f",
+        "name": "Magnum Research “沙漠之鹰”Mk XIX .50 AE手枪",
+        "image": "/uploads/base/66b093bfae030a24a566381f-base-image.webp",
+        "ammo": [
+          {
+            "id": "668fe62ac62660a5d8071446",
+            "name": ".50 AE FMJ",
+            "image": "/uploads/base/668fe62ac62660a5d8071446-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575da159e27f4a85e081131": {
+    "id": "6575da159e27f4a85e081131",
+    "name": "Shadow of Tagilla",
+    "avatar": "/uploads/boss/6575da159e27f4a85e081131-1.webp",
+    "spawns": [
+      {
+        "map": "迷宫",
+        "map_id": "6733700029c367a3d40b02af",
+        "rate": "100%",
+        "areas": "中间区域"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "679ba90d269ddfea47012159",
+        "name": "系链双刃斧",
+        "image": "/uploads/base/679ba90d269ddfea47012159-base-image.webp"
+      },
+      {
+        "id": "678f84bb9e85556ca60f0362",
+        "name": "Tagilla 的“ZABEY”电焊面罩",
+        "image": "/uploads/base/678f84bb9e85556ca60f0362-base-image.webp"
+      },
+      {
+        "id": "609e860ebd219504d8507525",
+        "name": "Crye Precision AVS 插板胸挂（Tagilla 版）",
+        "image": "/uploads/base/609e860ebd219504d8507525-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "6764089eba9ecbb20a0052f4",
+        "name": "Saiga-12K 12 铅径自动霰弹枪",
+        "image": "/uploads/base/6764089eba9ecbb20a0052f4-base-image.webp",
+        "ammo": [
+          {
+            "id": "5d6e68a8a4b9360b6c0d54e2",
+            "name": "12/70 AP-20 穿甲独头弹",
+            "image": "/uploads/base/5d6e68a8a4b9360b6c0d54e2-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "64c1510bda0f6d156000cc17",
+        "name": "AK-12 5.45x39突击步枪",
+        "image": "/uploads/base/64c1510bda0f6d156000cc17-base-image.webp",
+        "ammo": [
+          {
+            "id": "56dff3afd2720bba668b4567",
+            "name": "5.45x39毫米 PS",
+            "image": "/uploads/base/56dff3afd2720bba668b4567-base-image.webp"
+          },
+          {
+            "id": "61962b617c6c7b169525f168",
+            "name": "5.45x39毫米 7N40",
+            "image": "/uploads/base/61962b617c6c7b169525f168-base-image.webp"
+          },
+          {
+            "id": "56dff026d2720bb8668b4567",
+            "name": "5.45x39毫米 BS",
+            "image": "/uploads/base/56dff026d2720bb8668b4567-base-image.webp"
+          },
+          {
+            "id": "5c0d5e4486f77478390952fe",
+            "name": "5.45x39毫米 7N39“针刺”",
+            "image": "/uploads/base/5c0d5e4486f77478390952fe-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575dd800546f8b1de093df6": {
+    "id": "6575dd800546f8b1de093df6",
+    "name": "The Wedge",
+    "avatar": "/uploads/boss/6575dd800546f8b1de093df6-2.webp",
+    "spawns": [
+      {
+        "map": "破冰船",
+        "map_id": "69af492a4819ea4ba10a69c5",
+        "rate": "100%",
+        "areas": "三层体育室、餐厅"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "63920105a83e15700a00f168",
+        "name": "SOG Voodoo Hawk战术斧",
+        "image": "/uploads/base/63920105a83e15700a00f168-base-image.webp"
+      },
+      {
+        "id": "69f07893e761ac1c200ae15b",
+        "name": "Model 8230 CS 催泪弹",
+        "image": "/uploads/base/69f07893e761ac1c200ae15b-base-image.webp"
+      },
+      {
+        "id": "619256e5f8af2c1a4e1f5d92",
+        "name": "Model 7290闪光弹",
+        "image": "/uploads/base/619256e5f8af2c1a4e1f5d92-base-image.webp"
+      },
+      {
+        "id": "689b889473ebd6871805edd6",
+        "name": "L3Harris PVS-31A 夜视仪",
+        "image": "/uploads/base/689b889473ebd6871805edd6-base-image.webp"
+      },
+      {
+        "id": "69c264c00f660b3f0d058fcf",
+        "name": "TW EXFIL Peltor ComTac VI 耳机（黑色）",
+        "image": "/uploads/base/69c264c00f660b3f0d058fcf-base-image.webp"
+      },
+      {
+        "id": "5e00c1ad86f774747333222c",
+        "name": "Team Wendy EXFIL 防弹头盔（黑色）",
+        "image": "/uploads/base/5e00c1ad86f774747333222c-base-image.webp"
+      },
+      {
+        "id": "69e24f4f9e6ca1b32508bfbc",
+        "name": "Team Wendy EXFIL 盔罩（黑系复合迷彩）",
+        "image": "/uploads/base/69e24f4f9e6ca1b32508bfbc-base-image.webp"
+      },
+      {
+        "id": "689b880fff8b4adc420f5b56",
+        "name": "Avon M53A1 防毒面具",
+        "image": "/uploads/base/689b880fff8b4adc420f5b56-base-image.webp"
+      },
+      {
+        "id": "69e2441a18cb3157560855ec",
+        "name": "Spiritus Systems LV-119 插板胸挂 (黑系复合迷彩)",
+        "image": "/uploads/base/69e2441a18cb3157560855ec-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "5bd056fa86f7743aba7658cd",
+        "name": "HK MP7A1 4.6x30 冲锋枪",
+        "image": "/uploads/base/5bd056fa86f7743aba7658cd-base-image.webp",
+        "ammo": [
+          {
+            "id": "5ba26835d4351e0035628ff5",
+            "name": "4.6x30毫米 AP SX",
+            "image": "/uploads/base/5ba26835d4351e0035628ff5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6193e4a46bb904059c382295",
+        "name": "FN SCAR-H 7.62x51突击步枪 LB",
+        "image": "/uploads/base/6193e4a46bb904059c382295-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "707265736574000000000002",
+        "name": "FN SCAR-H X-17 7.62x51突击步枪",
+        "image": "/uploads/base/707265736574000000000002-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5b439b5686f77428bd137424",
+        "name": "DS Arms SA-58 7.62x51 突击步枪",
+        "image": "/uploads/base/5b439b5686f77428bd137424-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e035eb586f774756048ec12",
+        "name": "沙漠科技 MDR 7.62x51 突击步枪",
+        "image": "/uploads/base/5e035eb586f774756048ec12-base-image.webp",
+        "ammo": [
+          {
+            "id": "5a608bf24f39f98ffc77720e",
+            "name": "7.62x51毫米 M62 曳光弹",
+            "image": "/uploads/base/5a608bf24f39f98ffc77720e-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "619d267f36b5be1f3236f9ba",
+        "name": "HK USP .45 ACP手枪",
+        "image": "/uploads/base/619d267f36b5be1f3236f9ba-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0cabfb3e451d70735af5",
+            "name": ".45 ACP AP",
+            "image": "/uploads/base/5efb0cabfb3e451d70735af5-base-image.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "6575dd6e9d3a0ddf660b9047": {
+    "id": "6575dd6e9d3a0ddf660b9047",
+    "name": "黑色军团[破冰船]",
+    "avatar": "/uploads/boss/6575dd6e9d3a0ddf660b9047-14.webp",
+    "spawns": [
+      {
+        "map": "破冰船",
+        "map_id": "69af492a4819ea4ba10a69c5",
+        "rate": "100%",
+        "areas": "全图指定区域"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "69f07893e761ac1c200ae15b",
+        "name": "Model 8230 CS 催泪弹",
+        "image": "/uploads/base/69f07893e761ac1c200ae15b-base-image.webp"
+      },
+      {
+        "id": "619256e5f8af2c1a4e1f5d92",
+        "name": "Model 7290闪光弹",
+        "image": "/uploads/base/619256e5f8af2c1a4e1f5d92-base-image.webp"
+      },
+      {
+        "id": "5e4bfc1586f774264f7582d3",
+        "name": "MSA Gallet TC 800 High Cut 作战头盔",
+        "image": "/uploads/base/5e4bfc1586f774264f7582d3-base-image.webp"
+      },
+      {
+        "id": "65709d2d21b9f815e208ff95",
+        "name": "Diamond Age NeoSteel 高切头盔 (黑色)",
+        "image": "/uploads/base/65709d2d21b9f815e208ff95-base-image.webp"
+      },
+      {
+        "id": "689b880fff8b4adc420f5b56",
+        "name": "Avon M53A1 防毒面具",
+        "image": "/uploads/base/689b880fff8b4adc420f5b56-base-image.webp"
+      },
+      {
+        "id": "6a83168651cfbe231b091a0f",
+        "name": "MSA Millennium 暴乱控制防毒面具",
+        "image": "/uploads/base/6a83168651cfbe231b091a0f-base-image.webp"
+      },
+      {
+        "id": "5c0558060db834001b735271",
+        "name": "L3Harris GPNVG-18 夜视仪",
+        "image": "/uploads/base/5c0558060db834001b735271-base-image.webp"
+      },
+      {
+        "id": "689b889473ebd6871805edd6",
+        "name": "L3Harris PVS-31A 夜视仪",
+        "image": "/uploads/base/689b889473ebd6871805edd6-base-image.webp"
+      },
+      {
+        "id": "66b5f6985891c84aab75ca76",
+        "name": "Peltor ComTac VI 耳机（狼棕色）",
+        "image": "/uploads/base/66b5f6985891c84aab75ca76-base-image.webp"
+      },
+      {
+        "id": "66b5f693acff495a294927e3",
+        "name": "Peltor ComTac V 耳机（橄榄绿）",
+        "image": "/uploads/base/66b5f693acff495a294927e3-base-image.webp"
+      },
+      {
+        "id": "5645bcc04bdc2d363b8b4572",
+        "name": "Peltor ComTac 2 耳机（橄榄绿）",
+        "image": "/uploads/base/5645bcc04bdc2d363b8b4572-base-image.webp"
+      },
+      {
+        "id": "5aa2ba71e5b5b000137b758f",
+        "name": "MSA Sordin Supreme PRO-X/L有源耳机",
+        "image": "/uploads/base/5aa2ba71e5b5b000137b758f-base-image.webp"
+      },
+      {
+        "id": "689479eb30cc5ba7be00f5ff",
+        "name": "Spiritus Systems LV-119 插板胸挂 (黑色军团 V2)",
+        "image": "/uploads/base/689479eb30cc5ba7be00f5ff-base-image.webp"
+      },
+      {
+        "id": "689479cb47e5acd1e10be986",
+        "name": "Ferro Concepts FCPC V5 插板胸挂 (黑色军团)",
+        "image": "/uploads/base/689479cb47e5acd1e10be986-base-image.webp"
+      }
+    ],
+    "firearms": [
+      {
+        "id": "6a3a73f7e7aba1d34a094a57",
+        "name": "北方工业 QBZ-191 5.8x42 突击步枪 QBZ-192",
+        "image": "/uploads/base/6a3a73f7e7aba1d34a094a57-base-image.webp",
+        "ammo": [
+          {
+            "id": "6a42662fcb506840dd053827",
+            "name": "5.8x42毫米 DVC12",
+            "image": "/uploads/base/6a42662fcb506840dd053827-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5af08cf886f774223c269184",
+        "name": "柯尔特 M4A1 5.56x45 卡宾枪 Carbine",
+        "image": "/uploads/base/5af08cf886f774223c269184-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5c0d1e9386f77440120288b7",
+        "name": "HK 416A5 5.56x45 突击步枪",
+        "image": "/uploads/base/5c0d1e9386f77440120288b7-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "6193e226449ec003d9127fa6",
+        "name": "FN SCAR-L 5.56x45突击步枪 （FDE）",
+        "image": "/uploads/base/6193e226449ec003d9127fa6-base-image.webp",
+        "ammo": [
+          {
+            "id": "59e690b686f7746c9f75e848",
+            "name": "5.56x45毫米 M995",
+            "image": "/uploads/base/59e690b686f7746c9f75e848-base-image.webp"
+          },
+          {
+            "id": "54527ac44bdc2d36668b4567",
+            "name": "5.56x45毫米 M855A1",
+            "image": "/uploads/base/54527ac44bdc2d36668b4567-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd251a31189a17bcc172662",
+        "name": "SIG MCX .300 Blackout 突击步枪",
+        "image": "/uploads/base/5fd251a31189a17bcc172662-base-image.webp",
+        "ammo": [
+          {
+            "id": "5fd20ff893a8961fc660a954",
+            "name": ".300 Blackout AP",
+            "image": "/uploads/base/5fd20ff893a8961fc660a954-base-image.webp"
+          },
+          {
+            "id": "64b8725c4b75259c590fa899",
+            "name": ".300 Blackout CBJ",
+            "image": "/uploads/base/64b8725c4b75259c590fa899-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5bd056fa86f7743aba7658cd",
+        "name": "HK MP7A1 4.6x30 冲锋枪",
+        "image": "/uploads/base/5bd056fa86f7743aba7658cd-base-image.webp",
+        "ammo": [
+          {
+            "id": "5ba26835d4351e0035628ff5",
+            "name": "4.6x30毫米 AP SX",
+            "image": "/uploads/base/5ba26835d4351e0035628ff5-base-image.webp"
+          },
+          {
+            "id": "5ba2678ad4351e44f824b344",
+            "name": "4.6x30毫米 FMJ SX",
+            "image": "/uploads/base/5ba2678ad4351e44f824b344-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "58dffca786f774083a256ab1",
+        "name": "SIG MPX 9x19 冲锋枪",
+        "image": "/uploads/base/58dffca786f774083a256ab1-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "59411aa786f7747aeb37f9a5",
+        "name": "HK MP5 9x19 冲锋枪（海军三发点射）",
+        "image": "/uploads/base/59411aa786f7747aeb37f9a5-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5e03410186f77469041348ea",
+        "name": "B&amp;T MP9-N 9x19 冲锋枪",
+        "image": "/uploads/base/5e03410186f77469041348ea-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d23376786f77459bb77d838",
+        "name": "FN P90 5.7x28 冲锋枪",
+        "image": "/uploads/base/5d23376786f77459bb77d838-base-image.webp",
+        "ammo": [
+          {
+            "id": "5cc80f67e4a949035e43bbba",
+            "name": "5.7x28毫米 SB193",
+            "image": "/uploads/base/5cc80f67e4a949035e43bbba-base-image.webp"
+          },
+          {
+            "id": "5cc80f53e4a949000e1ea4f8",
+            "name": "5.7x28毫米 L191",
+            "image": "/uploads/base/5cc80f53e4a949000e1ea4f8-base-image.webp"
+          },
+          {
+            "id": "5cc80f38e4a949001152b560",
+            "name": "5.7x28毫米 SS190",
+            "image": "/uploads/base/5cc80f38e4a949001152b560-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5fd2517dbdd50d684f73a474",
+        "name": "HK UMP .45 ACP冲锋枪",
+        "image": "/uploads/base/5fd2517dbdd50d684f73a474-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0cabfb3e451d70735af5",
+            "name": ".45 ACP AP",
+            "image": "/uploads/base/5efb0cabfb3e451d70735af5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "619d267f36b5be1f3236f9ba",
+        "name": "HK USP .45 ACP手枪",
+        "image": "/uploads/base/619d267f36b5be1f3236f9ba-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0cabfb3e451d70735af5",
+            "name": ".45 ACP AP",
+            "image": "/uploads/base/5efb0cabfb3e451d70735af5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5f6762e964af6a2aa319deeb",
+        "name": "柯尔特 M45A1 .45 ACP 手枪",
+        "image": "/uploads/base/5f6762e964af6a2aa319deeb-base-image.webp",
+        "ammo": [
+          {
+            "id": "5efb0cabfb3e451d70735af5",
+            "name": ".45 ACP AP",
+            "image": "/uploads/base/5efb0cabfb3e451d70735af5-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5d51290186f77419093e7c24",
+        "name": "FN Five-seveN MK2 5.7x28 手枪",
+        "image": "/uploads/base/5d51290186f77419093e7c24-base-image.webp",
+        "ammo": [
+          {
+            "id": "5cc80f38e4a949001152b560",
+            "name": "5.7x28毫米 SS190",
+            "image": "/uploads/base/5cc80f38e4a949001152b560-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "584149242459775a7726350a",
+        "name": "SIG P226R 9x19 手枪",
+        "image": "/uploads/base/584149242459775a7726350a-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      },
+      {
+        "id": "5a88acfb86f77457fd2c0d8f",
+        "name": "Glock 17 9x19 手枪",
+        "image": "/uploads/base/5a88acfb86f77457fd2c0d8f-base-image.webp",
+        "ammo": [
+          {
+            "id": "5c925fa22e221601da359b7b",
+            "name": "9x19毫米 AP 6.3",
+            "image": "/uploads/base/5c925fa22e221601da359b7b-base-image.webp"
+          }
+        ]
+      }
+    ]
+  }
+}

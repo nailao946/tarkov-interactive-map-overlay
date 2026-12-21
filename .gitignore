@@ -1,0 +1,19 @@
+# Runtime files (created on your machine, machine-specific)
+/config.json
+/floor_calib.json
+/imgcache/
+
+# Build output
+/Project/build/
+/Project/dist/
+__pycache__/
+*.pyc
+*.spec.bak
+
+# Prebuilt binaries are published in GitHub Releases, not in the source tree
+/TarkovMap.exe
+/Project/*.exe
+
+# Local assistant memory / scratch backups
+.workbuddy/
+/AItool/_backup_*/

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>塔科夫本地地图定位工具</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+
+  <header id="topbar">
+    <div class="brand">E<span>F</span>T 地图</div>
+    <div class="map-selector-wrap">
+      <select id="map-select"></select>
+    </div>
+    <div id="locate-status" class="status-pill">初始化…</div>
+    <div id="log-status" class="status-pill">—</div>
+    <div class="topbar-actions">
+      <button id="btn-minimap" class="btn" title="开关悬浮地图窗口">🗺 小地图</button>
+      <button id="btn-locate" class="btn" title="模拟截图键并定位">📸 定位一次</button>
+      <label class="switch-label" title="每隔数秒自动截图，以自己为中心追踪">
+        <input type="checkbox" id="tracking-toggle"><span id="tracking-label">追踪</span>
+      </label>
+      <button id="btn-settings" class="btn btn-ghost" title="设置">⚙ 设置</button>
+    </div>
+  </header>
+
+  <div id="boss-strip" class="boss-strip" hidden></div>
+
+  <div id="layout">
+    <aside id="left">
+      <div class="panel-block">
+        <div class="panel-title">钥匙 / 锁搜索</div>
+        <div class="key-search-wrap">
+          <input type="text" id="key-search" placeholder="输入钥匙名…">
+        </div>
+        <div id="key-results"></div>
+      </div>
+      <div class="panel-block">
+        <div class="panel-title floor-head">
+          <span>楼层</span>
+          <span class="floor-head-right">
+            <button class="floor-calib" id="floor-calib"
+                    title="把「当前位置」记为下面选中的那一层；以后同一栋楼会按层高自动换算，整张图的高度表也会一起校正">校准</button>
+            <label class="floor-auto" id="floor-auto-wrap" title="根据定位坐标自动切到玩家所在楼层">
+              <input type="checkbox" id="auto-floor-toggle"><span>自动换层</span>
+            </label>
+          </span>
+        </div>
+        <div id="floor-tabs" class="floor-tabs"></div>
+        <div id="floor-hint" class="floor-hint"></div>
+      </div>
+      <div class="panel-block">
+        <div class="panel-title">标记筛选</div>
+        <div id="filter-list" class="filter-list"></div>
+      </div>
+    </aside>
+
+    <main id="map-area">
+      <div id="viewport">
+        <div id="stage">
+          <img id="map-img" alt="地图" draggable="false">
+          <div id="marker-layer"></div>
+          <div id="player-marker" class="player-marker" hidden>
+            <span class="player-dot" id="player-dot" hidden></span>
+            <svg class="player-arrow" id="player-arrow" viewBox="0 0 24 30" aria-label="玩家朝向">
+              <path d="M12 1 L22 27 L12 21 L2 27 Z" fill="#02e599" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M12 6 L12 17" stroke="#07563b" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <span class="player-label">当前位置</span>
+          </div>
+        </div>
+      </div>
+      <div class="zoom-controls">
+        <button data-zoom="in" title="放大">+</button>
+        <button data-zoom="out" title="缩小">−</button>
+        <button id="btn-fit" title="适应窗口">⤢</button>
+        <button id="btn-center" title="回到玩家位置">◎</button>
+      </div>
+      <div class="map-hint">拖拽平移 · 滚轮缩放 · Alt+滚轮切换楼层</div>
+    </main>
+
+    <aside id="right">
+      <div class="panel-block loot-panel">
+        <div class="panel-title">物资刷新点 <span id="loot-active" class="loot-active"></span></div>
+        <div class="loot-tabs">
+          <button class="loot-tab is-active" data-loot-tab="containers">容器</button>
+          <button class="loot-tab" data-loot-tab="loose">散落物资</button>
+          <button id="loot-clear" class="loot-clear" title="清空本图物资选择">清空</button>
+        </div>
+        <div class="loot-search-wrap">
+          <input type="text" id="loot-search" placeholder="搜索容器或物品…">
+        </div>
+        <div id="loot-list" class="loot-list"></div>
+      </div>
+      <div class="panel-block task-panel">
+        <div class="panel-title">任务 / 剧情目标 <span id="task-count"></span></div>
+        <div class="task-toolbar">
+          <input type="text" id="task-search" placeholder="搜索任务…">
+        </div>
+        <div class="task-filters">
+          <label class="chk"><input type="checkbox" id="only-accepted"><span>只显示已接取</span></label>
+          <label class="chk"><input type="checkbox" id="hide-completed"><span>隐藏已完成</span></label>
+          <label class="chk"><input type="checkbox" id="show-objectives"><span>显示详细目标</span></label>
+          <label class="chk"><input type="checkbox" id="show-marker-names"><span>图标显示任务名</span></label>
+        </div>
+        <div id="task-list"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="popup-backdrop" hidden></div>
+  <div id="popup" hidden></div>
+  <div id="lightbox" hidden><img id="lightbox-img" alt=""><button id="lightbox-close">×</button></div>
+
+  <div id="settings-modal" hidden>
+    <div class="settings-body">
+      <h3>设置</h3>
+      <div class="settings-actions" style="justify-content:flex-start;margin-bottom:12px;">
+        <button id="btn-detect-dirs" class="btn">🔍 自动探测游戏目录</button>
+      </div>
+      <label class="field"><span>截图目录</span><input type="text" id="cfg-screenshot-dir" placeholder="Documents\Escape from Tarkov\Screenshots"></label>
+      <label class="field"><span>日志目录（Logs）</span><input type="text" id="cfg-log-dir" placeholder="游戏安装目录\Logs"></label>
+      <label class="field"><span>截图按键（与游戏内截图键一致）</span>
+        <input type="text" id="cfg-screenshot-key" placeholder="PrintScreen / F12 / F9 …">
+      </label>
+      <div class="settings-grid">
+        <label class="chk"><input type="checkbox" id="cfg-auto-locate"><span>自动读取截图定位</span></label>
+        <label class="chk"><input type="checkbox" id="cfg-auto-delete"><span>定位成功后删除当前截图</span></label>
+        <label class="chk"><input type="checkbox" id="cfg-auto-delete-all"><span>定位成功后删除所有截图</span></label>
+        <label class="chk"><input type="checkbox" id="cfg-auto-map"><span>读日志自动切换地图</span></label>
+        <label class="chk"><input type="checkbox" id="cfg-auto-floor"><span>读坐标自动换层</span></label>
+        <label class="chk"><input type="checkbox" id="cfg-boss-monitor"><span>读日志显示首领刷新</span></label>
+        <label class="chk"><input type="checkbox" id="cfg-boss-row"><span>小地图顶部显示刷新状态</span></label>
+      </div>
+      <label class="field"><span>追踪截图间隔(秒)</span><input type="number" id="cfg-track-interval" min="1" max="60"></label>
+      <div class="settings-subtitle">悬浮地图</div>
+      <div class="settings-grid">
+        <label class="field"><span>形状</span>
+          <select id="cfg-minimap-shape" class="cfg-select">
+            <option value="square">方形</option>
+            <option value="circle">圆形</option>
+          </select>
+        </label>
+        <label class="field"><span>位置</span>
+          <select id="cfg-minimap-position" class="cfg-select">
+            <option value="tl">左上角</option>
+            <option value="tr">右上角</option>
+            <option value="bl">左下角</option>
+            <option value="br">右下角</option>
+          </select>
+        </label>
+      </div>
+      <div class="settings-grid">
+        <label class="chk"><input type="checkbox" id="cfg-minimap-locked"><span>锁定小地图（锁定=鼠标穿透，不挡游戏点击）</span></label>
+      </div>
+      <div class="field">
+        <span>位置微调 <b id="minimap-offset-label" class="nudge-value">X 0 / Y 0</b>　解锁后可直接用鼠标拖动小地图；按住 Shift 点箭头 = 1 像素</span>
+        <div class="nudge-pad">
+          <button type="button" class="btn nudge" data-dx="0" data-dy="-8" title="上移">↑</button>
+          <button type="button" class="btn nudge" data-dx="-8" data-dy="0" title="左移">←</button>
+          <button type="button" class="btn nudge" data-dx="8" data-dy="0" title="右移">→</button>
+          <button type="button" class="btn nudge" data-dx="0" data-dy="8" title="下移">↓</button>
+          <span class="nudge-sep"></span>
+          <button type="button" class="btn btn-ghost" id="btn-minimap-offset-reset" title="回到角点原位">↺ 复位</button>
+        </div>
+      </div>
+      <div class="settings-subtitle">全局快捷键（游戏运行时也生效）</div>
+      <div class="settings-grid">
+        <label class="field"><span>开关悬浮地图</span><input type="text" id="cfg-hotkey-minimap" placeholder="Ctrl+Shift+M"></label>
+        <label class="field"><span>锁定/解锁悬浮图</span><input type="text" id="cfg-hotkey-lock" placeholder="Ctrl+Shift+L"></label>
+        <label class="field"><span>开关自动截图</span><input type="text" id="cfg-hotkey-tracking" placeholder="Ctrl+Shift+T"></label>
+        <label class="field"><span>小地图放大</span><input type="text" id="cfg-hotkey-zoomin" placeholder="Ctrl+Shift+Up"></label>
+        <label class="field"><span>小地图缩小</span><input type="text" id="cfg-hotkey-zoomout" placeholder="Ctrl+Shift+Down"></label>
+      </div>
+      <div class="hotkey-status-row">
+        <span id="hotkey-status" class="settings-note">快捷键状态：检查中…</span>
+        <button type="button" class="btn btn-ghost" id="btn-hotkey-reload">↻ 重新注册</button>
+      </div>
+      <div class="settings-note">
+        <p>截图文件名格式：<code>YYYY-MM-DD[HH-MM]_X, Y, Z_QX, QY, QZ, QW (N).png</code></p>
+        <p>日志切图匹配：<code>scene preset path:maps/XXX_preset.bundle</code></p>
+        <p><b>首领刷新</b>：读取游戏日志里的首领刷新记录（需要 <code>aiData</code> 日志级别为 Trace）。点「一键开启」会自动改日志设置并备份原文件；游戏需重启一次才生效。启动器若提示文件被修改，让它完成修复即可，修复后需要重新开启。</p>
+        <p><b>追踪原理</b>：模拟你绑定的截图键 → 塔科夫游戏内截图（文件名带坐标）→ 读取 Screenshots 目录解析定位。追踪开启后只在日志检测到进入战局时自动截图，回到大厅会自动暂停。</p>
+        <p><b>已接任务</b>：游戏日志只记录任务列表请求，不记录已接任务正文，因此需要在任务面板手动标记“已接取”；标记后会保存在本地并可用“只显示已接取”筛选。</p>
+        <p>地图图片与任务数据来自 <a href="https://www.eftarkov.com" target="_blank" rel="noopener">eftarkov.com</a>；物资刷新点来自 <a href="https://tarkov-helper.cn/maps" target="_blank" rel="noopener">tarkov-helper.cn</a>，均仅本地离线使用。</p>
+      </div>
+      <div class="settings-actions">
+        <button id="btn-save-settings" class="btn btn-primary">保存</button>
+        <button id="btn-close-settings" class="btn btn-ghost">关闭</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>悬浮地图</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:100%; height:100%; overflow:hidden; background:rgb(1,2,3); }
+  body { font-family: -apple-system,"Segoe UI","Microsoft YaHei",Roboto,sans-serif; }
+  #stage { position:absolute; inset:0; overflow:hidden; background:transparent; }
+  #map { position:absolute; left:0; top:0; user-select:none; pointer-events:none; }
+  .dot {
+    position:absolute; width:5px; height:5px; border-radius:50%;
+    transform:translate(-50%,-50%); pointer-events:none;
+  }
+  #player {
+    position:absolute; width:10px; height:10px; border-radius:50%;
+    background:#02e599; border:2px solid #fff; transform:translate(-50%,-50%);
+    box-shadow:0 0 6px #02e599; pointer-events:none; z-index:5;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <img id="map" alt="">
+</div>
+<script>
+'use strict';
+var curMapId = null, curFloor = null, floors = {}, markers = [];
+
+function loadMap(id) {
+  return fetch('/api/map/' + id).then(function(r){ return r.json(); }).then(function(d){
+    if (!d.config) return;
+    floors = {};
+    (d.config.floors || []).forEach(function(f){ floors[f.key] = f; });
+    markers = d.config.markers || [];
+  });
+}
+
+function draw(ui, player) {
+  if (curMapId !== ui.map_id) {
+    curMapId = ui.map_id;
+    loadMap(ui.map_id).then(function(){ draw(ui, player); });
+    return;
+  }
+  var floor = ui.floor || Object.keys(floors)[0];
+  if (!floors[floor]) floor = Object.keys(floors)[0];
+  curFloor = floor;
+  var f = floors[floor];
+  if (!f) return;
+  var stage = document.getElementById('stage');
+  var cw = stage.clientWidth, ch = stage.clientHeight;
+  var W = Number(f.width), H = Number(f.height);
+  var fit = Math.min(cw / W, ch / H);
+  var zoom = Number(ui.zoom) || 1;
+  var s = fit * zoom;
+  var dw = W * s, dh = H * s;
+  var ox = (cw - dw) / 2, oy = (ch - dh) / 2;
+  var img = document.getElementById('map');
+  img.src = f.src;
+  img.style.width = dw + 'px';
+  img.style.height = dh + 'px';
+  img.style.left = ox + 'px';
+  img.style.top = oy + 'px';
+
+  // 清掉旧点
+  stage.querySelectorAll('.dot').forEach(function(e){ e.remove(); });
+
+  // 标记点（同步筛选）
+  var filters = ui.filters || {};
+  markers.forEach(function(m){
+    if (String(m.floor_key) !== String(floor)) return;
+    if (m.marker_type === 'label') return;
+    if (filters[m.category_id] !== true) return;
+    var x = Number(m.x) * s + ox, y = Number(m.y) * s + oy;
+    if (x < -5 || y < -5 || x > cw + 5 || y > ch + 5) return;
+    var d = document.createElement('div');
+    d.className = 'dot';
+    d.style.left = x + 'px';
+    d.style.top = y + 'px';
+    d.style.background = m.color || '#f59e0b';
+    stage.appendChild(d);
+  });
+
+  // 玩家
+  var p = document.getElementById('player');
+  if (player && String(player.floor) === String(floor)) {
+    p.style.display = 'block';
+    p.style.left = (player.x * s + ox) + 'px';
+    p.style.top = (player.y * s + oy) + 'px';
+  } else {
+    p.style.display = 'none';
+  }
+}
+
+function poll() {
+  fetch('/api/state').then(function(r){ return r.json(); }).then(function(st){
+    if (st.ui && st.ui.map_id) {
+      draw(st.ui, st.player);
+    }
+  }).catch(function(){});
+}
+
+poll();
+setInterval(poll, 700);
+</script>
+</body>
+</html>
