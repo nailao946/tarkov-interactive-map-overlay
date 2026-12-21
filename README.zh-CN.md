@@ -6,6 +6,7 @@
 可打包成单文件 exe，双击即用。只读取游戏自己写盘的截图文件名与日志，**不读内存、不注入**。
 
 [![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red.svg)](LICENSE.zh-CN.md)
+[![Download](https://img.shields.io/github/v/release/nailao946/tarkov-interactive-map-overlay?label=download%20exe&sort=semver)](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
 
 ![预览](Project/preview.png)
@@ -123,7 +124,7 @@ python app.py --web    # 浏览器模式 → http://127.0.0.1:8787
 
 ### 方式二：下载 / 打包 exe
 
-从 [Releases](../../releases) 下载 `TarkovMap.exe`（或按下文自行打包），双击即可。
+从 [Releases](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest) 下载 `TarkovMap.exe`（或按下文自行打包），双击即可。
 exe 打开后会用系统 Edge 的「应用模式」窗口显示主地图（无地址栏、无标签页），同时创建一张**逐像素透明、鼠标穿透、始终置顶**的悬浮小地图。游戏和地图之间 `Alt+Tab` 切换。
 
 ### 首次使用

@@ -7,6 +7,7 @@ a real-time **"where am I" tracker**, a **boss spawn monitor** and a **true-tran
 It reads only the screenshots and log files the game writes to disk — no memory reading, no injection.
 
 [![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red.svg)](LICENSE)
+[![Download](https://img.shields.io/github/v/release/nailao946/tarkov-interactive-map-overlay?label=download%20exe&sort=semver)](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-yellow)
 ![Dependencies](https://img.shields.io/badge/dependencies-Pillow%20only-green)
@@ -128,7 +129,7 @@ On Windows you can also double-click `Project\启动.bat` (Start.bat).
 
 ### Option B — prebuilt EXE
 
-Download `TarkovMap.exe` from the [Releases](../../releases) page (or build it yourself, see below) and double-click it.
+Download [`TarkovMap.exe`](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest) from the Releases page (or build it yourself, see below) and double-click it.
 It opens the main map in an Edge "app mode" window (no address bar, no tabs) and creates the click-through transparent minimap at the same time. Switch between the game and the map with `Alt + Tab`.
 
 ### First run
