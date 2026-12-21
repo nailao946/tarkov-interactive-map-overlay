@@ -1,13 +1,21 @@
-# Tarkov Interactive Map & Overlay（塔科夫本地互动地图 + 悬浮小地图）
+<div align="center">
+
+# 🗺️ Tarkov Interactive Map & Overlay（塔科夫本地互动地图 + 悬浮小地图）
 
 [English](README.md) | **简体中文**
 
 本地复刻 eftarkov.com 的互动地图 + **本局首领（BOSS）刷新状态** + 真透明悬浮小地图的全功能 **Windows 桌面应用**，
 可打包成单文件 exe，双击即用。只读取游戏自己写盘的截图文件名与日志，**不读内存、不注入**。
 
-[![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red.svg)](LICENSE.zh-CN.md)
-[![Download](https://img.shields.io/github/v/release/nailao946/tarkov-interactive-map-overlay?label=download%20exe&sort=semver)](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
+[![License](https://img.shields.io/badge/License-ANCL--1.0%20(非商用%20%2B%20署名)-red?style=flat-square)](LICENSE.zh-CN.md)
+[![Download](https://img.shields.io/github/v/release/nailao946/tarkov-interactive-map-overlay?label=download%20exe&sort=semver&style=flat-square)](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-Pillow%20only-green?style=flat-square)
+
+**⬇️ [下载 TarkovMap.exe](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)** &nbsp;·&nbsp; 📄 [许可协议](LICENSE.zh-CN.md) &nbsp;·&nbsp; 📁 [源码](Project/)
+
+</div>
 
 ![预览](Project/preview.png)
 
@@ -15,29 +23,7 @@
 
 ---
 
-## 目录
-
-- [亮点](#亮点)
-- [功能](#功能)
-  - [地图](#地图)
-  - [首领刷新状态（本局刷没刷）](#首领刷新状态本局刷没刷)
-  - [悬浮地图（真 Overlay）](#悬浮地图真-overlay)
-  - [任务 / 物资 / 钥匙](#任务--物资--钥匙)
-  - [全局快捷键](#全局快捷键)
-- [快速开始](#快速开始)
-- [定位原理](#定位原理)
-- [首领刷新原理](#首领刷新原理)
-- [楼层自动换层与校准](#楼层自动换层与校准)
-- [打包 exe](#打包-exe)
-- [目录结构](#目录结构)
-- [AItool 调试工具](#aitool-调试工具)
-- [稳定性与游戏文件安全](#稳定性与游戏文件安全)
-- [开源许可](#开源许可)
-- [致谢](#致谢)
-
----
-
-## 亮点
+## ✨ 亮点
 
 - 🗺️ **13 张多楼层矢量地图**：中心区、工厂、海关、森林、灯塔、海岸线、立交桥、储备站、塔科夫街区、实验室、破冰船、迷宫、码头，SVG 任意放大都清晰。
 - 📍 **实时定位**：解析游戏截图文件名里的坐标与四元数，在地图上画出你的位置与精确朝向。
@@ -48,9 +34,9 @@
 
 ---
 
-## 功能
+## 🧩 功能
 
-### 地图
+### 🗺️ 地图
 
 - 13 张地图、多楼层（页签或 **Alt+滚轮** 切层），地图为矢量 SVG，任意放大都清晰
 - **自动换层**：定位后自动切到玩家所在楼层；手动点其它层只是“临时查看”，玩家上下楼后自动恢复跟随
@@ -60,7 +46,7 @@
 - 点击撤离点/钥匙 → 说明 + 攻略截图，点图全屏放大
 - **狙击手一律不分楼层**：在任何一层都用琥珀色虚线环标出（主地图与小地图一致）
 
-### 首领刷新状态（本局刷没刷）
+### 👑 首领刷新状态（本局刷没刷）
 
 - 读取游戏日志里的首领刷新记录，判断**本局是否刷新**、是否已被击杀，不读内存、不注入
 - **顶部状态条**：主界面顶部一行小徽标（`● Reshala 2 · ● Knight 计划 · ● PMC 4`），**绿=已刷新（还有活着的）、红=计划刷新、灰=未刷新/已清掉**；数字是该首领**剩余存活数量**
@@ -72,7 +58,7 @@
 - 支持的首领：Killa、Tagilla、Reshala、Shturman、Glukhar、Sanitar、Knight（含 Big Pipe / Birdeye）、Zryachiy、Kaban、Kollontay、Partisan、邪教祭司、The Wedge、黑色军团，以及游荡者 / 掠夺者 / 感染塔吉拉等特殊 AI
 - 邪教徒按 22:00–07:00 的时间窗判断，白天开局且剩余时间不够时直接判为“未刷新”
 
-### 悬浮地图（真 Overlay）
+### 🪟 悬浮地图（真 Overlay）
 
 - **真正的透明**：Win32 分层窗口逐像素 alpha 渲染，地图之外完全透明，能看穿下方的游戏
 - **不抢焦点**（不在 Alt+Tab 里）、**始终置顶**、四角锚定（默认右上角），方形/圆形可切换
@@ -86,13 +72,13 @@
 - 小地图底图按矢量源重新栅格化（最长边 2400px），且**先按视口裁切再缩放**，主地图放大到 8 倍时小地图仍接近 1:1
 - 玩家用白边凹尾箭头显示精确朝向（四元数投影到各地图像素轴），无有效朝向时退回绿色圆点
 
-### 任务 / 物资 / 钥匙
+### ✅ 任务 / 物资 / 钥匙
 
 - 任务面板：搜索、标记完成、隐藏已完成、标记已接取、按目标位置逐个标点并自动切层
 - 物资刷新点：容器 / 散落物资，中文搜索、勾选显示，主地图与小地图同步，选择按地图记忆；容器用类别图标，散落物资用真实物品图标
 - 钥匙模糊搜索：13 张图统一索引，点击结果自动切图、切层、居中放大并播放波纹
 
-### 全局快捷键
+### ⌨️ 全局快捷键
 
 游戏运行时也生效，设置里可改。
 
@@ -109,7 +95,7 @@
 
 ---
 
-## 快速开始
+## 🚀 快速开始
 
 ### 方式一：源码运行（需要 Python 3.10+ 与 Pillow）
 
@@ -127,7 +113,7 @@ python app.py --web    # 浏览器模式 → http://127.0.0.1:8787
 从 [Releases](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest) 下载 `TarkovMap.exe`（或按下文自行打包），双击即可。
 exe 打开后会用系统 Edge 的「应用模式」窗口显示主地图（无地址栏、无标签页），同时创建一张**逐像素透明、鼠标穿透、始终置顶**的悬浮小地图。游戏和地图之间 `Alt+Tab` 切换。
 
-### 首次使用
+### 🏁 首次使用
 
 1. 设置里确认截图目录、日志目录（默认自动探测，装在自定义目录时手动指定）
 2. 绑定与游戏内一致的截图按键（默认 F11 / PrintScreen 可改）
@@ -138,7 +124,7 @@ exe 打开后会用系统 Edge 的「应用模式」窗口显示主地图（无�
 
 ---
 
-## 定位原理
+## 📍 定位原理
 
 塔科夫游戏内截图文件名自带坐标与朝向：
 
@@ -151,7 +137,7 @@ YYYY-MM-DD_HH-MM-SS_X, Y, Z_QX, QY, QZ, QW_.png
 
 ---
 
-## 首领刷新原理
+## 👑 首领刷新原理
 
 日志里的事件链（`|aiData|`）：
 
@@ -168,12 +154,12 @@ YYYY-MM-DD_HH-MM-SS_X, Y, Z_QX, QY, QZ, QW_.png
 
 ---
 
-## 楼层自动换层与校准
+## 🏢 楼层自动换层与校准
 
 楼层判定顺序：**玩家标定 → 区域（XZ 多边形 + 高度）→ 楼层采样点 → 楼板区域就近归层 → 高度分带**。
 楼层面板下方会显示识别结果、当前高度和**判定依据**（`高度表 / 楼层区域 / 采样点 / 手动标定 …`）。
 
-### 楼层不准怎么办：一次「校准」修整张图
+### 🎯 楼层不准怎么办：一次「校准」修整张图
 
 1. 站在那个位置，在楼层面板点一下**正确的那一层**
 2. 点面板右上角的 **校准**
@@ -188,7 +174,7 @@ YYYY-MM-DD_HH-MM-SS_X, Y, Z_QX, QY, QZ, QW_.png
 
 ---
 
-## 打包 exe
+## 📦 打包 exe
 
 ```bat
 pip install pillow pyinstaller
@@ -201,7 +187,7 @@ copy dist\TarkovMap.exe ..\TarkovMap.exe
 
 ---
 
-## 目录结构
+## 📁 目录结构
 
 ```
 tarkov-interactive-map-overlay/
@@ -225,7 +211,7 @@ tarkov-interactive-map-overlay/
 
 ---
 
-## AItool 调试工具
+## 🧪 AItool 调试工具
 
 | 脚本（`AItool/`） | 作用 |
 |---|---|
@@ -243,7 +229,7 @@ tarkov-interactive-map-overlay/
 
 ---
 
-## 稳定性与游戏文件安全
+## 🛡️ 稳定性与游戏文件安全
 
 - 游戏目录与 `Logs` **全程只读**（文件读完即关，注册表只查询安装路径）
 - 截图只按文件名解析坐标，不打开图片；开启自动删除时只删除匹配游戏截图命名的文件，并跳过 2 秒内刚修改的文件
@@ -252,7 +238,17 @@ tarkov-interactive-map-overlay/
 
 ---
 
-## 开源许可
+## 🛠️ 技术栈
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=flat-square&logo=python&logoColor=white)
+![Win32](https://img.shields.io/badge/Win32-Layered%20Window-0078D6?style=flat-square&logo=windows&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Front--end-Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SVG](https://img.shields.io/badge/Maps-SVG-FFB13B?style=flat-square&logo=svg&logoColor=white)
+
+---
+
+## 📄 开源许可
 
 本项目采用 **署名-非商业性使用许可 1.0（ANCL-1.0）**，详见 [LICENSE.zh-CN.md](LICENSE.zh-CN.md)（中文）与 [LICENSE](LICENSE)（英文，冲突时以英文为准）：
 
@@ -263,7 +259,7 @@ tarkov-interactive-map-overlay/
 
 ---
 
-## 致谢
+## 🙏 致谢
 
 - 地图 / 首领 / 任务数据来自 [eftarkov.com](https://www.eftarkov.com)（逃离塔科夫中文 Wiki）
 - 物资点位来自 [tarkov-helper.cn](https://tarkov-helper.cn/maps)
@@ -271,3 +267,7 @@ tarkov-interactive-map-overlay/
 - Escape from Tarkov 是 Battlestate Games 的商标；本项目为爱好者制作的第三方工具，与官方无关
 
 第三方数据与图片仍受其各自条款约束，见 [LICENSE](LICENSE) 第 3 条。
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)

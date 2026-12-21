@@ -1,46 +1,30 @@
-# Tarkov Interactive Map & Overlay
+<div align="center">
+
+# 🗺️ Tarkov Interactive Map & Overlay
 
 **English** | [简体中文](README.zh-CN.md)
 
-A fully local Windows desktop app for **Escape from Tarkov** that combines an offline interactive map,
-a real-time **"where am I" tracker**, a **boss spawn monitor** and a **true-transparent always-on-top minimap overlay**.
+A fully local Windows desktop app for **Escape from Tarkov** — offline interactive map, real-time **"where am I" tracker**,
+**boss spawn monitor** and a **true-transparent always-on-top minimap overlay**.
 It reads only the screenshots and log files the game writes to disk — no memory reading, no injection.
 
-[![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red.svg)](LICENSE)
-[![Download](https://img.shields.io/github/v/release/nailao946/tarkov-interactive-map-overlay?label=download%20exe&sort=semver)](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
-![Python](https://img.shields.io/badge/Python-3.10%2B-yellow)
-![Dependencies](https://img.shields.io/badge/dependencies-Pillow%20only-green)
+[![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red?style=flat-square)](LICENSE)
+[![Download](https://img.shields.io/github/v/release/nailao946/tarkov-interactive-map-overlay?label=download%20exe&sort=semver&style=flat-square)](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-Pillow%20only-green?style=flat-square)
+
+**⬇️ [Download TarkovMap.exe](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest)** &nbsp;·&nbsp; 📄 [License](LICENSE) &nbsp;·&nbsp; 📁 [Source](Project/)
+
+</div>
 
 ![Tarkov Interactive Map & Overlay preview](Project/preview.png)
 
-> **Note:** the in-app UI is currently in Chinese. The map names, data and code are language-independent; issues in English are welcome.
+> **Note:** the in-app UI is currently in Chinese. Map names, data and code are language-independent; issues in English are welcome.
 
 ---
 
-## Table of Contents
-
-- [Highlights](#highlights)
-- [Features](#features)
-  - [Interactive map](#interactive-map)
-  - [Boss spawn monitor](#boss-spawn-monitor)
-  - [Floating minimap overlay](#floating-minimap-overlay)
-  - [Quests, loot & keys](#quests-loot--keys)
-  - [Global hotkeys](#global-hotkeys)
-- [Quick Start](#quick-start)
-- [How the player tracking works](#how-the-player-tracking-works)
-- [How boss detection works](#how-boss-detection-works)
-- [Floor auto-switching & calibration](#floor-auto-switching--calibration)
-- [Build the EXE from source](#build-the-exe-from-source)
-- [Project structure](#project-structure)
-- [Dev & data tools](#dev--data-tools)
-- [Safety & game files](#safety--game-files)
-- [License](#license)
-- [Credits](#credits)
-
----
-
-## Highlights
+## ✨ Highlights
 
 - 🗺️ **13 maps with multi-floor vector maps** — Ground Zero, Factory, Customs, Woods, Lighthouse, Shoreline, Interchange, Reserve, Streets of Tarkov, The Lab, Icebreaker, Labyrinth, Terminal. Infinite zoom, crisp SVG.
 - 📍 **Real-time player position** — reads the coordinates & quaternion embedded in the game's own screenshot filenames, draws your position and facing direction on the map.
@@ -52,9 +36,9 @@ It reads only the screenshots and log files the game writes to disk — no memor
 
 ---
 
-## Features
+## 🧩 Features
 
-### Interactive map
+### 🗺️ Interactive map
 
 - 13 maps, multi-floor (floor tabs or **Alt + mouse wheel** to switch floors), vector SVG maps rendered with any-DPI clarity.
 - **Auto floor switching**: after locating, the map jumps to the floor you are on. Clicking another floor is a temporary look; once the player changes floor it follows again. A hint under the floor tabs shows the detection result and reason (e.g. `2F (height 26.3)`).
@@ -63,7 +47,7 @@ It reads only the screenshots and log files the game writes to disk — no memor
 - Click an extract or key to see its description and guide screenshots (click an image to zoom in full screen).
 - Sniper Scavs are shown on **every floor** (amber dashed ring) on both the main map and the minimap.
 
-### Boss spawn monitor
+### 👑 Boss spawn monitor
 
 - Reads boss-related events from the game's own log (`|aiData|` trace lines). **Does not read memory or inject into the game.**
 - **Top status strip**: compact badges such as `● Reshala 2 · ● Knight planned · ● PMC 4`.
@@ -79,7 +63,7 @@ It reads only the screenshots and log files the game writes to disk — no memor
 - Cultists are judged by the 22:00–07:00 time window: a daytime raid with not enough time left is reported as "not spawned".
 - Not guaranteed: exact live boss positions (red dots show the activation position from the log, not live tracking), and PvP / online PvE sessions or maps that cannot run locally (e.g. Streets of Tarkov boss data).
 
-### Floating minimap overlay
+### 🪟 Floating minimap overlay
 
 - **True transparency** — a Win32 layered window with per-pixel alpha (`UpdateLayeredWindow` + Pillow): everything outside the map is fully transparent, so you can see the game underneath.
 - Does **not** take focus (not in Alt+Tab), **always on top**, anchored to any screen corner (default top-right), square or circle.
@@ -92,13 +76,13 @@ It reads only the screenshots and log files the game writes to disk — no memor
 - The minimap basemap is re-rasterised from the vector source (longest side 2400 px) and cropped to the viewport **before** scaling, so it stays sharp even when the main map is zoomed to 8×.
 - Player heading: a white-outlined notched arrow projected from the Unity quaternion onto each map's pixel axes; falls back to a green dot when the heading is invalid.
 
-### Quests, loot & keys
+### ✅ Quests, loot & keys
 
 - **Quest panel**: search, mark as completed, hide completed, mark as accepted, show a pin for each objective location (click to jump to the floor and zoom, pulses with a numbered orange pin; multiple selections and restart-safe via `localStorage`).
 - **Loot spawn points**: containers and loose loot with Chinese search, tick to show on both the main map and the minimap, per-map memory. Containers use category glyphs; loose items use their real in-game icons.
 - **Fuzzy key search**: one index across all 13 maps; clicking a result switches to the right map & floor, zooms to the door and plays a ripple.
 
-### Global hotkeys
+### ⌨️ Global hotkeys
 
 All hotkeys work while the game is running and are rebindable in Settings.
 
@@ -114,7 +98,7 @@ If the game runs **as administrator**, run this tool as administrator too, other
 
 ---
 
-## Quick Start
+## 🚀 Quick Start
 
 ### Option A — run the source (needs Python 3.10+ and Pillow)
 
@@ -132,7 +116,7 @@ On Windows you can also double-click `Project\启动.bat` (Start.bat).
 Download [`TarkovMap.exe`](https://github.com/nailao946/tarkov-interactive-map-overlay/releases/latest) from the Releases page (or build it yourself, see below) and double-click it.
 It opens the main map in an Edge "app mode" window (no address bar, no tabs) and creates the click-through transparent minimap at the same time. Switch between the game and the map with `Alt + Tab`.
 
-### First run
+### 🏁 First run
 
 1. Open **Settings** and check the screenshot folder and the game log folder (they are auto-detected; set them manually if your install is in a custom location).
 2. Bind the screenshot key to the same key you use in game (default `F11` / `PrintScreen` configurable).
@@ -143,7 +127,7 @@ It opens the main map in an Edge "app mode" window (no address bar, no tabs) and
 
 ---
 
-## How the player tracking works
+## 📍 How the player tracking works
 
 Screenshots taken by the game contain the player's coordinates and orientation in their filename:
 
@@ -157,7 +141,7 @@ The tool simulates the configured screenshot key with `SendInput`, waits for the
 
 ---
 
-## How boss detection works
+## 👑 How boss detection works
 
 Relevant log events (`|aiData|`):
 
@@ -172,7 +156,7 @@ So **"planned to spawn" does not mean it spawned** — only an activation record
 
 ---
 
-## Floor auto-switching & calibration
+## 🏢 Floor auto-switching & calibration
 
 Floor resolution order: **player calibration → floor zone (XZ polygon + height) → floor sample points → nearest floor slab by height tolerance → height bands**.
 The hint under the floor tabs shows the result, current height and the reason (height table / floor zone / sample / manual calibration).
@@ -192,7 +176,7 @@ Manual tuning is also possible: add `floorZones` (`minY`/`maxY`) or `floorBands`
 
 ---
 
-## Build the EXE from source
+## 📦 Build the EXE from source
 
 ```bat
 pip install pillow pyinstaller
@@ -205,7 +189,7 @@ Or double-click `Project\build.bat`. The single-file EXE bundles `static/`, `dat
 
 ---
 
-## Project structure
+## 📁 Project structure
 
 ```
 tarkov-interactive-map-overlay/
@@ -229,7 +213,7 @@ Runtime files created next to the EXE: `config.json`, `floor_calib.json`, `imgca
 
 ---
 
-## Dev & data tools
+## 🧪 Dev & data tools
 
 | Script (`AItool/`) | Purpose |
 |---|---|
@@ -247,7 +231,7 @@ Runtime files created next to the EXE: `config.json`, `floor_calib.json`, `imgca
 
 ---
 
-## Safety & game files
+## 🛡️ Safety & game files
 
 - The game folder and its `Logs` directory are opened **read-only** (files are read and closed immediately; the registry is only queried for the install path).
 - Screenshots are parsed by **filename only**; the only write/delete operation is removing the matched screenshot files when you explicitly enable auto-delete (naming-pattern filter, skips files modified within the last 2 seconds).
@@ -256,7 +240,17 @@ Runtime files created next to the EXE: `config.json`, `floor_calib.json`, `imgca
 
 ---
 
-## License
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=flat-square&logo=python&logoColor=white)
+![Win32](https://img.shields.io/badge/Win32-Layered%20Window-0078D6?style=flat-square&logo=windows&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Front--end-Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SVG](https://img.shields.io/badge/Maps-SVG-FFB13B?style=flat-square&logo=svg&logoColor=white)
+
+---
+
+## 📄 License
 
 This project is **source-available for non-commercial use** under the
 **Attribution-NonCommercial License 1.0 (ANCL-1.0)** — see [LICENSE](LICENSE) (English) and [LICENSE.zh-CN.md](LICENSE.zh-CN.md) (中文).
@@ -269,7 +263,7 @@ You are free to use, modify and share it for **non-commercial** purposes, provid
 
 ---
 
-## Credits
+## 🙏 Credits
 
 - Map, boss, quest and marker data: [eftarkov.com](https://www.eftarkov.com) (Escape from Tarkov Chinese Wiki)
 - Loot spawn points: [tarkov-helper.cn](https://tarkov-helper.cn/maps)
@@ -277,3 +271,7 @@ You are free to use, modify and share it for **non-commercial** purposes, provid
 - Escape from Tarkov is a trademark of Battlestate Games; this is an unofficial fan-made tool, not affiliated with or endorsed by Battlestate Games.
 
 Third-party data and images remain subject to their own terms; see [LICENSE](LICENSE) section 3.
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)
